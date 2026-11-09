@@ -24,8 +24,22 @@
     },
     "latestVideos": [
       {
+        "id": "vid-n4KBHacRq5Q",
+        "title": "I Can't Believe What Exilecon 2026 Just Revealed",
+        "thumbnail": "https://i3.ytimg.com/vi/n4KBHacRq5Q/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=n4KBHacRq5Q",
+        "publishedAt": "2026-11-07"
+      },
+      {
+        "id": "vid-AuopRWfaulY",
+        "title": "I Returned to WoW After 20 Years... and Found What I Was Missing",
+        "thumbnail": "https://i2.ytimg.com/vi/AuopRWfaulY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=AuopRWfaulY",
+        "publishedAt": "2026-11-03"
+      },
+      {
         "id": "vid-CcD1C2yYdyc",
-        "title": "Diablo 4 Season 16 Is Keeping More Than We Expected",
+        "title": "Xbox Is Falling Apart - And Now There's Talk of a Buyout",
         "thumbnail": "https://i4.ytimg.com/vi/CcD1C2yYdyc/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=CcD1C2yYdyc",
         "publishedAt": "2026-10-31"
@@ -78,20 +92,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/L_2uu3JXSP4/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=L_2uu3JXSP4",
         "publishedAt": "2026-10-10"
-      },
-      {
-        "id": "vid-Bpx6icURFjY",
-        "title": "Diablo 5 Has a Very Different Plan From Diablo 4",
-        "thumbnail": "https://i3.ytimg.com/vi/Bpx6icURFjY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Bpx6icURFjY",
-        "publishedAt": "2026-10-07"
-      },
-      {
-        "id": "vid-GiJMlwJQMEo",
-        "title": "Diablo 5’s Director Responds to Path of Exile Creator Chris Wilson",
-        "thumbnail": "https://i4.ytimg.com/vi/GiJMlwJQMEo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=GiJMlwJQMEo",
-        "publishedAt": "2026-10-03"
       }
     ]
   },
@@ -121,74 +121,74 @@
     },
     "latestVideos": [
       {
+        "id": "vid-oTQhiq-nwWY",
+        "title": "WoW Forever Orc Warlock Leveling to 60!",
+        "thumbnail": "https://i4.ytimg.com/vi/oTQhiq-nwWY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=oTQhiq-nwWY",
+        "publishedAt": "2026-11-09"
+      },
+      {
+        "id": "vid-lZIzso4nMHw",
+        "title": "WoW Forever Orc Warlock Leveling to 60!",
+        "thumbnail": "https://i1.ytimg.com/vi/lZIzso4nMHw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=lZIzso4nMHw",
+        "publishedAt": "2026-11-08"
+      },
+      {
+        "id": "vid-KjWZMDjp_Jo",
+        "title": "Exilecon Recap - Wonderful Changes for Path of Exile 1 & 2",
+        "thumbnail": "https://i4.ytimg.com/vi/KjWZMDjp_Jo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=KjWZMDjp_Jo",
+        "publishedAt": "2026-11-07"
+      },
+      {
+        "id": "vid-P4CpuwTOwq8",
+        "title": "Exilecon Livestream HYPE",
+        "thumbnail": "https://i1.ytimg.com/vi/P4CpuwTOwq8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=P4CpuwTOwq8",
+        "publishedAt": "2026-11-07"
+      },
+      {
+        "id": "vid-EXtm5OkxlOY",
+        "title": "WoW Forever Launch! Orc Warlock Horde PvP",
+        "thumbnail": "https://i2.ytimg.com/vi/EXtm5OkxlOY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=EXtm5OkxlOY",
+        "publishedAt": "2026-11-06"
+      },
+      {
+        "id": "vid-j7dVHI4BdIA",
+        "title": "WoW Forever Launch! Orc Warlock Horde PvP",
+        "thumbnail": "https://i3.ytimg.com/vi/j7dVHI4BdIA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=j7dVHI4BdIA",
+        "publishedAt": "2026-11-06"
+      },
+      {
+        "id": "vid-CjVP9RsayVE",
+        "title": "Final Fantasy Resonance Brand New Game Day 5",
+        "thumbnail": "https://i4.ytimg.com/vi/CjVP9RsayVE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=CjVP9RsayVE",
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "vid-LJ29LqsO7Vg",
+        "title": "Final Fantasy Resonance Brand New Game Day 4",
+        "thumbnail": "https://i1.ytimg.com/vi/LJ29LqsO7Vg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=LJ29LqsO7Vg",
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "vid-mhY11WOg6SM",
+        "title": "WoW Forever Beginner's Guide",
+        "thumbnail": "https://i2.ytimg.com/vi/mhY11WOg6SM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=mhY11WOg6SM",
+        "publishedAt": "2026-11-03"
+      },
+      {
         "id": "vid-92NOEQLpGRc",
         "title": "Final Fantasy Resonance Brand New Game Day 3",
         "thumbnail": "https://i2.ytimg.com/vi/92NOEQLpGRc/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=92NOEQLpGRc",
         "publishedAt": "2026-11-02"
-      },
-      {
-        "id": "vid-3wOVKIZ_udI",
-        "title": "Final Fantasy Resonance Brand New Game Day 2",
-        "thumbnail": "https://i4.ytimg.com/vi/3wOVKIZ_udI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=3wOVKIZ_udI",
-        "publishedAt": "2026-11-01"
-      },
-      {
-        "id": "vid-kuK4QubZ8M8",
-        "title": "Final Fantasy Resonance Brand New Game Day 1",
-        "thumbnail": "https://i4.ytimg.com/vi/kuK4QubZ8M8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=kuK4QubZ8M8",
-        "publishedAt": "2026-10-31"
-      },
-      {
-        "id": "vid-xQumAgfoxk8",
-        "title": "Path of Exile 2 Guide Writing Before WoW Forever",
-        "thumbnail": "https://i1.ytimg.com/vi/xQumAgfoxk8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=xQumAgfoxk8",
-        "publishedAt": "2026-10-29"
-      },
-      {
-        "id": "vid-Km-QJH9FuhM",
-        "title": "No Rest For the Wicked 1.0 Is Going to Be Incredible",
-        "thumbnail": "https://i4.ytimg.com/vi/Km-QJH9FuhM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Km-QJH9FuhM",
-        "publishedAt": "2026-10-29"
-      },
-      {
-        "id": "vid-oPe-SGzRBPk",
-        "title": "Project Diablo 2 Sorceress Mapping",
-        "thumbnail": "https://i4.ytimg.com/vi/oPe-SGzRBPk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=oPe-SGzRBPk",
-        "publishedAt": "2026-10-29"
-      },
-      {
-        "id": "vid-UCzw92QqWzA",
-        "title": "Project Diablo 2 Sorceress Mapping",
-        "thumbnail": "https://i2.ytimg.com/vi/UCzw92QqWzA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=UCzw92QqWzA",
-        "publishedAt": "2026-10-28"
-      },
-      {
-        "id": "vid-sBGtJVjU3SY",
-        "title": "Project Diablo 2 Season Launch",
-        "thumbnail": "https://i4.ytimg.com/vi/sBGtJVjU3SY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=sBGtJVjU3SY",
-        "publishedAt": "2026-10-26"
-      },
-      {
-        "id": "vid--6ARWP8sxoI",
-        "title": "Project Diablo 2 Season Launch",
-        "thumbnail": "https://i2.ytimg.com/vi/-6ARWP8sxoI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=-6ARWP8sxoI",
-        "publishedAt": "2026-10-25"
-      },
-      {
-        "id": "vid-OSXjEitGDU8",
-        "title": "Project Diablo 2 Season Launch",
-        "thumbnail": "https://i4.ytimg.com/vi/OSXjEitGDU8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=OSXjEitGDU8",
-        "publishedAt": "2026-10-25"
       }
     ]
   },
@@ -315,6 +315,62 @@
     },
     "latestVideos": [
       {
+        "id": "vid-zudrCCE02KQ",
+        "title": "Trying out WoW Forever! (New Player) // Livestream",
+        "thumbnail": "https://i3.ytimg.com/vi/zudrCCE02KQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=zudrCCE02KQ",
+        "publishedAt": "2026-11-09"
+      },
+      {
+        "id": "vid-7Ey4FPPABxI",
+        "title": "LUDRA RAID TODAY! // Aion 2 Livestream",
+        "thumbnail": "https://i4.ytimg.com/vi/7Ey4FPPABxI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=7Ey4FPPABxI",
+        "publishedAt": "2026-11-08"
+      },
+      {
+        "id": "vid-ogSx-TpDI5M",
+        "title": "THE HUNT (With Hybrids & Vex Rebalance!?) + Exilecon Later // Borderlands 4 Livestream",
+        "thumbnail": "https://i4.ytimg.com/vi/ogSx-TpDI5M/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ogSx-TpDI5M",
+        "publishedAt": "2026-11-07"
+      },
+      {
+        "id": "vid-EttGrtNl-GQ",
+        "title": "Ludra Raid! 3000+ Ranger // Aion 2 Livestream (WoW Later)",
+        "thumbnail": "https://i2.ytimg.com/vi/EttGrtNl-GQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=EttGrtNl-GQ",
+        "publishedAt": "2026-11-06"
+      },
+      {
+        "id": "vid-FvKkETuYbr0",
+        "title": "WoW Forever Launch Blasting! (First Time Playing) // WoW Livestream",
+        "thumbnail": "https://i3.ytimg.com/vi/FvKkETuYbr0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=FvKkETuYbr0",
+        "publishedAt": "2026-11-06"
+      },
+      {
+        "id": "vid-sFY_1oGFcZI",
+        "title": "100K+ DPS Ranger Guide (LUDRA READY)! // Aion 2 Best Ranger Macro, Stigmas, Gear Stats & More",
+        "thumbnail": "https://i4.ytimg.com/vi/sFY_1oGFcZI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=sFY_1oGFcZI",
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "vid-zSuwPkjTFf8",
+        "title": "Big BL4 News & Aion 2 Endgame Grind ( 2900+ Ludra Prepping)  // Aion 2 Livestream",
+        "thumbnail": "https://i3.ytimg.com/vi/zSuwPkjTFf8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=zSuwPkjTFf8",
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "vid-lgAZOIb61E4",
+        "title": "It's Time For A Better Borderlands... Year 2 Announced! // Borderlands 4 Feedback",
+        "thumbnail": "https://i1.ytimg.com/vi/lgAZOIb61E4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=lgAZOIb61E4",
+        "publishedAt": "2026-11-02"
+      },
+      {
         "id": "vid-Y0NzzARP79w",
         "title": "2900+ Ludra Prepping! Must Farm KINA // Aion 2 Livestream",
         "thumbnail": "https://i2.ytimg.com/vi/Y0NzzARP79w/hqdefault.jpg",
@@ -327,62 +383,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/N4JfUaTMW0M/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=N4JfUaTMW0M",
         "publishedAt": "2026-10-31"
-      },
-      {
-        "id": "vid-3norXPKy-6U",
-        "title": "(Max Difficulty) Phantom Blade Zero Day 1! Is it a GOTY Contender? // Livestream",
-        "thumbnail": "https://i4.ytimg.com/vi/3norXPKy-6U/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=3norXPKy-6U",
-        "publishedAt": "2026-10-30"
-      },
-      {
-        "id": "vid-Mbpf9QFvpuM",
-        "title": "(New Drops on Twitch)! Reset Day! New Dungeons & Raid Prepping! // Aion 2 Livestream",
-        "thumbnail": "https://i2.ytimg.com/vi/Mbpf9QFvpuM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Mbpf9QFvpuM",
-        "publishedAt": "2026-10-28"
-      },
-      {
-        "id": "vid-b1NqQN_K2m8",
-        "title": "CLASS BALANCE CHANGES!? New Patch Notes Breakdown! // Aion 2 News",
-        "thumbnail": "https://i3.ytimg.com/vi/b1NqQN_K2m8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=b1NqQN_K2m8",
-        "publishedAt": "2026-10-28"
-      },
-      {
-        "id": "vid-E46FlhkLea8",
-        "title": "RAID PREPPING! 2750 Ranger Endgame Grind! / Aion 2 Livestream",
-        "thumbnail": "https://i2.ytimg.com/vi/E46FlhkLea8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=E46FlhkLea8",
-        "publishedAt": "2026-10-28"
-      },
-      {
-        "id": "vid-1UjYjUPPO5w",
-        "title": "THIS GAME IS GETTING A HUGE UPDATE IN 2026",
-        "thumbnail": "https://i2.ytimg.com/vi/1UjYjUPPO5w/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=1UjYjUPPO5w",
-        "publishedAt": "2026-10-27"
-      },
-      {
-        "id": "vid-r71UMBaHsxY",
-        "title": "Aion 2 Endgame Ranger (2700+) Prepping For the Raid! // Aion 2 Livestream",
-        "thumbnail": "https://i3.ytimg.com/vi/r71UMBaHsxY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=r71UMBaHsxY",
-        "publishedAt": "2026-10-27"
-      },
-      {
-        "id": "vid-kxeufDVfyXE",
-        "title": "OPEN WORLD ARPG! Enshrouded 1.0 Is Incredible! // First Look",
-        "thumbnail": "https://i4.ytimg.com/vi/kxeufDVfyXE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=kxeufDVfyXE",
-        "publishedAt": "2026-10-25"
-      },
-      {
-        "id": "vid-dLS1IzFaXKI",
-        "title": "Aion 2 Endgame Ranger (2600+) Prepping For the Raid! // Aion 2 Livestream",
-        "thumbnail": "https://i1.ytimg.com/vi/dLS1IzFaXKI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=dLS1IzFaXKI",
-        "publishedAt": "2026-10-25"
       }
     ]
   },
@@ -413,10 +413,66 @@
     ],
     "latestVideos": [
       {
-        "id": "vid-KRYTyZ-w4yo",
-        "title": "Diablo 4 New Season 16 PTR Warlock, making Planners and chilling on Deskrawl meanwhile!",
-        "thumbnail": "https://i4.ytimg.com/vi/KRYTyZ-w4yo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=KRYTyZ-w4yo",
+        "id": "vid-CtcAcT186Y0",
+        "title": "Diablo 4 - New ADVANCE Paladin takes NO PRISONERS!",
+        "thumbnail": "https://i4.ytimg.com/vi/CtcAcT186Y0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=CtcAcT186Y0",
+        "publishedAt": "2026-11-08"
+      },
+      {
+        "id": "vid-fAREOLDd9Uc",
+        "title": "Diablo 4 - Mortacrux Goes Wild! (All Patterns)",
+        "thumbnail": "https://i3.ytimg.com/vi/fAREOLDd9Uc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=fAREOLDd9Uc",
+        "publishedAt": "2026-11-07"
+      },
+      {
+        "id": "vid-CQJelg6prQY",
+        "title": "Diablo 4 - \"Melee\" BTW LOL",
+        "thumbnail": "https://i4.ytimg.com/vi/CQJelg6prQY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=CQJelg6prQY",
+        "publishedAt": "2026-11-06"
+      },
+      {
+        "id": "vid--ocVBC346x0",
+        "title": "Diablo 4 - Illegal Drops on the Season 16 PTR!",
+        "thumbnail": "https://i2.ytimg.com/vi/-ocVBC346x0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=-ocVBC346x0",
+        "publishedAt": "2026-11-05"
+      },
+      {
+        "id": "vid-U23eJMbQfww",
+        "title": "Diablo 4 - Human Nado Druid is FINALLY Real!?",
+        "thumbnail": "https://i2.ytimg.com/vi/U23eJMbQfww/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=U23eJMbQfww",
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "vid-B9RbD99BKKQ",
+        "title": "My Honest Season 16 Feedback (Diablo 4)",
+        "thumbnail": "https://i3.ytimg.com/vi/B9RbD99BKKQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=B9RbD99BKKQ",
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "vid-bTC2xMlBuMk",
+        "title": "Diablo 4 - BOOM! 258T Shadow Imbuement",
+        "thumbnail": "https://i3.ytimg.com/vi/bTC2xMlBuMk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=bTC2xMlBuMk",
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "vid-nwFWgn6oEaU",
+        "title": "Diablo 4 Season 16 PTR Final Day before Exilecon, Feedback, Planners etc.",
+        "thumbnail": "https://i3.ytimg.com/vi/nwFWgn6oEaU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=nwFWgn6oEaU",
+        "publishedAt": "2026-11-02"
+      },
+      {
+        "id": "vid-WFBwP7H7Z7M",
+        "title": "Diablo 4 - AURADIN IS BACK BABY!",
+        "thumbnail": "https://i4.ytimg.com/vi/WFBwP7H7Z7M/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=WFBwP7H7Z7M",
         "publishedAt": "2026-11-02"
       },
       {
@@ -425,62 +481,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/HjNP3eBwLX8/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=HjNP3eBwLX8",
         "publishedAt": "2026-11-01"
-      },
-      {
-        "id": "vid-CbT7tc9F3ZE",
-        "title": "Diablo 4 - S16 PTR Druid Trample Leap",
-        "thumbnail": "https://i4.ytimg.com/vi/CbT7tc9F3ZE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=CbT7tc9F3ZE",
-        "publishedAt": "2026-11-01"
-      },
-      {
-        "id": "vid-ogziszB9l60",
-        "title": "Diablo 4 - Surely intended, it's Barb after all",
-        "thumbnail": "https://i4.ytimg.com/vi/ogziszB9l60/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ogziszB9l60",
-        "publishedAt": "2026-10-31"
-      },
-      {
-        "id": "vid-A6BVJ5s1CNc",
-        "title": "Diablo 4 New Season 16 PTR Barb/Druid/WL Testing!",
-        "thumbnail": "https://i2.ytimg.com/vi/A6BVJ5s1CNc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=A6BVJ5s1CNc",
-        "publishedAt": "2026-10-30"
-      },
-      {
-        "id": "vid-RUKGjaNHpIc",
-        "title": "Diablo 4 New Season 16 PTR Barb/Druid/WL Testing!",
-        "thumbnail": "https://i3.ytimg.com/vi/RUKGjaNHpIc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=RUKGjaNHpIc",
-        "publishedAt": "2026-10-30"
-      },
-      {
-        "id": "vid-Q2qdd-7pTPE",
-        "title": "Diablo 4 Season 16 Seal Mods are INSANE (Deep Dive)",
-        "thumbnail": "https://i2.ytimg.com/vi/Q2qdd-7pTPE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Q2qdd-7pTPE",
-        "publishedAt": "2026-10-29"
-      },
-      {
-        "id": "vid-XW9fQAT7r0E",
-        "title": "Diablo 4 New Season 16 PTR & some Titan Quest 2 today!",
-        "thumbnail": "https://i1.ytimg.com/vi/XW9fQAT7r0E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=XW9fQAT7r0E",
-        "publishedAt": "2026-10-29"
-      },
-      {
-        "id": "vid-N8xDFRXOANk",
-        "title": "Diablo 4 Season 16 SHADOW ROGUE IS BACK!!",
-        "thumbnail": "https://i3.ytimg.com/vi/N8xDFRXOANk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=N8xDFRXOANk",
-        "publishedAt": "2026-10-28"
-      },
-      {
-        "id": "vid-IbIiCI3Wr5g",
-        "title": "Diablo 4 - Hello, Goodbye",
-        "thumbnail": "https://i2.ytimg.com/vi/IbIiCI3Wr5g/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=IbIiCI3Wr5g",
-        "publishedAt": "2026-10-28"
       }
     ]
   }

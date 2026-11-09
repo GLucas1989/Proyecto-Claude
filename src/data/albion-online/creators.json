@@ -122,6 +122,20 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-x3SmXizp75k",
+        "title": "NEW BUFFS & NERFS Are Coming to Albion Online!",
+        "thumbnail": "https://i1.ytimg.com/vi/x3SmXizp75k/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=x3SmXizp75k",
+        "publishedAt": "2026-11-07"
+      },
+      {
+        "id": "vid-2B5Ka0LiseM",
+        "title": "What I ACTUALLY Do as a SOLO Player in Albion Online",
+        "thumbnail": "https://i3.ytimg.com/vi/2B5Ka0LiseM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=2B5Ka0LiseM",
+        "publishedAt": "2026-11-05"
+      },
+      {
         "id": "vid-oVKNHvod-2c",
         "title": "Everything You MISSED in the NEW Update! | Albion Online",
         "thumbnail": "https://i4.ytimg.com/vi/oVKNHvod-2c/hqdefault.jpg",
@@ -151,7 +165,7 @@
       },
       {
         "id": "vid-mfRyPEInAfg",
-        "title": "HUGE META CHANGES Are Coming! | Albion Online",
+        "title": "Dragonfire Patch 4 Patch Notes & Meta Updates | Albion Online",
         "thumbnail": "https://i2.ytimg.com/vi/mfRyPEInAfg/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=mfRyPEInAfg",
         "publishedAt": "2026-10-16"
@@ -176,20 +190,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/GyYz1vFfvOs/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=GyYz1vFfvOs",
         "publishedAt": "2026-10-12"
-      },
-      {
-        "id": "vid-XEPaFwsqymc",
-        "title": "The BEST Beginner Builds for EVERY Weapon Tree in Albion Online",
-        "thumbnail": "https://i1.ytimg.com/vi/XEPaFwsqymc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=XEPaFwsqymc",
-        "publishedAt": "2026-10-11"
-      },
-      {
-        "id": "vid-42AEcV0OcnM",
-        "title": "My FAVORITE Way to Make SILVER in Albion Online",
-        "thumbnail": "https://i1.ytimg.com/vi/42AEcV0OcnM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=42AEcV0OcnM",
-        "publishedAt": "2026-10-09"
       }
     ]
   },
@@ -503,74 +503,74 @@
     ],
     "latestVideos": [
       {
-        "id": "vid-AvYhn2Gu8DQ",
-        "title": "Este MMO es el hijo de ALBION y LOST ARK 📌 ARCHEAGE S",
-        "thumbnail": "https://i2.ytimg.com/vi/AvYhn2Gu8DQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=AvYhn2Gu8DQ",
-        "publishedAt": "2026-10-31"
+        "id": "vid-A9Ph2T1GAEs",
+        "title": "🔴 JACK en WORLD OF WARCRAFT FOREVER 🟩 DIA 3",
+        "thumbnail": "https://i2.ytimg.com/vi/A9Ph2T1GAEs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=A9Ph2T1GAEs",
+        "publishedAt": "2026-11-06"
       },
       {
-        "id": "vid-hf5GSccHkPw",
-        "title": "🔴 CONTINUAMOS LA AVENTURA en AION 2",
-        "thumbnail": "https://i1.ytimg.com/vi/hf5GSccHkPw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=hf5GSccHkPw",
-        "publishedAt": "2026-10-30"
+        "id": "vid-duXgzL38QCo",
+        "title": "LA NUEVA CLAYMORE ES IMPRESIONANTE 🤯 ALBION ONLINE",
+        "thumbnail": "https://i1.ytimg.com/vi/duXgzL38QCo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=duXgzL38QCo",
+        "publishedAt": "2026-11-06"
+      },
+      {
+        "id": "vid-zYAwmT-jQrQ",
+        "title": "🔴 SEGUIMOS con WORLD OF WARCRAFT FOREVER | DIA 2",
+        "thumbnail": "https://i3.ytimg.com/vi/zYAwmT-jQrQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=zYAwmT-jQrQ",
+        "publishedAt": "2026-11-05"
+      },
+      {
+        "id": "vid-bHnJL68eEAU",
+        "title": "VINIERON A CAZARME Y SE FUERON HUMILLADOS  😈🔥 Albion Online",
+        "thumbnail": "https://i3.ytimg.com/vi/bHnJL68eEAU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=bHnJL68eEAU",
+        "publishedAt": "2026-11-05"
+      },
+      {
+        "id": "vid-4QfU_av1Cec",
+        "title": "🔴 ARRANCAMOS en WORLD OF WARCRAFT FOREVER",
+        "thumbnail": "https://i1.ytimg.com/vi/4QfU_av1Cec/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=4QfU_av1Cec",
+        "publishedAt": "2026-11-05"
+      },
+      {
+        "id": "vid-qSSIgZpN5A4",
+        "title": "SIN COSPLAY ERES ABBURRIDO... 🤮",
+        "thumbnail": "https://i2.ytimg.com/vi/qSSIgZpN5A4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=qSSIgZpN5A4",
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "vid-ck6xF85hlQ0",
+        "title": "WoW FOREVER: lo que debes saber ANTES DE JUGAR 📌",
+        "thumbnail": "https://i4.ytimg.com/vi/ck6xF85hlQ0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ck6xF85hlQ0",
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "vid-HqfjW4lONlM",
+        "title": "🔴 SOY LA ANTORCHA HUMANA en ALBION ONLINE",
+        "thumbnail": "https://i1.ytimg.com/vi/HqfjW4lONlM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=HqfjW4lONlM",
+        "publishedAt": "2026-11-03"
+      },
+      {
+        "id": "vid-20wj8wJEjKQ",
+        "title": "DEBEN ELIMINAR ESTA ARMA de ALBION ONLINE😡",
+        "thumbnail": "https://i3.ytimg.com/vi/20wj8wJEjKQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=20wj8wJEjKQ",
+        "publishedAt": "2026-11-03"
       },
       {
         "id": "vid-YofhKwT0KJo",
-        "title": "🔴 CONTINUAMOS LA AVENTURA en AION 2",
+        "title": "🔴 SOBREVIVIENDO EN ZONA NEGRA de ALBION ONLINE",
         "thumbnail": "https://i2.ytimg.com/vi/YofhKwT0KJo/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=YofhKwT0KJo",
-        "publishedAt": "2026-10-30"
-      },
-      {
-        "id": "vid-kIb8Cfwr3Ho",
-        "title": "WOW FOREVER ¿TIENE SENTIDO? 🤔 ¿VALE LA PENA?",
-        "thumbnail": "https://i4.ytimg.com/vi/kIb8Cfwr3Ho/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=kIb8Cfwr3Ho",
-        "publishedAt": "2026-10-30"
-      },
-      {
-        "id": "vid-3Uk65voPv1M",
-        "title": "🔴 TU ARQUERO DE CONFIANZA en ALBION ONLINE",
-        "thumbnail": "https://i4.ytimg.com/vi/3Uk65voPv1M/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=3Uk65voPv1M",
-        "publishedAt": "2026-10-29"
-      },
-      {
-        "id": "vid-qyu_mTfWb2A",
-        "title": "¿POR QUÉ TANTO HYPE CON WOW FOREVER? 🤔",
-        "thumbnail": "https://i2.ytimg.com/vi/qyu_mTfWb2A/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=qyu_mTfWb2A",
-        "publishedAt": "2026-10-29"
-      },
-      {
-        "id": "vid-Eu-yqtdU27c",
-        "title": "🔴 HATSUNE \"FYAH\" MIKU SOBREVIVIENDO en ALBION ONLINE",
-        "thumbnail": "https://i2.ytimg.com/vi/Eu-yqtdU27c/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Eu-yqtdU27c",
-        "publishedAt": "2026-10-28"
-      },
-      {
-        "id": "vid-KMTOQHuywT0",
-        "title": "NO TIENE SENTIDO ESTE EQUIPAMIENTO 🤯🔥 Albion Online",
-        "thumbnail": "https://i4.ytimg.com/vi/KMTOQHuywT0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=KMTOQHuywT0",
-        "publishedAt": "2026-10-28"
-      },
-      {
-        "id": "vid-rKhdZUTgn9o",
-        "title": "WOW FOREVER: explicado para los que estamos perdido 🤔",
-        "thumbnail": "https://i3.ytimg.com/vi/rKhdZUTgn9o/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=rKhdZUTgn9o",
-        "publishedAt": "2026-10-27"
-      },
-      {
-        "id": "vid-B8-p2EgYniw",
-        "title": "VUELVEN LAS ESPADAS, ADIOS a las POCIONES 🤯 PARCHE 4 de DRAGONFIRE 🔥 Albion Online",
-        "thumbnail": "https://i3.ytimg.com/vi/B8-p2EgYniw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=B8-p2EgYniw",
-        "publishedAt": "2026-10-26"
+        "publishedAt": "2026-11-03"
       }
     ]
   }

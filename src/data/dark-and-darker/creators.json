@@ -216,6 +216,13 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-znIBO3h7kR4",
+        "title": "NEW FRESH DROPS SEASON 11 DARK AND DARKER",
+        "thumbnail": "https://i3.ytimg.com/vi/znIBO3h7kR4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=znIBO3h7kR4",
+        "publishedAt": "2026-11-03"
+      },
+      {
         "id": "vid-iFoVg5mZKqc",
         "title": "NEW FRESH DROPS SEASON 11 DARK AND DARKER",
         "thumbnail": "https://i2.ytimg.com/vi/iFoVg5mZKqc/hqdefault.jpg",
@@ -277,13 +284,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/FVzkoyp--Jw/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=FVzkoyp--Jw",
         "publishedAt": "2026-10-23"
-      },
-      {
-        "id": "vid-iC_bsEE8iJ0",
-        "title": "I Tried Solo Escape From Tarkov With ZERO Experience",
-        "thumbnail": "https://i2.ytimg.com/vi/iC_bsEE8iJ0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=iC_bsEE8iJ0",
-        "publishedAt": "2026-10-03"
       }
     ]
   },
@@ -315,11 +315,32 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-42Wd5G81ow8",
+        "title": "Live yap about HUNGER's Open Beta, Early Access, and beyond!",
+        "thumbnail": "https://i1.ytimg.com/vi/42Wd5G81ow8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=42Wd5G81ow8",
+        "publishedAt": "2026-11-08"
+      },
+      {
+        "id": "vid-PRkY61fdOmQ",
+        "title": "Learning to GOLF in Valheim",
+        "thumbnail": "https://i1.ytimg.com/vi/PRkY61fdOmQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=PRkY61fdOmQ",
+        "publishedAt": "2026-11-04"
+      },
+      {
         "id": "vid-jEAehIjf3q4",
         "title": "Muskets are scary (Napoleonic Warfare mod) – Bannerlord",
         "thumbnail": "https://i3.ytimg.com/vi/jEAehIjf3q4/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=jEAehIjf3q4",
-        "publishedAt": "2026-11-01"
+        "publishedAt": "2026-11-02"
+      },
+      {
+        "id": "vid-Gb-uRJTQS0U",
+        "title": "Brown Betty vs ROOFMAN -- Executive Content",
+        "thumbnail": "https://i4.ytimg.com/vi/Gb-uRJTQS0U/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Gb-uRJTQS0U",
+        "publishedAt": "2026-11-02"
       },
       {
         "id": "vid-EXoXV8c3JOw",
@@ -362,27 +383,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/RrnS5IomYxo/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=RrnS5IomYxo",
         "publishedAt": "2026-10-20"
-      },
-      {
-        "id": "vid-XuRz-ufdrZo",
-        "title": "Testing melee updates LIVE – HUNGER tech test 4",
-        "thumbnail": "https://i1.ytimg.com/vi/XuRz-ufdrZo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=XuRz-ufdrZo",
-        "publishedAt": "2026-10-20"
-      },
-      {
-        "id": "vid-MEQXCaJJlyg",
-        "title": "Season 2 is LIVE – Wardogs",
-        "thumbnail": "https://i2.ytimg.com/vi/MEQXCaJJlyg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=MEQXCaJJlyg",
-        "publishedAt": "2026-10-15"
-      },
-      {
-        "id": "vid-NtLA9hNG3uw",
-        "title": "Dark and Wardogs LIVE",
-        "thumbnail": "https://i3.ytimg.com/vi/NtLA9hNG3uw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=NtLA9hNG3uw",
-        "publishedAt": "2026-10-12"
       }
     ]
   },
