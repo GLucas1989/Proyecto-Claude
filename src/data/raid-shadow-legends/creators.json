@@ -125,6 +125,55 @@
     },
     "latestVideos": [
       {
+        "id": "vid-GLf3v__seyg",
+        "title": "The Most OP Team in RAID HISTORY",
+        "thumbnail": "https://i4.ytimg.com/vi/GLf3v__seyg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=GLf3v__seyg",
+        "publishedAt": "2026-11-15"
+      },
+      {
+        "id": "vid-xehgOlassu0",
+        "title": "WTF PLARIUM: Did you FORGET These Leggos?",
+        "thumbnail": "https://i1.ytimg.com/vi/xehgOlassu0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=xehgOlassu0",
+        "publishedAt": "2026-11-14"
+      },
+      {
+        "id": "vid-kGCb0dipJEw",
+        "title": "500 VOID SHARDS: Did I ACTUALLY Get Him?",
+        "thumbnail": "https://i4.ytimg.com/vi/kGCb0dipJEw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=kGCb0dipJEw",
+        "publishedAt": "2026-11-13"
+      },
+      {
+        "id": "vid-6NIJnM4u-Uw",
+        "title": "Is the New Fusion ACTUALLY Worth It?",
+        "thumbnail": "https://i3.ytimg.com/vi/6NIJnM4u-Uw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=6NIJnM4u-Uw",
+        "publishedAt": "2026-11-12"
+      },
+      {
+        "id": "vid-HaYIJNf-sMs",
+        "title": "We Actually Rated EVERY Legendary. NO MERCY.",
+        "thumbnail": "https://i1.ytimg.com/vi/HaYIJNf-sMs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=HaYIJNf-sMs",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "id": "vid-luW_90MQCF0",
+        "title": "He Was a JOKE for Years. NOT ANYMORE!",
+        "thumbnail": "https://i1.ytimg.com/vi/luW_90MQCF0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=luW_90MQCF0",
+        "publishedAt": "2026-11-10"
+      },
+      {
+        "id": "vid-byPLFwzIj3U",
+        "title": "Abusing EVERY Extra Turn Mechanic POSSIBLE",
+        "thumbnail": "https://i3.ytimg.com/vi/byPLFwzIj3U/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=byPLFwzIj3U",
+        "publishedAt": "2026-11-09"
+      },
+      {
         "id": "vid-uFPzd04puhw",
         "title": "Holy CRAP, What Are the ODDS?",
         "thumbnail": "https://i2.ytimg.com/vi/uFPzd04puhw/hqdefault.jpg",
@@ -144,55 +193,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/k67BHY9rRG0/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=k67BHY9rRG0",
         "publishedAt": "2026-11-06"
-      },
-      {
-        "id": "vid-nE7gs8s3HlE",
-        "title": "The EASIEST Titus Guide You'll Ever Watch",
-        "thumbnail": "https://i3.ytimg.com/vi/nE7gs8s3HlE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=nE7gs8s3HlE",
-        "publishedAt": "2026-11-05"
-      },
-      {
-        "id": "vid-gK4B54T2D1U",
-        "title": "This Is Really Starting to PISS ME OFF",
-        "thumbnail": "https://i4.ytimg.com/vi/gK4B54T2D1U/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=gK4B54T2D1U",
-        "publishedAt": "2026-11-04"
-      },
-      {
-        "id": "vid-AYsEUYCYyFc",
-        "title": "Top 10 Champs who are IMPOSSIBLE To Kill",
-        "thumbnail": "https://i2.ytimg.com/vi/AYsEUYCYyFc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=AYsEUYCYyFc",
-        "publishedAt": "2026-11-03"
-      },
-      {
-        "id": "vid-aVJmsVmgj48",
-        "title": "Plarium Will Never Top These Champions",
-        "thumbnail": "https://i2.ytimg.com/vi/aVJmsVmgj48/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=aVJmsVmgj48",
-        "publishedAt": "2026-11-02"
-      },
-      {
-        "id": "vid-uhC6PncAslQ",
-        "title": "Orynyx Mindcrawler VERY BEST Builds & Guide",
-        "thumbnail": "https://i2.ytimg.com/vi/uhC6PncAslQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=uhC6PncAslQ",
-        "publishedAt": "2026-11-01"
-      },
-      {
-        "id": "vid-sq6rn9A7D-A",
-        "title": "Void Shards for RAID’s Newest DELETE Button",
-        "thumbnail": "https://i4.ytimg.com/vi/sq6rn9A7D-A/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=sq6rn9A7D-A",
-        "publishedAt": "2026-10-31"
-      },
-      {
-        "id": "vid-hxVOVVNjwVs",
-        "title": "Plarium ACTUALLY Did It! 2 OG Champs Will Be BROKEN",
-        "thumbnail": "https://i1.ytimg.com/vi/hxVOVVNjwVs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=hxVOVVNjwVs",
-        "publishedAt": "2026-10-30"
       }
     ]
   },
@@ -223,74 +223,74 @@
     },
     "latestVideos": [
       {
-        "id": "vid-cRcClHlCqrU",
-        "title": "EMERGENCY SACRED SHARD PULLS for the Hero Path! - Raid Shadow Legends",
-        "thumbnail": "https://i4.ytimg.com/vi/cRcClHlCqrU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=cRcClHlCqrU",
-        "publishedAt": "2026-11-08"
+        "id": "vid-r2TP58JWSXo",
+        "title": "The BEST OF THE BEST Champions in Raid...",
+        "thumbnail": "https://i3.ytimg.com/vi/r2TP58JWSXo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=r2TP58JWSXo",
+        "publishedAt": "2026-11-16"
       },
       {
-        "id": "vid-ZKSNcYO9lzY",
-        "title": "FASTEST Account Takeover of My Life - Raid Shadow Legends",
-        "thumbnail": "https://i3.ytimg.com/vi/ZKSNcYO9lzY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ZKSNcYO9lzY",
-        "publishedAt": "2026-11-08"
+        "id": "vid-FHZ8a0wHHyc",
+        "title": "SHORTEST ACCOUNT TAKEOVER EVER #raidshadowlegends",
+        "thumbnail": "https://i3.ytimg.com/vi/FHZ8a0wHHyc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=FHZ8a0wHHyc",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-sUp0F_mheDw",
-        "title": "I HYPED UP THIS LEGENDARY... Here's the Truth",
-        "thumbnail": "https://i4.ytimg.com/vi/sUp0F_mheDw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=sUp0F_mheDw",
-        "publishedAt": "2026-11-08"
+        "id": "vid-mKk7LGvuemU",
+        "title": "This Fire Knight Takeover ALMOST BROKE ME - Raid Shadow Legends (Hard Stage 10)",
+        "thumbnail": "https://i2.ytimg.com/vi/mKk7LGvuemU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=mKk7LGvuemU",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-TxTLeZsdtWs",
-        "title": "\"I SAVED 1 YEAR FOR THIS...\"",
-        "thumbnail": "https://i1.ytimg.com/vi/TxTLeZsdtWs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=TxTLeZsdtWs",
-        "publishedAt": "2026-11-07"
+        "id": "vid-QF7tZL2WOno",
+        "title": "PULLING SACREDS Until We Hit DOUBLE LEGGO - Raid Shadow Legends",
+        "thumbnail": "https://i2.ytimg.com/vi/QF7tZL2WOno/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=QF7tZL2WOno",
+        "publishedAt": "2026-11-13"
       },
       {
-        "id": "vid-BDe9pB9kSjc",
-        "title": "BEST PATH for Orynyx's Soul Costs HOW MANY SACREDS? - Raid Shadow Legends",
-        "thumbnail": "https://i3.ytimg.com/vi/BDe9pB9kSjc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=BDe9pB9kSjc",
-        "publishedAt": "2026-11-06"
+        "id": "vid-sWQnYfP2YfA",
+        "title": "These 2 Champions SOLO RAID'S HARDEST BOSS! - Raid Shadow Legends (Amius Guide)",
+        "thumbnail": "https://i4.ytimg.com/vi/sWQnYfP2YfA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=sWQnYfP2YfA",
+        "publishedAt": "2026-11-12"
       },
       {
-        "id": "vid-nGGYaNv3pXo",
-        "title": "Best Tips to RANK UP CHAMPIONS FAST! (ENDLESS FOOD!) - Raid Shadow Legends",
-        "thumbnail": "https://i3.ytimg.com/vi/nGGYaNv3pXo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=nGGYaNv3pXo",
-        "publishedAt": "2026-11-06"
+        "id": "vid-TQK1DdoL9Og",
+        "title": "MENTAL NEW Sacred Shard Event and NEW FUSION REVEAL! - Raid Shadow Legends",
+        "thumbnail": "https://i1.ytimg.com/vi/TQK1DdoL9Og/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=TQK1DdoL9Og",
+        "publishedAt": "2026-11-12"
       },
       {
-        "id": "vid-K-R4jvpU_Ko",
-        "title": "IT'S FINALLY HAPPENING... This Whale Tournament Will Be BIG - Raid Shadow Legends",
-        "thumbnail": "https://i4.ytimg.com/vi/K-R4jvpU_Ko/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=K-R4jvpU_Ko",
-        "publishedAt": "2026-11-05"
+        "id": "vid-vvveoWSjJyM",
+        "title": "USE THESE CHAMPS and Teams in the Demon Lord Coalition! - Raid Shadow Legends",
+        "thumbnail": "https://i3.ytimg.com/vi/vvveoWSjJyM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=vvveoWSjJyM",
+        "publishedAt": "2026-11-11"
       },
       {
-        "id": "vid-0h8MOrhttKE",
-        "title": "Every Legendary I REGRET MAXING in Raid Shadow Legends",
-        "thumbnail": "https://i1.ytimg.com/vi/0h8MOrhttKE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=0h8MOrhttKE",
-        "publishedAt": "2026-11-04"
+        "id": "vid-G46uMDEqzko",
+        "title": "I WENT ALL IN ON THIS MYTHICAL TOURNAMENT... \"Wait... NO WAY.\"",
+        "thumbnail": "https://i4.ytimg.com/vi/G46uMDEqzko/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=G46uMDEqzko",
+        "publishedAt": "2026-11-11"
       },
       {
-        "id": "vid-qwICg6KC634",
-        "title": "ANCIENT SHARD PULLS Until We Hit DOUBLE LEGGO - Raid Shadow Legends",
-        "thumbnail": "https://i2.ytimg.com/vi/qwICg6KC634/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=qwICg6KC634",
-        "publishedAt": "2026-11-03"
+        "id": "vid-wxO8aeMEpH0",
+        "title": "EVERYONE MUST FARM THIS in the Demon Coalition Event! - Raid Shadow Legends",
+        "thumbnail": "https://i4.ytimg.com/vi/wxO8aeMEpH0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=wxO8aeMEpH0",
+        "publishedAt": "2026-11-10"
       },
       {
-        "id": "vid-22wvbNCl-nk",
-        "title": "After 200 Account Takeovers, THESE ARE THE 3 BIGGEST MISTAKES I See in Raid Shadow Legends",
-        "thumbnail": "https://i3.ytimg.com/vi/22wvbNCl-nk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=22wvbNCl-nk",
-        "publishedAt": "2026-11-03"
+        "id": "vid-58TUNcvatq8",
+        "title": "MASSIVE F2P UPGRADES! 2 New Level 60s - Raid Shadow Legends",
+        "thumbnail": "https://i2.ytimg.com/vi/58TUNcvatq8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=58TUNcvatq8",
+        "publishedAt": "2026-11-10"
       }
     ]
   },
@@ -419,74 +419,74 @@
     ],
     "latestVideos": [
       {
-        "id": "vid-yXYYrPDc-zs",
-        "title": "Before You Finish Champion Training... WATCH THIS!  Raid: Shadow Legends",
-        "thumbnail": "https://i2.ytimg.com/vi/yXYYrPDc-zs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=yXYYrPDc-zs",
-        "publishedAt": "2026-11-09"
+        "id": "vid-UKiHta6aKXI",
+        "title": "Before You SKIP This Fusion... Watch This!  Raid: Shadow Legends",
+        "thumbnail": "https://i2.ytimg.com/vi/UKiHta6aKXI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=UKiHta6aKXI",
+        "publishedAt": "2026-11-16"
       },
       {
-        "id": "vid-JRWk-FOLIPM",
-        "title": "FREE Takeovers and Giveaways!!  Raid: Shadow Legends",
-        "thumbnail": "https://i3.ytimg.com/vi/JRWk-FOLIPM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=JRWk-FOLIPM",
-        "publishedAt": "2026-11-08"
+        "id": "vid-aryIwKoTxPE",
+        "title": "So Many Sacreds for Owein!!  Raid: Shadow Legends",
+        "thumbnail": "https://i2.ytimg.com/vi/aryIwKoTxPE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=aryIwKoTxPE",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-13Q1lgqthIA",
-        "title": "FREE Takeovers and Giveaways!!  Raid: Shadow Legends",
-        "thumbnail": "https://i2.ytimg.com/vi/13Q1lgqthIA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=13Q1lgqthIA",
-        "publishedAt": "2026-11-07"
+        "id": "vid-VQFbri9AXT0",
+        "title": "No Way I Pulled... Invokers: Titan Legacy",
+        "thumbnail": "https://i3.ytimg.com/vi/VQFbri9AXT0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=VQFbri9AXT0",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-5JLvoe0uqxQ",
-        "title": "All In Shards for Hero's Path!!!!  Raid: Shadow Legends",
-        "thumbnail": "https://i2.ytimg.com/vi/5JLvoe0uqxQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=5JLvoe0uqxQ",
-        "publishedAt": "2026-11-06"
+        "id": "vid-XSho9ksLZUs",
+        "title": "Will this Promo Code Work For You?",
+        "thumbnail": "https://i1.ytimg.com/vi/XSho9ksLZUs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=XSho9ksLZUs",
+        "publishedAt": "2026-11-13"
       },
       {
-        "id": "vid-bFUNCFmLxkA",
-        "title": "Get Unique Relics! Champion Training Tournament Guide Raid: Shadow Legends",
-        "thumbnail": "https://i3.ytimg.com/vi/bFUNCFmLxkA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=bFUNCFmLxkA",
-        "publishedAt": "2026-11-05"
+        "id": "vid-uvA5vIGurWk",
+        "title": "Will this Promo Code Work For You?",
+        "thumbnail": "https://i2.ytimg.com/vi/uvA5vIGurWk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=uvA5vIGurWk",
+        "publishedAt": "2026-11-13"
       },
       {
-        "id": "vid-zSK3yoKVukI",
-        "title": "Absolute BEST New Game You HAVE TO TRY!!  Invokers: Titan Legacy",
-        "thumbnail": "https://i3.ytimg.com/vi/zSK3yoKVukI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=zSK3yoKVukI",
-        "publishedAt": "2026-11-05"
+        "id": "vid-hcZRtTteeW0",
+        "title": "FREE CHAMP PROMO CODE maybe! + Deck of Fate Shard Pulls!",
+        "thumbnail": "https://i1.ytimg.com/vi/hcZRtTteeW0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=hcZRtTteeW0",
+        "publishedAt": "2026-11-13"
       },
       {
-        "id": "vid-gZkIwx09bzM",
-        "title": "RAID's Upcoming Pack Offers... What Are We Doing?!",
-        "thumbnail": "https://i4.ytimg.com/vi/gZkIwx09bzM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=gZkIwx09bzM",
-        "publishedAt": "2026-11-04"
+        "id": "vid-CRsx7y5BGFQ",
+        "title": "How He Beat Me… Now We Know!  Raid: Shadow Legends",
+        "thumbnail": "https://i4.ytimg.com/vi/CRsx7y5BGFQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=CRsx7y5BGFQ",
+        "publishedAt": "2026-11-12"
       },
       {
-        "id": "vid-dhFTIHh4aiM",
-        "title": "Tricks or Treats for my Shards!?!  Raid: Shadow Legends",
-        "thumbnail": "https://i1.ytimg.com/vi/dhFTIHh4aiM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=dhFTIHh4aiM",
-        "publishedAt": "2026-11-03"
+        "id": "vid-eM0c5Cvvjyg",
+        "title": "Did I get 3%'d in the Champion Training Tournament?  Raid: Shadow Legends",
+        "thumbnail": "https://i2.ytimg.com/vi/eM0c5Cvvjyg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=eM0c5Cvvjyg",
+        "publishedAt": "2026-11-11"
       },
       {
-        "id": "vid-UwvCUiqcyOA",
-        "title": "Martin Voids 300+ Raid: Shadow Legends",
-        "thumbnail": "https://i2.ytimg.com/vi/UwvCUiqcyOA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=UwvCUiqcyOA",
-        "publishedAt": "2026-11-02"
+        "id": "vid-dGS2STw3-2g",
+        "title": "You Won't Believe Why I Pulled Soulstones!!   Raid: Shadow Legends",
+        "thumbnail": "https://i1.ytimg.com/vi/dGS2STw3-2g/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=dGS2STw3-2g",
+        "publishedAt": "2026-11-10"
       },
       {
-        "id": "vid-gqBoZoHR9sI",
-        "title": "22 Remnants Making Me Sweat!  Raid: Shadow Legends",
-        "thumbnail": "https://i4.ytimg.com/vi/gqBoZoHR9sI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=gqBoZoHR9sI",
-        "publishedAt": "2026-11-01"
+        "id": "vid-V2eH6YWUOhg",
+        "title": "The CRAZIEST Champion Training Tournament I've Ever Done?!  Raid: Shadow Legends",
+        "thumbnail": "https://i3.ytimg.com/vi/V2eH6YWUOhg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=V2eH6YWUOhg",
+        "publishedAt": "2026-11-10"
       }
     ]
   }

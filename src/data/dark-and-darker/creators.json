@@ -315,11 +315,18 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-Zw7ymkvyMpI",
+        "title": "Predictions & hype for Early Access and beyond – HUNGER",
+        "thumbnail": "https://i3.ytimg.com/vi/Zw7ymkvyMpI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Zw7ymkvyMpI",
+        "publishedAt": "2026-11-11"
+      },
+      {
         "id": "vid-42Wd5G81ow8",
         "title": "Live yap about HUNGER's Open Beta, Early Access, and beyond!",
         "thumbnail": "https://i1.ytimg.com/vi/42Wd5G81ow8/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=42Wd5G81ow8",
-        "publishedAt": "2026-11-08"
+        "publishedAt": "2026-11-09"
       },
       {
         "id": "vid-PRkY61fdOmQ",
@@ -376,13 +383,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/_dfKsItRZXQ/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=_dfKsItRZXQ",
         "publishedAt": "2026-10-22"
-      },
-      {
-        "id": "vid-RrnS5IomYxo",
-        "title": "Early game solo pvp (with Hugo) – HUNGER closed beta",
-        "thumbnail": "https://i3.ytimg.com/vi/RrnS5IomYxo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=RrnS5IomYxo",
-        "publishedAt": "2026-10-20"
       }
     ]
   },
@@ -413,6 +413,13 @@
       "en"
     ],
     "latestVideos": [
+      {
+        "id": "vid-vSC4170N1_c",
+        "title": "LIFE SUPPORT | Dark and Darker",
+        "thumbnail": "https://i3.ytimg.com/vi/vSC4170N1_c/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=vSC4170N1_c",
+        "publishedAt": "2026-11-14"
+      },
       {
         "id": "vid-KDv475ZbxS4",
         "title": "I was SLEEPING on this weapon | HUNGER GAMEPLAY",
@@ -475,13 +482,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/NSGpMXtgOCA/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=NSGpMXtgOCA",
         "publishedAt": "2026-10-18"
-      },
-      {
-        "id": "vid-7MT61QzeDTo",
-        "title": "i need what?",
-        "thumbnail": "https://i4.ytimg.com/vi/7MT61QzeDTo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=7MT61QzeDTo",
-        "publishedAt": "2026-10-16"
       }
     ]
   }

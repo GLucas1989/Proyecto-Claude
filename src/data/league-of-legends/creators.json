@@ -24,6 +24,34 @@
     },
     "latestVideos": [
       {
+        "id": "vid-NFR7hreQRAU",
+        "title": "The Most BROKEN Change Nobody Noticed #leagueoflegends",
+        "thumbnail": "https://i3.ytimg.com/vi/NFR7hreQRAU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=NFR7hreQRAU",
+        "publishedAt": "2026-11-16"
+      },
+      {
+        "id": "vid-7sPm19ibUxw",
+        "title": "NEW TIER LIST for PATCH 26.23 - League of Legends",
+        "thumbnail": "https://i4.ytimg.com/vi/7sPm19ibUxw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=7sPm19ibUxw",
+        "publishedAt": "2026-11-16"
+      },
+      {
+        "id": "vid-x4611gs-nc0",
+        "title": "The ONLY Mid Guide You'll EVER Need - League of Legends!",
+        "thumbnail": "https://i1.ytimg.com/vi/x4611gs-nc0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=x4611gs-nc0",
+        "publishedAt": "2026-11-13"
+      },
+      {
+        "id": "vid-fcmAwSLdhJw",
+        "title": "ALL NEW CHANGES for PATCH 26.23 - League of Legends",
+        "thumbnail": "https://i3.ytimg.com/vi/fcmAwSLdhJw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=fcmAwSLdhJw",
+        "publishedAt": "2026-11-12"
+      },
+      {
         "id": "vid-Q_XjbYd_X3s",
         "title": "NEW UPDATED TIER LIST for PATCH 26.22! - League of Legends",
         "thumbnail": "https://i2.ytimg.com/vi/Q_XjbYd_X3s/hqdefault.jpg",
@@ -64,34 +92,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/VGRltHvTgjg/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=VGRltHvTgjg",
         "publishedAt": "2026-11-02"
-      },
-      {
-        "id": "vid-qq75k4JoM60",
-        "title": "17 Years Later, Players STILL Don't Know This... #leagueoflegends",
-        "thumbnail": "https://i2.ytimg.com/vi/qq75k4JoM60/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=qq75k4JoM60",
-        "publishedAt": "2026-11-01"
-      },
-      {
-        "id": "vid-e5VoPTIwOvA",
-        "title": "How Faker Outplays Better Mechanical Players (And How You Can Too)",
-        "thumbnail": "https://i2.ytimg.com/vi/e5VoPTIwOvA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=e5VoPTIwOvA",
-        "publishedAt": "2026-10-30"
-      },
-      {
-        "id": "vid-qlDOR5njHwU",
-        "title": "ALL NEW CHANGES for PATCH 26.22! - League of Legends",
-        "thumbnail": "https://i2.ytimg.com/vi/qlDOR5njHwU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=qlDOR5njHwU",
-        "publishedAt": "2026-10-29"
-      },
-      {
-        "id": "vid-2pC3FmEJAkU",
-        "title": "NEW UPDATED TIER LIST for PATCH 26.21! - League of Legends",
-        "thumbnail": "https://i3.ytimg.com/vi/2pC3FmEJAkU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=2pC3FmEJAkU",
-        "publishedAt": "2026-10-26"
       }
     ]
   },
@@ -124,6 +124,55 @@
     },
     "latestVideos": [
       {
+        "id": "vid-UEDaIZlsA2I",
+        "title": "THE MOST UNKILLABLE SINGED YOU WILL EVER WITNESS... (TANK THEIR ENTIRE TEAM)",
+        "thumbnail": "https://i2.ytimg.com/vi/UEDaIZlsA2I/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=UEDaIZlsA2I",
+        "publishedAt": "2026-11-15"
+      },
+      {
+        "id": "vid-_lx6cKNsfrU",
+        "title": "This Veigar build one shots you without using abilities (1000+ DAMAGE AUTO ATTACKS)",
+        "thumbnail": "https://i4.ytimg.com/vi/_lx6cKNsfrU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=_lx6cKNsfrU",
+        "publishedAt": "2026-11-14"
+      },
+      {
+        "id": "vid-LR7tVBAK5Q8",
+        "title": "Pantheon but I apply 30 ON HIT EFFECTS with a single ability (YOU GET ONE SHOT)",
+        "thumbnail": "https://i1.ytimg.com/vi/LR7tVBAK5Q8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=LR7tVBAK5Q8",
+        "publishedAt": "2026-11-13"
+      },
+      {
+        "id": "vid-sr3AH6CvVbw",
+        "title": "FULL AP NUNU IS THE FINAL BOSS OF ONE SHOT BUILDS! (PRESS R AND NUKE THEIR TEAM)",
+        "thumbnail": "https://i4.ytimg.com/vi/sr3AH6CvVbw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=sr3AH6CvVbw",
+        "publishedAt": "2026-11-12"
+      },
+      {
+        "id": "vid-3BmeK29skyM",
+        "title": "Draven but I'm full build in 19 minutes and spawn kill the enemies (MOST FED GAME EVER)",
+        "thumbnail": "https://i4.ytimg.com/vi/3BmeK29skyM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=3BmeK29skyM",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "id": "vid-feq2RCxZTTs",
+        "title": "I made this Vel'Koz have a mental breakdown with AP Nautilus mid (HE WAS SO MAD)",
+        "thumbnail": "https://i3.ytimg.com/vi/feq2RCxZTTs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=feq2RCxZTTs",
+        "publishedAt": "2026-11-10"
+      },
+      {
+        "id": "vid-zRiBGbTmGTc",
+        "title": "Nobody respects my full AP Nami mid build... until they get one shot",
+        "thumbnail": "https://i3.ytimg.com/vi/zRiBGbTmGTc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=zRiBGbTmGTc",
+        "publishedAt": "2026-11-09"
+      },
+      {
         "id": "vid-gA3j7PWwYjE",
         "title": "AURELION SOL BUT I SCALE PERFECTLY FOR 40 MINUTES STRAIGHT (ENEMY TEAM IS SCREWED)",
         "thumbnail": "https://i4.ytimg.com/vi/gA3j7PWwYjE/hqdefault.jpg",
@@ -143,55 +192,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/Pp9LInod_H8/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=Pp9LInod_H8",
         "publishedAt": "2026-11-06"
-      },
-      {
-        "id": "vid-CNwWHAyyg88",
-        "title": "THE MEL REWORK IS HERE AND OH MY GOD IT'S BROKEN... (0 COOLDOWNS NOW?!)",
-        "thumbnail": "https://i4.ytimg.com/vi/CNwWHAyyg88/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=CNwWHAyyg88",
-        "publishedAt": "2026-11-05"
-      },
-      {
-        "id": "vid-RMpBUK_f9U0",
-        "title": "This game will have you on the edge of your seat...",
-        "thumbnail": "https://i3.ytimg.com/vi/RMpBUK_f9U0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=RMpBUK_f9U0",
-        "publishedAt": "2026-11-04"
-      },
-      {
-        "id": "vid-YqRahxLUUtM",
-        "title": "🔴LIVE - VIEWER GAMES",
-        "thumbnail": "https://i2.ytimg.com/vi/YqRahxLUUtM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=YqRahxLUUtM",
-        "publishedAt": "2026-11-04"
-      },
-      {
-        "id": "vid-BaxlvIw2YYM",
-        "title": "This was the BEST Miss Fortune game I've ever uploaded... (THEY BUFFED HER ULT)",
-        "thumbnail": "https://i3.ytimg.com/vi/BaxlvIw2YYM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=BaxlvIw2YYM",
-        "publishedAt": "2026-11-03"
-      },
-      {
-        "id": "vid-PAjbrYp3rHw",
-        "title": "🔴LIVE - RANKED CLIMB CHALLENGER",
-        "thumbnail": "https://i1.ytimg.com/vi/PAjbrYp3rHw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=PAjbrYp3rHw",
-        "publishedAt": "2026-11-03"
-      },
-      {
-        "id": "vid-mO-9KQULbyI",
-        "title": "🔴LIVE - VIEWER GAMES",
-        "thumbnail": "https://i2.ytimg.com/vi/mO-9KQULbyI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=mO-9KQULbyI",
-        "publishedAt": "2026-11-03"
-      },
-      {
-        "id": "vid-49DX9ACzCC4",
-        "title": "The enemies picked all AD champs, so I locked in Taric and became unkillable",
-        "thumbnail": "https://i1.ytimg.com/vi/49DX9ACzCC4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=49DX9ACzCC4",
-        "publishedAt": "2026-11-02"
       }
     ]
   },
@@ -281,74 +281,74 @@
     },
     "latestVideos": [
       {
-        "id": "vid-Av7UNlD5hAA",
-        "title": "✅T1 vs BLG WORLDS SEMIFINALS✅LPL vs LCK GRAND FINALS OR T1 vs GENG? CINEMA✅",
-        "thumbnail": "https://i2.ytimg.com/vi/Av7UNlD5hAA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Av7UNlD5hAA",
-        "publishedAt": "2026-11-09"
+        "id": "vid-WvIUIutIR0Y",
+        "title": "While They're Out Partying Btw...",
+        "thumbnail": "https://i4.ytimg.com/vi/WvIUIutIR0Y/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=WvIUIutIR0Y",
+        "publishedAt": "2026-11-16"
       },
       {
-        "id": "vid-r5EqZxWbVKM",
-        "title": "THE MOST INSANE WOMBO COMBO AT WORLDS",
-        "thumbnail": "https://i3.ytimg.com/vi/r5EqZxWbVKM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=r5EqZxWbVKM",
-        "publishedAt": "2026-11-09"
+        "id": "vid-nz7rAPT_Y34",
+        "title": "I tried WoW: Forever for the first time.. it was PEAK",
+        "thumbnail": "https://i3.ytimg.com/vi/nz7rAPT_Y34/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=nz7rAPT_Y34",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-0Ug2BQUd2QU",
-        "title": "T1 PLOT ARMOR INSANE 😭😭😭",
-        "thumbnail": "https://i1.ytimg.com/vi/0Ug2BQUd2QU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=0Ug2BQUd2QU",
-        "publishedAt": "2026-11-09"
+        "id": "vid-rxVfhb0nZqY",
+        "title": "Doublelift's Controversial Take on BLG vs Gen G",
+        "thumbnail": "https://i3.ytimg.com/vi/rxVfhb0nZqY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=rxVfhb0nZqY",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-_wWbhF8-0go",
-        "title": "✅GEN vs IG WORLDS COSTREAM OF DESTINY✅IS CHOVY GOING TO MAKE HIS FIRST WORLD FINALS?✅",
-        "thumbnail": "https://i4.ytimg.com/vi/_wWbhF8-0go/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=_wWbhF8-0go",
-        "publishedAt": "2026-11-08"
+        "id": "vid-3YsnYt3eKuI",
+        "title": "Doublelift Was So Shocked That He Had Never Seen This Before...",
+        "thumbnail": "https://i4.ytimg.com/vi/3YsnYt3eKuI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=3YsnYt3eKuI",
+        "publishedAt": "2026-11-13"
       },
       {
-        "id": "vid-MwEAPt04nHQ",
-        "title": "Doublelift Reacts to the FINAL Fight Between IG vs Gen G",
-        "thumbnail": "https://i2.ytimg.com/vi/MwEAPt04nHQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=MwEAPt04nHQ",
-        "publishedAt": "2026-11-08"
+        "id": "vid-OpGHMO3PLDg",
+        "title": "WHEN IN DOUBT.. BUILD CRIT KAI'SA",
+        "thumbnail": "https://i4.ytimg.com/vi/OpGHMO3PLDg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=OpGHMO3PLDg",
+        "publishedAt": "2026-11-12"
       },
       {
-        "id": "vid-Gf76uFU-o-U",
-        "title": "I AM THE BEST ZERI MAIN IN CHALLENGER",
-        "thumbnail": "https://i4.ytimg.com/vi/Gf76uFU-o-U/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Gf76uFU-o-U",
-        "publishedAt": "2026-11-07"
+        "id": "vid-luklcWqMKas",
+        "title": "Doublelift Outplays So Hard That They Couldn't Believe It...",
+        "thumbnail": "https://i1.ytimg.com/vi/luklcWqMKas/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=luklcWqMKas",
+        "publishedAt": "2026-11-12"
       },
       {
-        "id": "vid-z22GOBfX8Bc",
-        "title": "This Is Why T1 Keria and T1 Peyz Are The BEST Bot Lane in the World..",
-        "thumbnail": "https://i3.ytimg.com/vi/z22GOBfX8Bc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=z22GOBfX8Bc",
-        "publishedAt": "2026-11-07"
+        "id": "vid-QLD2SltXnTY",
+        "title": "How Doublelift Broke NA’s Top 10 Lobby",
+        "thumbnail": "https://i2.ytimg.com/vi/QLD2SltXnTY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=QLD2SltXnTY",
+        "publishedAt": "2026-11-11"
       },
       {
-        "id": "vid-rLZ0uvccvZk",
-        "title": "✅T1 vs KC WORLDS COSTREAM✅IS TODAY THE DAY WE GET 1 CLOSE QUARTERFINALS MATCH?✅",
-        "thumbnail": "https://i3.ytimg.com/vi/rLZ0uvccvZk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=rLZ0uvccvZk",
-        "publishedAt": "2026-11-07"
+        "id": "vid-L9eoKY3p6HU",
+        "title": "✅DEFENDING AMERICA FROM E*ROPEANS✅LAST DAY, TOMORROW 1 WEEK TRIP TO NYC FOR WORLDS ✅",
+        "thumbnail": "https://i1.ytimg.com/vi/L9eoKY3p6HU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=L9eoKY3p6HU",
+        "publishedAt": "2026-11-11"
       },
       {
-        "id": "vid-ITLUag241kc",
-        "title": "✅ALL AMERICAN LEAGUE PLAYER TRIES WoW: Forever (FIRST TIME) #WoW_Partner !WoWF✅",
-        "thumbnail": "https://i2.ytimg.com/vi/ITLUag241kc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ITLUag241kc",
-        "publishedAt": "2026-11-06"
+        "id": "vid-rMHK34w_O_U",
+        "title": "XAYAH IS THE HIDDEN GEM OF ADC PICKS",
+        "thumbnail": "https://i3.ytimg.com/vi/rMHK34w_O_U/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=rMHK34w_O_U",
+        "publishedAt": "2026-11-10"
       },
       {
-        "id": "vid-m6vE1QYdQl4",
-        "title": "Doublelift Couldn't Believe Bin's INSANE Outplay...",
-        "thumbnail": "https://i2.ytimg.com/vi/m6vE1QYdQl4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=m6vE1QYdQl4",
-        "publishedAt": "2026-11-06"
+        "id": "vid-fOfRHW-QyVo",
+        "title": "Doublelift Reveals his Salary as a Pro Player",
+        "thumbnail": "https://i3.ytimg.com/vi/fOfRHW-QyVo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=fOfRHW-QyVo",
+        "publishedAt": "2026-11-10"
       }
     ]
   },
@@ -474,6 +474,34 @@
     },
     "latestVideos": [
       {
+        "id": "vid-zFQAd3aXb2E",
+        "title": "POV You're the League of Legends Worlds Photographer 🏆",
+        "thumbnail": "https://i3.ytimg.com/vi/zFQAd3aXb2E/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=zFQAd3aXb2E",
+        "publishedAt": "2026-11-15"
+      },
+      {
+        "id": "vid-6Z_wLmsOSBY",
+        "title": "This Briar Took a Bite Out of Worlds Fan Fest",
+        "thumbnail": "https://i3.ytimg.com/vi/6Z_wLmsOSBY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=6Z_wLmsOSBY",
+        "publishedAt": "2026-11-14"
+      },
+      {
+        "id": "vid-OiVIm-0Pack",
+        "title": "Can You Guess These League Songs Instantly?",
+        "thumbnail": "https://i4.ytimg.com/vi/OiVIm-0Pack/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=OiVIm-0Pack",
+        "publishedAt": "2026-11-14"
+      },
+      {
+        "id": "vid-rcr3JHCpIl4",
+        "title": "“Night, Mooncake” Sett & Aphelios art by jjolee on center stage at Worlds 2026 Fan Fest",
+        "thumbnail": "https://i3.ytimg.com/vi/rcr3JHCpIl4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=rcr3JHCpIl4",
+        "publishedAt": "2026-11-13"
+      },
+      {
         "id": "vid-XIsgmpXY6-o",
         "title": "This Team is Absolutely Winning VALORANT Champs",
         "thumbnail": "https://i1.ytimg.com/vi/XIsgmpXY6-o/hqdefault.jpg",
@@ -514,34 +542,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/wHaOqwtemgI/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=wHaOqwtemgI",
         "publishedAt": "2026-09-17"
-      },
-      {
-        "id": "vid-EC7HaJ5bNbk",
-        "title": "Marc Merrill on Riot’s MMO during PAX West",
-        "thumbnail": "https://i2.ytimg.com/vi/EC7HaJ5bNbk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=EC7HaJ5bNbk",
-        "publishedAt": "2026-09-05"
-      },
-      {
-        "id": "vid-wHCFi4a-4zs",
-        "title": "It All Comes Down to the Kinematics",
-        "thumbnail": "https://i4.ytimg.com/vi/wHCFi4a-4zs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=wHCFi4a-4zs",
-        "publishedAt": "2026-08-08"
-      },
-      {
-        "id": "vid-jHAQCGvQezY",
-        "title": "Swing That Sword Like Viego in Super Art Power Hour",
-        "thumbnail": "https://i3.ytimg.com/vi/jHAQCGvQezY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=jHAQCGvQezY",
-        "publishedAt": "2026-08-07"
-      },
-      {
-        "id": "vid-mIbJ0CPTZnc",
-        "title": "Riot Artists Imagine Viego in League Classic - Super Art Power Hour Ep. 14",
-        "thumbnail": "https://i2.ytimg.com/vi/mIbJ0CPTZnc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=mIbJ0CPTZnc",
-        "publishedAt": "2026-08-06"
       }
     ]
   },
@@ -569,74 +569,74 @@
     },
     "latestVideos": [
       {
-        "id": "vid-EG2_IR5g_HY",
-        "title": "K/DA, DJ Sona - GIRLS  ft. Sophie Powers, Sorana, Royal & the Serpent (Official Video)",
-        "thumbnail": "https://i2.ytimg.com/vi/EG2_IR5g_HY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=EG2_IR5g_HY",
-        "publishedAt": "2026-11-05"
+        "id": "vid-BtSRkAoFvpE",
+        "title": "Dantes and AloisNL blind rank league of legends",
+        "thumbnail": "https://i3.ytimg.com/vi/BtSRkAoFvpE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=BtSRkAoFvpE",
+        "publishedAt": "2026-11-16"
       },
       {
-        "id": "vid-xl307wZk41E",
-        "title": "K/DA, DJ Sona - GIRLS  ft. Sophie Powers, Sorana, Royal & the Serpent (Official Video)",
-        "thumbnail": "https://i1.ytimg.com/vi/xl307wZk41E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=xl307wZk41E",
-        "publishedAt": "2026-11-05"
+        "id": "vid-Xz4_Tzs46c0",
+        "title": "League of Legends: New Dawn Teaser",
+        "thumbnail": "https://i1.ytimg.com/vi/Xz4_Tzs46c0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Xz4_Tzs46c0",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-nsvxVlbYMxg",
-        "title": "a final spark for the ages @OvileeMay",
-        "thumbnail": "https://i3.ytimg.com/vi/nsvxVlbYMxg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=nsvxVlbYMxg",
-        "publishedAt": "2026-11-02"
+        "id": "vid-vs3p3mNhRXo",
+        "title": "League of Legends: New Dawn Teaser",
+        "thumbnail": "https://i3.ytimg.com/vi/vs3p3mNhRXo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=vs3p3mNhRXo",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-0H6J_KqQ61U",
-        "title": "canonically accurate Kalista play @harpoon8009",
-        "thumbnail": "https://i1.ytimg.com/vi/0H6J_KqQ61U/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=0H6J_KqQ61U",
-        "publishedAt": "2026-10-29"
+        "id": "vid-cFKuI44vV2A",
+        "title": "True Damage - Know My Name | Worlds 2026 Final Opening Ceremony Presented by Mastercard",
+        "thumbnail": "https://i4.ytimg.com/vi/cFKuI44vV2A/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=cFKuI44vV2A",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-nsJfkcNajd4",
-        "title": "here’s how the splash art for K/DA FIRESTARTER Akali was made",
-        "thumbnail": "https://i3.ytimg.com/vi/nsJfkcNajd4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=nsJfkcNajd4",
-        "publishedAt": "2026-10-28"
+        "id": "vid-jMwTbhCguVc",
+        "title": "K/DA - FIRESTARTER | Worlds 2026 Final Opening Ceremony Presented by Mastercard",
+        "thumbnail": "https://i3.ytimg.com/vi/jMwTbhCguVc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=jMwTbhCguVc",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-nCy_afBC9z0",
-        "title": "K/DA - NEVER GOING BACK - Official Visualizer",
-        "thumbnail": "https://i3.ytimg.com/vi/nCy_afBC9z0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=nCy_afBC9z0",
-        "publishedAt": "2026-10-28"
+        "id": "vid-NHyb2IheqP0",
+        "title": "K/DA Medley | Worlds 2026 Final Opening Ceremony Presented by Mastercard",
+        "thumbnail": "https://i3.ytimg.com/vi/NHyb2IheqP0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=NHyb2IheqP0",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-WZpcuRYP26E",
-        "title": "K/DA - NEVER GOING BACK ft. MIYEON and SOYEON of i-dle (Official Visualizer)",
-        "thumbnail": "https://i4.ytimg.com/vi/WZpcuRYP26E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=WZpcuRYP26E",
-        "publishedAt": "2026-10-28"
+        "id": "vid-LQtV-iOwijY",
+        "title": "Worlds 2026 Final Opening Ceremony ft. K/DA and True Damage | Presented by Mastercard",
+        "thumbnail": "https://i1.ytimg.com/vi/LQtV-iOwijY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-ynecRPc41fY",
-        "title": "that satchel just needed a bit more charge @Pikabooirl",
-        "thumbnail": "https://i2.ytimg.com/vi/ynecRPc41fY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ynecRPc41fY",
-        "publishedAt": "2026-10-27"
+        "id": "vid-gHgXsTdtF9c",
+        "title": "someone call the firefighters",
+        "thumbnail": "https://i4.ytimg.com/vi/gHgXsTdtF9c/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=gHgXsTdtF9c",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-hC3sRQqfdKQ",
-        "title": "The #FIRESTARTER Chroma for Music Fan Gragas is available in the Mythic Shop with Patch 26.22 #kda",
-        "thumbnail": "https://i1.ytimg.com/vi/hC3sRQqfdKQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=hC3sRQqfdKQ",
-        "publishedAt": "2026-10-26"
+        "id": "vid-F-r-ebBS1Fo",
+        "title": "beat drop beat-beat drop",
+        "thumbnail": "https://i3.ytimg.com/vi/F-r-ebBS1Fo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=F-r-ebBS1Fo",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-pBnrPCPzfEM",
-        "title": "The Shadow Isles Rise in League Classic",
-        "thumbnail": "https://i1.ytimg.com/vi/pBnrPCPzfEM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=pBnrPCPzfEM",
-        "publishedAt": "2026-10-26"
+        "id": "vid-Tx0uI6mGqC0",
+        "title": "K/DA brings the heat",
+        "thumbnail": "https://i1.ytimg.com/vi/Tx0uI6mGqC0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Tx0uI6mGqC0",
+        "publishedAt": "2026-11-14"
       }
     ]
   },
@@ -663,74 +663,74 @@
     },
     "latestVideos": [
       {
-        "id": "vid-G2Sygq9XF0g",
-        "title": "ON SINGS THE SERENADE OF T1'S LOSS",
-        "thumbnail": "https://i4.ytimg.com/vi/G2Sygq9XF0g/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=G2Sygq9XF0g",
-        "publishedAt": "2026-11-09"
+        "id": "vid-GkgCA7ziXkY",
+        "title": "Bin's FULL GAME 4 Pro View",
+        "thumbnail": "https://i4.ytimg.com/vi/GkgCA7ziXkY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=GkgCA7ziXkY",
+        "publishedAt": "2026-11-16"
       },
       {
-        "id": "vid-RGQAEdkpMJQ",
-        "title": "BLG RETURN TO THE FINAL STAGE",
-        "thumbnail": "https://i3.ytimg.com/vi/RGQAEdkpMJQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=RGQAEdkpMJQ",
-        "publishedAt": "2026-11-09"
+        "id": "vid-ybUKopB1U0M",
+        "title": "It's moments like these...",
+        "thumbnail": "https://i2.ytimg.com/vi/ybUKopB1U0M/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ybUKopB1U0M",
+        "publishedAt": "2026-11-16"
       },
       {
-        "id": "vid-FvU1MrDodME",
-        "title": "PURE EMOTION!",
-        "thumbnail": "https://i3.ytimg.com/vi/FvU1MrDodME/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=FvU1MrDodME",
-        "publishedAt": "2026-11-09"
+        "id": "vid-3vl4c2NoCxE",
+        "title": "The cheers from around the WORLD",
+        "thumbnail": "https://i4.ytimg.com/vi/3vl4c2NoCxE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=3vl4c2NoCxE",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-LgiefI3GNbw",
-        "title": "Semifinals Day 2 Highlights | Worlds 2026",
-        "thumbnail": "https://i1.ytimg.com/vi/LgiefI3GNbw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=LgiefI3GNbw",
-        "publishedAt": "2026-11-09"
+        "id": "vid-BKx4D6I5wq4",
+        "title": "Porter Robinson had a plan, and it wasn't in Dillon Francis's favor...",
+        "thumbnail": "https://i3.ytimg.com/vi/BKx4D6I5wq4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=BKx4D6I5wq4",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-Oz1Bm6ca6aw",
-        "title": "BLG MAKE IT TO FINALS",
-        "thumbnail": "https://i4.ytimg.com/vi/Oz1Bm6ca6aw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Oz1Bm6ca6aw",
-        "publishedAt": "2026-11-09"
+        "id": "vid-ti1EwTZyfN8",
+        "title": "The Most ICONIC Plays from the Worlds Finals | Worlds 2026",
+        "thumbnail": "https://i1.ytimg.com/vi/ti1EwTZyfN8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ti1EwTZyfN8",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-IpiQSz1RLkQ",
-        "title": "T1 vs. BLG | WORLDS 2026 | Semifinals | Day 02",
-        "thumbnail": "https://i2.ytimg.com/vi/IpiQSz1RLkQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=IpiQSz1RLkQ",
-        "publishedAt": "2026-11-09"
+        "id": "vid-5mx1_Rm5sJY",
+        "title": "It’s a Curtain Call for KNIGHT",
+        "thumbnail": "https://i2.ytimg.com/vi/5mx1_Rm5sJY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=5mx1_Rm5sJY",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-gf50dvLAORc",
-        "title": "T1 vs BLG | WORLDS 2026 | Semis Day 2",
-        "thumbnail": "https://i4.ytimg.com/vi/gf50dvLAORc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=gf50dvLAORc",
-        "publishedAt": "2026-11-09"
+        "id": "vid-yAt6ymyo8Hc",
+        "title": "Knight’s FULL GAME 4 Pro View",
+        "thumbnail": "https://i2.ytimg.com/vi/yAt6ymyo8Hc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=yAt6ymyo8Hc",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-O8ic8eRgsCs",
-        "title": "VERTICAL | T1 vs BLG | WORLDS 2026 | Semis Day 2",
-        "thumbnail": "https://i4.ytimg.com/vi/O8ic8eRgsCs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=O8ic8eRgsCs",
-        "publishedAt": "2026-11-09"
+        "id": "vid-qIXrIRpwQc8",
+        "title": "so in vogue",
+        "thumbnail": "https://i2.ytimg.com/vi/qIXrIRpwQc8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=qIXrIRpwQc8",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-kO05zhe9zmU",
-        "title": "The song that was heard throughout LPL HISTORY",
-        "thumbnail": "https://i4.ytimg.com/vi/kO05zhe9zmU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=kO05zhe9zmU",
-        "publishedAt": "2026-11-09"
+        "id": "vid-NxXseeBQ_0M",
+        "title": "Viper will write his own story",
+        "thumbnail": "https://i3.ytimg.com/vi/NxXseeBQ_0M/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=NxXseeBQ_0M",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-hq1jnWPdZks",
-        "title": "A MOMENT THE LPL WILL NEVER FORGET",
-        "thumbnail": "https://i1.ytimg.com/vi/hq1jnWPdZks/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=hq1jnWPdZks",
-        "publishedAt": "2026-11-09"
+        "id": "vid-CvOG7Avmozs",
+        "title": "Bin: \"We made the impossible possible.\" #leagueoflegends #lolesports #Worlds2026 #esports",
+        "thumbnail": "https://i4.ytimg.com/vi/CvOG7Avmozs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=CvOG7Avmozs",
+        "publishedAt": "2026-11-15"
       }
     ]
   },
@@ -756,6 +756,13 @@
       "twitter": "LCSOfficial"
     },
     "latestVideos": [
+      {
+        "id": "vid-oPG_tM-ojxQ",
+        "title": "Worlds 2026 Finals Predictions!",
+        "thumbnail": "https://i4.ytimg.com/vi/oPG_tM-ojxQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=oPG_tM-ojxQ",
+        "publishedAt": "2026-11-12"
+      },
       {
         "id": "vid-xE0vtIg5jsY",
         "title": "Worlds Knockouts Reflections and Worlds Final Preview! | The Dive Driven by Kia",
@@ -818,13 +825,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/2TEUVwiPO_Y/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=2TEUVwiPO_Y",
         "publishedAt": "2026-10-31"
-      },
-      {
-        "id": "vid-eNMSfcLs4wg",
-        "title": "World Champion Nami ult 🌊🌊🌊",
-        "thumbnail": "https://i2.ytimg.com/vi/eNMSfcLs4wg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=eNMSfcLs4wg",
-        "publishedAt": "2026-10-30"
       }
     ]
   },
@@ -850,6 +850,20 @@
       "twitter": "LEC"
     },
     "latestVideos": [
+      {
+        "id": "vid-WX04UMnCle8",
+        "title": "Did ANYBODY read the memo??",
+        "thumbnail": "https://i4.ytimg.com/vi/WX04UMnCle8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=WX04UMnCle8",
+        "publishedAt": "2026-11-16"
+      },
+      {
+        "id": "vid-VImxw3HoGH8",
+        "title": "The memo! | LEC in 2027",
+        "thumbnail": "https://i3.ytimg.com/vi/VImxw3HoGH8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=VImxw3HoGH8",
+        "publishedAt": "2026-11-16"
+      },
       {
         "id": "vid-teSGtdcHLFc",
         "title": "The iconic QuAaAaAdra kill | LEC Worlds Throwback",
@@ -905,20 +919,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/uG72_l-scwo/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=uG72_l-scwo",
         "publishedAt": "2026-10-24"
-      },
-      {
-        "id": "vid-wx4HUK-tf8Q",
-        "title": "CANNA. GETS. THEM. ALL. #worlds2026  #leagueoflegends #lolesports",
-        "thumbnail": "https://i4.ytimg.com/vi/wx4HUK-tf8Q/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=wx4HUK-tf8Q",
-        "publishedAt": "2026-10-23"
-      },
-      {
-        "id": "vid-xIR6mtYfZt4",
-        "title": "MKOI starting Swiss Stage right ⚔️ #Worlds2026 #lolesports  #leagueoflegends",
-        "thumbnail": "https://i1.ytimg.com/vi/xIR6mtYfZt4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=xIR6mtYfZt4",
-        "publishedAt": "2026-10-23"
       }
     ]
   },
@@ -945,74 +945,74 @@
     },
     "latestVideos": [
       {
-        "id": "vid-mNk51Z-okD4",
-        "title": "T1 vs BLG | 녹아웃 스테이지 4강 Day6 | 2026 월드 챔피언십",
-        "thumbnail": "https://i2.ytimg.com/vi/mNk51Z-okD4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=mNk51Z-okD4",
-        "publishedAt": "2026-11-09"
+        "id": "vid-H_DTlfXKjlA",
+        "title": "[미방송분] BLG Daeny 인터뷰 | 결승전 | 2026 월드 챔피언십",
+        "thumbnail": "https://i1.ytimg.com/vi/H_DTlfXKjlA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=H_DTlfXKjlA",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-rQTHR3aL0SE",
-        "title": "BLG vs T1 매치 하이라이트 | 녹아웃 4강 Day6 | 2026 월드 챔피언십",
-        "thumbnail": "https://i3.ytimg.com/vi/rQTHR3aL0SE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=rQTHR3aL0SE",
-        "publishedAt": "2026-11-09"
+        "id": "vid-qQ4QqT20Ibs",
+        "title": "GEN vs BLG | 결승전 | 2026 월드 챔피언십",
+        "thumbnail": "https://i2.ytimg.com/vi/qQ4QqT20Ibs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=qQ4QqT20Ibs",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-EZC69nAoOMs",
-        "title": "Thank you, T1 | BLG vs T1 게임 4 하이라이트 | 녹아웃 4강 Day6 | 2026 월드 챔피언십",
-        "thumbnail": "https://i2.ytimg.com/vi/EZC69nAoOMs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=EZC69nAoOMs",
-        "publishedAt": "2026-11-09"
+        "id": "vid-qhldObL8zpY",
+        "title": "GEN vs BLG 매치 하이라이트 | 결승전 | 2026 월드 챔피언십",
+        "thumbnail": "https://i2.ytimg.com/vi/qhldObL8zpY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=qhldObL8zpY",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-HOp2QIU8Km0",
-        "title": "음바페이커",
-        "thumbnail": "https://i1.ytimg.com/vi/HOp2QIU8Km0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=HOp2QIU8Km0",
-        "publishedAt": "2026-11-09"
+        "id": "vid-huFH_r9JjPA",
+        "title": "Thank you, GEN | GEN vs BLG 게임 4 하이라이트 | 결승전 | 2026 월드 챔피언십",
+        "thumbnail": "https://i1.ytimg.com/vi/huFH_r9JjPA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=huFH_r9JjPA",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-r503bsF16-o",
-        "title": "텍사스 지각변동 | BLG vs T1 게임 3 하이라이트 | 녹아웃 4강 Day6 | 2026 월드 챔피언십",
-        "thumbnail": "https://i3.ytimg.com/vi/r503bsF16-o/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=r503bsF16-o",
-        "publishedAt": "2026-11-09"
+        "id": "vid-IDphkfcoWIU",
+        "title": "규격 외 자야",
+        "thumbnail": "https://i2.ytimg.com/vi/IDphkfcoWIU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=IDphkfcoWIU",
+        "publishedAt": "2026-11-15"
       },
       {
-        "id": "vid-_-As6x1zioY",
-        "title": "협곡의 주인",
-        "thumbnail": "https://i4.ytimg.com/vi/_-As6x1zioY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=_-As6x1zioY",
-        "publishedAt": "2026-11-09"
+        "id": "vid-4VxN0M6zgyI",
+        "title": "룰러의 그날",
+        "thumbnail": "https://i1.ytimg.com/vi/4VxN0M6zgyI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=4VxN0M6zgyI",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid--ci-Ursh0XQ",
-        "title": "또 당신입니까 | BLG vs T1 게임 2 하이라이트 | 녹아웃 4강 Day6 | 2026 월드 챔피언십",
-        "thumbnail": "https://i2.ytimg.com/vi/-ci-Ursh0XQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=-ci-Ursh0XQ",
-        "publishedAt": "2026-11-09"
+        "id": "vid--_AagknPhzM",
+        "title": "나는 양대인 밴픽의 신 | GEN vs BLG 게임 3 하이라이트 | 결승전 | 2026 월드 챔피언십",
+        "thumbnail": "https://i2.ytimg.com/vi/-_AagknPhzM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=-_AagknPhzM",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-dIKGNynTfpo",
-        "title": "줘 띵! | BLG vs T1 게임 1 하이라이트 | 녹아웃 4강 Day6 | 2026 월드 챔피언십",
-        "thumbnail": "https://i1.ytimg.com/vi/dIKGNynTfpo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=dIKGNynTfpo",
-        "publishedAt": "2026-11-08"
+        "id": "vid-0M8OHe5hCQU",
+        "title": "강타싸움의 신",
+        "thumbnail": "https://i1.ytimg.com/vi/0M8OHe5hCQU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0M8OHe5hCQU",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-ESJfV8ePJF8",
-        "title": "필연의 숙적 | 녹아웃 Day6 티저 | 2026 월드 챔피언십",
-        "thumbnail": "https://i2.ytimg.com/vi/ESJfV8ePJF8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ESJfV8ePJF8",
-        "publishedAt": "2026-11-08"
+        "id": "vid-_GYxI96jyH0",
+        "title": "스킬 적중률 100%",
+        "thumbnail": "https://i4.ytimg.com/vi/_GYxI96jyH0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=_GYxI96jyH0",
+        "publishedAt": "2026-11-14"
       },
       {
-        "id": "vid-lWP0gn0yl24",
-        "title": "곰은 사람을 찢어 | 월즈 매드무비 녹아웃 4강 Day5 | 2026 월드 챔피언십",
-        "thumbnail": "https://i1.ytimg.com/vi/lWP0gn0yl24/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=lWP0gn0yl24",
-        "publishedAt": "2026-11-08"
+        "id": "vid-PKf7Dzxeshs",
+        "title": "BOMBADARA! | GEN vs BLG 게임 2 하이라이트 | 결승전 | 2026 월드 챔피언십",
+        "thumbnail": "https://i1.ytimg.com/vi/PKf7Dzxeshs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=PKf7Dzxeshs",
+        "publishedAt": "2026-11-14"
       }
     ]
   },
@@ -1061,6 +1061,20 @@
       "youtube": "https://www.youtube.com/@todayonthekoreanserver"
     },
     "latestVideos": [
+      {
+        "id": "vid-IT6pp_M3_vM",
+        "title": "T1 Faker Vs Tyler1 in NA SoloQ - WORLDS BOOTCAMP NA SoloQ Highlights",
+        "thumbnail": "https://i2.ytimg.com/vi/IT6pp_M3_vM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=IT6pp_M3_vM",
+        "publishedAt": "2026-11-13"
+      },
+      {
+        "id": "vid-SXXTJnvNO1w",
+        "title": "T1 Faker (Locke) - WORLDS BOOTCAMP NA SoloQ 티원관전방",
+        "thumbnail": "https://i4.ytimg.com/vi/SXXTJnvNO1w/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=SXXTJnvNO1w",
+        "publishedAt": "2026-11-09"
+      },
       {
         "id": "vid-m6l0AXPrdes",
         "title": "T1 Faker (Locke) - WORLDS BOOTCAMP NA SoloQ 티원관전방",
@@ -1116,20 +1130,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/TETfp1NAj5Y/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=TETfp1NAj5Y",
         "publishedAt": "2026-11-05"
-      },
-      {
-        "id": "vid-WuR3F8aYs8I",
-        "title": "DK ShowMaker (Akali) - WORLDS BOOTCAMP NA SoloQ",
-        "thumbnail": "https://i4.ytimg.com/vi/WuR3F8aYs8I/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=WuR3F8aYs8I",
-        "publishedAt": "2026-11-04"
-      },
-      {
-        "id": "vid-OsiGigCOGKY",
-        "title": "T1 Faker (Ryze) - WORLDS BOOTCAMP NA SoloQ 티원관전방",
-        "thumbnail": "https://i4.ytimg.com/vi/OsiGigCOGKY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=OsiGigCOGKY",
-        "publishedAt": "2026-11-02"
       }
     ]
   },

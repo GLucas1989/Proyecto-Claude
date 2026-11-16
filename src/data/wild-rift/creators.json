@@ -69,6 +69,27 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-6v6TWdLIYfQ",
+        "title": "When LOL Players Make GODLIKE Predictions... #3",
+        "thumbnail": "https://i3.ytimg.com/vi/6v6TWdLIYfQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=6v6TWdLIYfQ",
+        "publishedAt": "2026-11-14"
+      },
+      {
+        "id": "vid-jiznE39i2l0",
+        "title": "IMPOSSIBLE ESCAPE MOMENTS IN LEAGUE OF LEGENDS",
+        "thumbnail": "https://i3.ytimg.com/vi/jiznE39i2l0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=jiznE39i2l0",
+        "publishedAt": "2026-11-11"
+      },
+      {
+        "id": "vid-oZ1ixyJhW5E",
+        "title": "League of Legends MOST VIEWED Twitch Clips Of The Week! #31",
+        "thumbnail": "https://i4.ytimg.com/vi/oZ1ixyJhW5E/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=oZ1ixyJhW5E",
+        "publishedAt": "2026-11-09"
+      },
+      {
         "id": "vid-x1FAEbJdrBo",
         "title": "FUNNIEST MOMENTS IN LEAGUE OF LEGENDS #72",
         "thumbnail": "https://i1.ytimg.com/vi/x1FAEbJdrBo/hqdefault.jpg",
@@ -116,27 +137,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/nocyb8K5nzE/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=nocyb8K5nzE",
         "publishedAt": "2026-10-23"
-      },
-      {
-        "id": "vid-_rsQHWCqORg",
-        "title": "League of Legends MOST VIEWED Twitch Clips Of The Week! #29",
-        "thumbnail": "https://i4.ytimg.com/vi/_rsQHWCqORg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=_rsQHWCqORg",
-        "publishedAt": "2026-10-20"
-      },
-      {
-        "id": "vid-oago3mgAlV0",
-        "title": "ULTRA SATISFYING MOMENTS #52",
-        "thumbnail": "https://i4.ytimg.com/vi/oago3mgAlV0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=oago3mgAlV0",
-        "publishedAt": "2026-10-17"
-      },
-      {
-        "id": "vid-W6AmfpKa3-Y",
-        "title": "When LOL Players Make GODLIKE Predictions... #2",
-        "thumbnail": "https://i4.ytimg.com/vi/W6AmfpKa3-Y/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=W6AmfpKa3-Y",
-        "publishedAt": "2026-10-15"
       }
     ]
   },
@@ -164,6 +164,55 @@
     },
     "latestVideos": [
       {
+        "id": "vid-vel7Bpw6yoE",
+        "title": "Wild Rift TIER LIST Patch 7.3F",
+        "thumbnail": "https://i3.ytimg.com/vi/vel7Bpw6yoE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=vel7Bpw6yoE",
+        "publishedAt": "2026-11-15"
+      },
+      {
+        "id": "vid-T7_FuTJm6A8",
+        "title": "RANK 1 EU&NA - NEW PATCH! PLAYING SYLAS! (Portrait)",
+        "thumbnail": "https://i1.ytimg.com/vi/T7_FuTJm6A8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=T7_FuTJm6A8",
+        "publishedAt": "2026-11-14"
+      },
+      {
+        "id": "vid-9fNQ7SXhB48",
+        "title": "RANK 1 EU&NA - NEW PATCH! PLAYING SYLAS!",
+        "thumbnail": "https://i2.ytimg.com/vi/9fNQ7SXhB48/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=9fNQ7SXhB48",
+        "publishedAt": "2026-11-13"
+      },
+      {
+        "id": "vid-OpNklIcPkY0",
+        "title": "RANK 1 EU&NA  NEW PATCH!! SYLAS, VIKTOR, YASUO TIME (Portrait)",
+        "thumbnail": "https://i4.ytimg.com/vi/OpNklIcPkY0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=OpNklIcPkY0",
+        "publishedAt": "2026-11-12"
+      },
+      {
+        "id": "vid-kjicC7Vofvg",
+        "title": "RANK 1 EU&NA  NEW PATCH!! SYLAS, VIKTOR, YASUO TIME",
+        "thumbnail": "https://i4.ytimg.com/vi/kjicC7Vofvg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=kjicC7Vofvg",
+        "publishedAt": "2026-11-12"
+      },
+      {
+        "id": "vid-I2weAnwyUB4",
+        "title": "Wild Rift: NEW CHAMPION SYLAS - Build, Gameplay, Pro Tips",
+        "thumbnail": "https://i2.ytimg.com/vi/I2weAnwyUB4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=I2weAnwyUB4",
+        "publishedAt": "2026-11-12"
+      },
+      {
+        "id": "vid-I_euOoo3GvA",
+        "title": "Wild Rift: PATCH 7.3F - YASUO BUFFS! MASSIVE VIKTOR BUFFS!",
+        "thumbnail": "https://i2.ytimg.com/vi/I_euOoo3GvA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=I_euOoo3GvA",
+        "publishedAt": "2026-11-11"
+      },
+      {
         "id": "vid-BQMpbM5jq-Q",
         "title": "The Highest Winrate Support Is LISSANDRA?! | Wild Rift Lissandra Support Guide",
         "thumbnail": "https://i3.ytimg.com/vi/BQMpbM5jq-Q/hqdefault.jpg",
@@ -183,55 +232,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/kx5tnvGO5WM/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=kx5tnvGO5WM",
         "publishedAt": "2026-11-05"
-      },
-      {
-        "id": "vid-bryi2its9Lg",
-        "title": "RANK 1 EU&NA - PLAYING WITH NEW KDA SKINS!! (Portrait)",
-        "thumbnail": "https://i3.ytimg.com/vi/bryi2its9Lg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=bryi2its9Lg",
-        "publishedAt": "2026-11-04"
-      },
-      {
-        "id": "vid-K6GOsiv0vGI",
-        "title": "RANK 1 EU&NA - PLAYING WITH NEW KDA SKINS!!",
-        "thumbnail": "https://i4.ytimg.com/vi/K6GOsiv0vGI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=K6GOsiv0vGI",
-        "publishedAt": "2026-11-04"
-      },
-      {
-        "id": "vid-RgMuYmZc6fQ",
-        "title": "IS THE RANK 1 KASSADIN BETTER THAN ROYAL?!",
-        "thumbnail": "https://i3.ytimg.com/vi/RgMuYmZc6fQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=RgMuYmZc6fQ",
-        "publishedAt": "2026-11-02"
-      },
-      {
-        "id": "vid-4dP6WA7ySwY",
-        "title": "Wild Rift: The Best Player in History vs The Best Player of Today",
-        "thumbnail": "https://i1.ytimg.com/vi/4dP6WA7ySwY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=4dP6WA7ySwY",
-        "publishedAt": "2026-10-31"
-      },
-      {
-        "id": "vid-YejQmvBB42E",
-        "title": "Wild Rift: PATCH 7.3D - HUGE BUFFS AND NERFS!",
-        "thumbnail": "https://i2.ytimg.com/vi/YejQmvBB42E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=YejQmvBB42E",
-        "publishedAt": "2026-10-28"
-      },
-      {
-        "id": "vid-OsbPW12eohY",
-        "title": "JUNGLE A-Z - ALMOST AT POSITIVE WINRATE (Portrait)",
-        "thumbnail": "https://i4.ytimg.com/vi/OsbPW12eohY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=OsbPW12eohY",
-        "publishedAt": "2026-10-26"
-      },
-      {
-        "id": "vid-TKuGyDoEOmo",
-        "title": "JUNGLE A-Z - ALMOST AT POSITIVE WINRATE",
-        "thumbnail": "https://i1.ytimg.com/vi/TKuGyDoEOmo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=TKuGyDoEOmo",
-        "publishedAt": "2026-10-25"
       }
     ]
   },
@@ -261,6 +261,27 @@
       "youtube": "https://www.youtube.com/@WildRiftLatam"
     },
     "latestVideos": [
+      {
+        "id": "vid-m0P593P2N8k",
+        "title": "Solo UNA cosa importa cuando se trata de jugar como un pro con Sylas😏",
+        "thumbnail": "https://i2.ytimg.com/vi/m0P593P2N8k/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=m0P593P2N8k",
+        "publishedAt": "2026-11-16"
+      },
+      {
+        "id": "vid-knYlVIlIttE",
+        "title": "Masterclass con Caps | Tráiler de campeón - League of Legends: Wild Rift",
+        "thumbnail": "https://i4.ytimg.com/vi/knYlVIlIttE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=knYlVIlIttE",
+        "publishedAt": "2026-11-13"
+      },
+      {
+        "id": "vid-HcITX5s1teg",
+        "title": "Wild Rounds: SMASH 2026 | Avance del evento - League of Legends: Wild Rift",
+        "thumbnail": "https://i1.ytimg.com/vi/HcITX5s1teg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=HcITX5s1teg",
+        "publishedAt": "2026-11-12"
+      },
       {
         "id": "vid-e-CAQYYLrKs",
         "title": "Pulgares arriba | Tráiler de campeón - League of Legends: Wild Rift",
@@ -309,27 +330,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/QULvvNulkCA/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=QULvvNulkCA",
         "publishedAt": "2026-10-30"
-      },
-      {
-        "id": "vid-aLnzidQRtiY",
-        "title": "No basta con ganar: hay que dar show🎤🔥",
-        "thumbnail": "https://i2.ytimg.com/vi/aLnzidQRtiY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=aLnzidQRtiY",
-        "publishedAt": "2026-10-29"
-      },
-      {
-        "id": "vid-DeJuSRg6ZMY",
-        "title": "El mundo de los idols se mueve muy rápido. ¿Podrás tomar la captura perfecta de Nv. 5?💅",
-        "thumbnail": "https://i1.ytimg.com/vi/DeJuSRg6ZMY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=DeJuSRg6ZMY",
-        "publishedAt": "2026-10-25"
-      },
-      {
-        "id": "vid-_bBz1JF9TU0",
-        "title": "Una para empezar el espectáculo, cuatro para robarse el corazón de público entero. Ellas son K/DA👑🔥",
-        "thumbnail": "https://i4.ytimg.com/vi/_bBz1JF9TU0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=_bBz1JF9TU0",
-        "publishedAt": "2026-10-24"
       }
     ]
   },
