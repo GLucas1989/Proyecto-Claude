@@ -121,6 +121,41 @@
     },
     "latestVideos": [
       {
+        "id": "vid-VFPtWzD86WY",
+        "title": "THE KING is HERE | Beyond All Reason | Section 318C",
+        "thumbnail": "https://i3.ytimg.com/vi/VFPtWzD86WY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=VFPtWzD86WY",
+        "publishedAt": "2026-11-23"
+      },
+      {
+        "id": "vid-HDDYP5ZVJiQ",
+        "title": "KING of the HILL - Beyond All Reason",
+        "thumbnail": "https://i1.ytimg.com/vi/HDDYP5ZVJiQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=HDDYP5ZVJiQ",
+        "publishedAt": "2026-11-23"
+      },
+      {
+        "id": "vid-3uaQjS2dKNU",
+        "title": "More Co-op Corners Needed | King Of The Hill | Beyond All Reason",
+        "thumbnail": "https://i4.ytimg.com/vi/3uaQjS2dKNU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=3uaQjS2dKNU",
+        "publishedAt": "2026-11-22"
+      },
+      {
+        "id": "vid-oKauKqfcVbQ",
+        "title": "Wednesday Community Night | Beyond All Reason | AllReasonNoLogic",
+        "thumbnail": "https://i4.ytimg.com/vi/oKauKqfcVbQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=oKauKqfcVbQ",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-ZUhIflz80eY",
+        "title": "TOOO much eco | Beyond All Reason | Special Reef",
+        "thumbnail": "https://i3.ytimg.com/vi/ZUhIflz80eY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ZUhIflz80eY",
+        "publishedAt": "2026-11-18"
+      },
+      {
         "id": "vid-MUQeibarWe4",
         "title": "It's a Thug Life (OP) in 4v4 | Beyond All Reason | Titan",
         "thumbnail": "https://i2.ytimg.com/vi/MUQeibarWe4/hqdefault.jpg",
@@ -154,41 +189,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/bR5TNnHqjlY/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=bR5TNnHqjlY",
         "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-UcXKQm4s6Uw",
-        "title": "Com Drop OP | Beyond All Reason | Thermal Shock",
-        "thumbnail": "https://i2.ytimg.com/vi/UcXKQm4s6Uw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=UcXKQm4s6Uw",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "id": "vid-rakL0g7h6mM",
-        "title": "KING of the HILL - Beyond All Reason",
-        "thumbnail": "https://i3.ytimg.com/vi/rakL0g7h6mM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=rakL0g7h6mM",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "id": "vid-SeNmE06q5aY",
-        "title": "Have The Kings Overestimated T1? | King Of The Hill | Beyond All Reason",
-        "thumbnail": "https://i4.ytimg.com/vi/SeNmE06q5aY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=SeNmE06q5aY",
-        "publishedAt": "2026-11-08"
-      },
-      {
-        "id": "vid-2_5aEAXWEDs",
-        "title": "Wednesday Community Night | Beyond All Reason | AllReasonNoLogic",
-        "thumbnail": "https://i3.ytimg.com/vi/2_5aEAXWEDs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=2_5aEAXWEDs",
-        "publishedAt": "2026-11-05"
-      },
-      {
-        "id": "vid-JTvaBdE6PH4",
-        "title": "KING of the HILL 2 Year Anniversary Stream Part 2 of 2 | Beyond All Reason AllReasonNoLogic",
-        "thumbnail": "https://i3.ytimg.com/vi/JTvaBdE6PH4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=JTvaBdE6PH4",
-        "publishedAt": "2026-11-04"
       }
     ]
   },

@@ -216,6 +216,13 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-F_pKRAkjB8Y",
+        "title": "I Hired a $100 Deadlock Coach… 💀",
+        "thumbnail": "https://i3.ytimg.com/vi/F_pKRAkjB8Y/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=F_pKRAkjB8Y",
+        "publishedAt": "2026-11-21"
+      },
+      {
         "id": "vid-znIBO3h7kR4",
         "title": "NEW FRESH DROPS SEASON 11 DARK AND DARKER",
         "thumbnail": "https://i3.ytimg.com/vi/znIBO3h7kR4/hqdefault.jpg",
@@ -277,13 +284,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/2Gzn6aFz3JU/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=2Gzn6aFz3JU",
         "publishedAt": "2026-10-24"
-      },
-      {
-        "id": "vid-FVzkoyp--Jw",
-        "title": "NEW SEASON 11 WIPE FIRST IMPRESSION",
-        "thumbnail": "https://i3.ytimg.com/vi/FVzkoyp--Jw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=FVzkoyp--Jw",
-        "publishedAt": "2026-10-23"
       }
     ]
   },
@@ -314,6 +314,13 @@
       "en"
     ],
     "latestVideos": [
+      {
+        "id": "vid-62cDl-Yon3I",
+        "title": "Early Access KEY GIVEAWAY with melee updates & Battlegrounds YAP – HUNGER",
+        "thumbnail": "https://i3.ytimg.com/vi/62cDl-Yon3I/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=62cDl-Yon3I",
+        "publishedAt": "2026-11-22"
+      },
       {
         "id": "vid-Zw7ymkvyMpI",
         "title": "Predictions & hype for Early Access and beyond – HUNGER",
@@ -375,13 +382,6 @@
         "title": "How to survive Eva blind in HUNGER",
         "thumbnail": "https://i3.ytimg.com/vi/6PxFdPxYEeU/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=6PxFdPxYEeU",
-        "publishedAt": "2026-10-22"
-      },
-      {
-        "id": "vid-_dfKsItRZXQ",
-        "title": "Hungry for extended melee pvp LIVE – HUNGER tech test 4",
-        "thumbnail": "https://i4.ytimg.com/vi/_dfKsItRZXQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=_dfKsItRZXQ",
         "publishedAt": "2026-10-22"
       }
     ]

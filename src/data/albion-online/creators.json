@@ -122,6 +122,27 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-5EcUatdyMvY",
+        "title": "I Survived a Fresh Start With NOTHING!",
+        "thumbnail": "https://i2.ytimg.com/vi/5EcUatdyMvY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=5EcUatdyMvY",
+        "publishedAt": "2026-11-23"
+      },
+      {
+        "id": "vid-586D-pPq_g8",
+        "title": "How Item Power REALLY Works in Albion Online",
+        "thumbnail": "https://i2.ytimg.com/vi/586D-pPq_g8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=586D-pPq_g8",
+        "publishedAt": "2026-11-21"
+      },
+      {
+        "id": "vid-4besMaAnSzU",
+        "title": "How Did Albion Online Become THIS Successful?",
+        "thumbnail": "https://i1.ytimg.com/vi/4besMaAnSzU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=4besMaAnSzU",
+        "publishedAt": "2026-11-19"
+      },
+      {
         "id": "vid-96d1baa7dKM",
         "title": "The Day Albion Online Changed FOREVER!",
         "thumbnail": "https://i2.ytimg.com/vi/96d1baa7dKM/hqdefault.jpg",
@@ -169,27 +190,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/wBH_2EZrfr4/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=wBH_2EZrfr4",
         "publishedAt": "2026-10-31"
-      },
-      {
-        "id": "vid-cFrlNx7VfRs",
-        "title": "How to COUNTER Every Build in Albion Online!",
-        "thumbnail": "https://i4.ytimg.com/vi/cFrlNx7VfRs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=cFrlNx7VfRs",
-        "publishedAt": "2026-10-22"
-      },
-      {
-        "id": "vid-COFgwNmMdw0",
-        "title": "The BEST SOLO Content Is Coming BACK to Albion Online!",
-        "thumbnail": "https://i4.ytimg.com/vi/COFgwNmMdw0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=COFgwNmMdw0",
-        "publishedAt": "2026-10-17"
-      },
-      {
-        "id": "vid-mfRyPEInAfg",
-        "title": "Dragonfire Patch 4 Patch Notes & Meta Updates | Albion Online",
-        "thumbnail": "https://i2.ytimg.com/vi/mfRyPEInAfg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=mfRyPEInAfg",
-        "publishedAt": "2026-10-16"
       }
     ]
   },
@@ -313,6 +313,55 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-ry7HBf46BZs",
+        "title": "Albion Transmog Event Throwback 🎃 #playalbiononline #albion #zvz #squad",
+        "thumbnail": "https://i3.ytimg.com/vi/ry7HBf46BZs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ry7HBf46BZs",
+        "publishedAt": "2026-11-22"
+      },
+      {
+        "id": "vid-yHnx4ra9vCw",
+        "title": "That’s a Dead End 🙈 #zvz #playalbiononline #pvp",
+        "thumbnail": "https://i2.ytimg.com/vi/yHnx4ra9vCw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=yHnx4ra9vCw",
+        "publishedAt": "2026-11-21"
+      },
+      {
+        "id": "vid-hcTqroR9xM4",
+        "title": "ZvZ Ballet Conductor 🧑‍🩰💃 #zvz #playalbiononline #pvp",
+        "thumbnail": "https://i1.ytimg.com/vi/hcTqroR9xM4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=hcTqroR9xM4",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-7D0GCPcRjRs",
+        "title": "He hit the Jackpot Engage 😈 #zvz #pvp #playalbiononline",
+        "thumbnail": "https://i4.ytimg.com/vi/7D0GCPcRjRs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=7D0GCPcRjRs",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-EG7J8KRu2So",
+        "title": "My Team wanted to Lose 🥸 ඞ🔪 😭 #zvz #pvp #playalbiononline",
+        "thumbnail": "https://i2.ytimg.com/vi/EG7J8KRu2So/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=EG7J8KRu2So",
+        "publishedAt": "2026-11-18"
+      },
+      {
+        "id": "vid-BLB2pEudXN4",
+        "title": "Albion PTSD hitting when your friend wants to play 😭 #zvz #pvp #playalbiononline",
+        "thumbnail": "https://i3.ytimg.com/vi/BLB2pEudXN4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=BLB2pEudXN4",
+        "publishedAt": "2026-11-17"
+      },
+      {
+        "id": "vid-mK3bv56gvvk",
+        "title": "Custom Albion Game Mode?! 🐉 #playalbiononline #albion #zvz #squad",
+        "thumbnail": "https://i2.ytimg.com/vi/mK3bv56gvvk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=mK3bv56gvvk",
+        "publishedAt": "2026-11-16"
+      },
+      {
         "id": "vid--_zikOuJvR0",
         "title": "When the SQUAD assembles!💥#playalbiononline #albion #zvz #squad",
         "thumbnail": "https://i2.ytimg.com/vi/-_zikOuJvR0/hqdefault.jpg",
@@ -332,55 +381,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/IoR8jFXGXt4/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=IoR8jFXGXt4",
         "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-Mqs4eLH-f4s",
-        "title": "Redesigning the Destiny Board: Game Designer FatherMorgana Dev Interview",
-        "thumbnail": "https://i2.ytimg.com/vi/Mqs4eLH-f4s/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Mqs4eLH-f4s",
-        "publishedAt": "2026-09-15"
-      },
-      {
-        "id": "vid-NIwbMjei8fU",
-        "title": "Creating Albion's First Raid Boss: Co-Creative Director Retroman Dev Interview",
-        "thumbnail": "https://i3.ytimg.com/vi/NIwbMjei8fU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=NIwbMjei8fU",
-        "publishedAt": "2026-09-08"
-      },
-      {
-        "id": "vid-UBOqPDkVVzU",
-        "title": "Ancient lands 5V5 BATTLE for the dragon!🔥🐲",
-        "thumbnail": "https://i2.ytimg.com/vi/UBOqPDkVVzU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=UBOqPDkVVzU",
-        "publishedAt": "2026-09-06"
-      },
-      {
-        "id": "vid-EoegpHfK1FE",
-        "title": "BRAND NEW DRAGONFIRE FEATURE! 🐲💰",
-        "thumbnail": "https://i2.ytimg.com/vi/EoegpHfK1FE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=EoegpHfK1FE",
-        "publishedAt": "2026-09-04"
-      },
-      {
-        "id": "vid-g0gu8WQ6-bs",
-        "title": "NEW RESILIENCE PENETRATION?😲",
-        "thumbnail": "https://i4.ytimg.com/vi/g0gu8WQ6-bs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=g0gu8WQ6-bs",
-        "publishedAt": "2026-09-02"
-      },
-      {
-        "id": "vid-2pcnmequnyg",
-        "title": "Split or Steal Premium Giveaway Gone Wrong #albiononline #albion #albiontv",
-        "thumbnail": "https://i3.ytimg.com/vi/2pcnmequnyg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=2pcnmequnyg",
-        "publishedAt": "2026-05-20"
-      },
-      {
-        "id": "vid-DFQ8xOk2LVA",
-        "title": "Crucible Prize Unlocked - Real Life Galatine Swords from Albion",
-        "thumbnail": "https://i1.ytimg.com/vi/DFQ8xOk2LVA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=DFQ8xOk2LVA",
-        "publishedAt": "2026-05-11"
       }
     ]
   },
@@ -503,74 +503,74 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-1IrTGDpJBNs",
+        "title": "🔴 UNA FAMILIA FELIZ en GTA VI ✅ DIA 2",
+        "thumbnail": "https://i2.ytimg.com/vi/1IrTGDpJBNs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=1IrTGDpJBNs",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-yIgHUP5LVfs",
+        "title": "Solo tenía que SALVAR AL LORO… 💀 GTA 6",
+        "thumbnail": "https://i2.ytimg.com/vi/yIgHUP5LVfs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=yIgHUP5LVfs",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-1VVaohV9Z60",
+        "title": "🔴 LLEGAMOS A VICE CITY en GTA VI ✅ DIA 1",
+        "thumbnail": "https://i2.ytimg.com/vi/1VVaohV9Z60/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=1VVaohV9Z60",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-sK_Cl-dMnjA",
+        "title": "🔴 MI ÚLTIMO DÍA EN ALBION… antes de GTA 6 💀",
+        "thumbnail": "https://i4.ytimg.com/vi/sK_Cl-dMnjA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=sK_Cl-dMnjA",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-NuZ6ja5Tjjk",
+        "title": "EN TU VIDEO NO JACK... 😡",
+        "thumbnail": "https://i3.ytimg.com/vi/NuZ6ja5Tjjk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=NuZ6ja5Tjjk",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-8qM_PNpqXKI",
+        "title": "🔴 PROBAMOS LAS NUEVAS DAGAS DOBLES 🤯 en ALBION ONLINE",
+        "thumbnail": "https://i1.ytimg.com/vi/8qM_PNpqXKI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=8qM_PNpqXKI",
+        "publishedAt": "2026-11-18"
+      },
+      {
+        "id": "vid-4BK0EtF44LQ",
+        "title": "🔴 SEGUIMOS LA AVENTURA en WOW FOREVER | DIA 6",
+        "thumbnail": "https://i1.ytimg.com/vi/4BK0EtF44LQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=4BK0EtF44LQ",
+        "publishedAt": "2026-11-17"
+      },
+      {
+        "id": "vid-5bBL6usWOf0",
+        "title": "🔴 EN BUSCA DE LA ENERGÍA DEFINITIVA en ALBION ONLINE",
+        "thumbnail": "https://i2.ytimg.com/vi/5bBL6usWOf0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=5bBL6usWOf0",
+        "publishedAt": "2026-11-16"
+      },
+      {
+        "id": "vid-KKlSgdIHtKc",
+        "title": "UN SUSCRIPTOR ME ENGAÑÓ PARA ROBARME... 😡🔥 Albion Online",
+        "thumbnail": "https://i4.ytimg.com/vi/KKlSgdIHtKc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=KKlSgdIHtKc",
+        "publishedAt": "2026-11-16"
+      },
+      {
         "id": "vid-j9FgMmd6HsY",
         "title": "ADIOS GUANTES, NUEVAS DAGAS... 🐲 PARCHE 5 de DRAGONFIRE 🔥Albion Online",
         "thumbnail": "https://i3.ytimg.com/vi/j9FgMmd6HsY/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=j9FgMmd6HsY",
         "publishedAt": "2026-11-14"
-      },
-      {
-        "id": "vid-Ya-EzXMewVI",
-        "title": "¡ESTÁ TODO CONTROLADO! ...bueno estaba 🥹🔥 Albion Online",
-        "thumbnail": "https://i2.ytimg.com/vi/Ya-EzXMewVI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Ya-EzXMewVI",
-        "publishedAt": "2026-11-14"
-      },
-      {
-        "id": "vid-qxTPnQ0QTtc",
-        "title": "🔴 EL ÚLTIMO ADIOS a los GUANTES en ALBION ONLINE",
-        "thumbnail": "https://i2.ytimg.com/vi/qxTPnQ0QTtc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=qxTPnQ0QTtc",
-        "publishedAt": "2026-11-13"
-      },
-      {
-        "id": "vid-PJ2Jv546n3M",
-        "title": "NO SE SI ES SUERTE O HABILIDAD 🤔🔥 Albion Online",
-        "thumbnail": "https://i1.ytimg.com/vi/PJ2Jv546n3M/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=PJ2Jv546n3M",
-        "publishedAt": "2026-11-13"
-      },
-      {
-        "id": "vid-pdNoDgBCE9k",
-        "title": "🔴 CONTINUAMOS en WOW FOREVER | DIA 5",
-        "thumbnail": "https://i1.ytimg.com/vi/pdNoDgBCE9k/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=pdNoDgBCE9k",
-        "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid-9mTV_ROaRf4",
-        "title": "EN BUSCA DEL MAMUT PERDIDO en ALBION ONLINE 🦣",
-        "thumbnail": "https://i2.ytimg.com/vi/9mTV_ROaRf4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=9mTV_ROaRf4",
-        "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid-_daU4s20qfk",
-        "title": "LA ZONA NEGRA NO ES TAN PELIGROSA... 💀🔥 Albion Online",
-        "thumbnail": "https://i4.ytimg.com/vi/_daU4s20qfk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=_daU4s20qfk",
-        "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid-FERsG2-gGsQ",
-        "title": "🔴 LA VARA INMORTAL en ZONA NEGRA de ALBION ONLINE",
-        "thumbnail": "https://i3.ytimg.com/vi/FERsG2-gGsQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=FERsG2-gGsQ",
-        "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-BCzWra1r058",
-        "title": "¿COMO VOY A SUBIR DE NIVEL ASI EN WOW? 😤",
-        "thumbnail": "https://i3.ytimg.com/vi/BCzWra1r058/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=BCzWra1r058",
-        "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-BxrdrKharjk",
-        "title": "🔴 CONTINUAMOS la AVENTURA en WOW FOREVER | DIA 4",
-        "thumbnail": "https://i3.ytimg.com/vi/BxrdrKharjk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=BxrdrKharjk",
-        "publishedAt": "2026-11-10"
       }
     ]
   }

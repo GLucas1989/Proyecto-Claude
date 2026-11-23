@@ -23,6 +23,13 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-WAeYORG1170",
+        "title": "Diablo Immortal - Battleground Stream | Battle Pass Giveaway",
+        "thumbnail": "https://i4.ytimg.com/vi/WAeYORG1170/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=WAeYORG1170",
+        "publishedAt": "2026-11-16"
+      },
+      {
         "id": "vid-N9httVWWI6o",
         "title": "Diablo Immortal – Barbarian PVP Build | Warbound",
         "thumbnail": "https://i3.ytimg.com/vi/N9httVWWI6o/hqdefault.jpg",
@@ -83,13 +90,6 @@
         "title": "Diablo Immortal – This Gem Planner Gave Me FREE Resonance!",
         "thumbnail": "https://i4.ytimg.com/vi/cYr4bMo2OzY/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=cYr4bMo2OzY",
-        "publishedAt": "2026-10-13"
-      },
-      {
-        "id": "vid-lEEmCnG9Dcs",
-        "title": "Diablo Immortal – 3rd Team To Clear Gauntlet 15 | Blood Knight DPS Build",
-        "thumbnail": "https://i1.ytimg.com/vi/lEEmCnG9Dcs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=lEEmCnG9Dcs",
         "publishedAt": "2026-10-13"
       }
     ]
@@ -213,6 +213,13 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-e77qx00A_3w",
+        "title": "Zz's Unite Ends Reign as New Top 1 in Immortal Leaderboard | Diablo Immortal",
+        "thumbnail": "https://i2.ytimg.com/vi/e77qx00A_3w/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=e77qx00A_3w",
+        "publishedAt": "2026-11-22"
+      },
+      {
         "id": "vid-67kbrDK9xKE",
         "title": "Zz Extends Unite's Immortal Reign to Week 6 (ROE) | Diablo Immortal",
         "thumbnail": "https://i3.ytimg.com/vi/67kbrDK9xKE/hqdefault.jpg",
@@ -274,13 +281,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/98ut_FssXn0/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=98ut_FssXn0",
         "publishedAt": "2026-09-20"
-      },
-      {
-        "id": "vid-4B4PQw0JaDk",
-        "title": "Aries Extends Reign to Week 5 in the Rite of Exile (13 Sep 2026) | Diablo Immortal",
-        "thumbnail": "https://i1.ytimg.com/vi/4B4PQw0JaDk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=4B4PQw0JaDk",
-        "publishedAt": "2026-09-13"
       }
     ]
   },
@@ -309,6 +309,55 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-Mj7gi3wLlNA",
+        "title": "🔴 Trying NEW Necro PvP Ideas! Will Any of Them Work?!",
+        "thumbnail": "https://i2.ytimg.com/vi/Mj7gi3wLlNA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Mj7gi3wLlNA",
+        "publishedAt": "2026-11-23"
+      },
+      {
+        "id": "vid-tvUMQah0C8k",
+        "title": "Necromancer Buffed, Then Nerfed… My Take + Community Reactions",
+        "thumbnail": "https://i1.ytimg.com/vi/tvUMQah0C8k/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=tvUMQah0C8k",
+        "publishedAt": "2026-11-21"
+      },
+      {
+        "id": "vid-hpQSdXPcYQk",
+        "title": "🔴 Fun Police STRIKE AGAIN! How Bad Is It? + PvP & Dungeons!",
+        "thumbnail": "https://i1.ytimg.com/vi/hpQSdXPcYQk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=hpQSdXPcYQk",
+        "publishedAt": "2026-11-21"
+      },
+      {
+        "id": "vid-YtWzMXlwoKk",
+        "title": "Is This The Ultimate Crusader Raid Build? | Diablo Immortal",
+        "thumbnail": "https://i2.ytimg.com/vi/YtWzMXlwoKk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=YtWzMXlwoKk",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-vhcu-Neesh8",
+        "title": "🔴 You Want Me Back on NECRO?! Crusader PvP + Dungeons!",
+        "thumbnail": "https://i3.ytimg.com/vi/vhcu-Neesh8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=vhcu-Neesh8",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-nZpXYVhWJlM",
+        "title": "Is This the Best Crusader Dungeon Build in Diablo Immortal?",
+        "thumbnail": "https://i3.ytimg.com/vi/nZpXYVhWJlM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=nZpXYVhWJlM",
+        "publishedAt": "2026-11-17"
+      },
+      {
+        "id": "vid-aWUXEU78bAk",
+        "title": "🔴 NEW Patch 5.1.4 Notes! + PvP & Dungeons!",
+        "thumbnail": "https://i2.ytimg.com/vi/aWUXEU78bAk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=aWUXEU78bAk",
+        "publishedAt": "2026-11-17"
+      },
+      {
         "id": "vid-4l7mswxJ2K0",
         "title": "🔴 DOUBLE LOOT! Winds of Fortune Farming Night!",
         "thumbnail": "https://i1.ytimg.com/vi/4l7mswxJ2K0/hqdefault.jpg",
@@ -328,55 +377,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/fhSL_ELuAVQ/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=fhSL_ELuAVQ",
         "publishedAt": "2026-11-13"
-      },
-      {
-        "id": "vid-sI4qXa1ko_w",
-        "title": "🔴 Chaos Convoy MADNESS! + Crusader Dungeons | Diablo Immortal",
-        "thumbnail": "https://i4.ytimg.com/vi/sI4qXa1ko_w/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=sI4qXa1ko_w",
-        "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid--P0Fk8t4XRg",
-        "title": "🔴 2 YEARS on YouTube! Class Buffs & Nerfs + BP Giveaways!",
-        "thumbnail": "https://i2.ytimg.com/vi/-P0Fk8t4XRg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=-P0Fk8t4XRg",
-        "publishedAt": "2026-11-10"
-      },
-      {
-        "id": "vid-udtWx7zIXsw",
-        "title": "🔴 FULL Phantom Cosmetic Draw! + NEW Crusader PvE Build!",
-        "thumbnail": "https://i2.ytimg.com/vi/udtWx7zIXsw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=udtWx7zIXsw",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "id": "vid-5SqsXQiGBq8",
-        "title": "🔴 What's GOOD?! Crusader PvP, Rift Racer & Cow Level!",
-        "thumbnail": "https://i2.ytimg.com/vi/5SqsXQiGBq8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=5SqsXQiGBq8",
-        "publishedAt": "2026-11-07"
-      },
-      {
-        "id": "vid-miZ1Nmg9l6k",
-        "title": "This Crusader Build Makes AUTO FARMING So EASY!",
-        "thumbnail": "https://i2.ytimg.com/vi/miZ1Nmg9l6k/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=miZ1Nmg9l6k",
-        "publishedAt": "2026-11-05"
-      },
-      {
-        "id": "vid-bEfo_hfdYeA",
-        "title": "🔴 NEW Patch Notes! What's Changing? + Dungeons!",
-        "thumbnail": "https://i3.ytimg.com/vi/bEfo_hfdYeA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=bEfo_hfdYeA",
-        "publishedAt": "2026-11-03"
-      },
-      {
-        "id": "vid-rKOQ3N0Gy_s",
-        "title": "🔴 Crusader PvP + Verge! 3 Battle Pass Giveaways!",
-        "thumbnail": "https://i3.ytimg.com/vi/rKOQ3N0Gy_s/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=rKOQ3N0Gy_s",
-        "publishedAt": "2026-11-02"
       }
     ]
   }

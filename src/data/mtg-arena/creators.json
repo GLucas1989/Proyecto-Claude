@@ -26,6 +26,41 @@
     },
     "latestVideos": [
       {
+        "id": "vid-ouNOyzuXzzA",
+        "title": "Eminence is a broken mechanic.",
+        "thumbnail": "https://i4.ytimg.com/vi/ouNOyzuXzzA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ouNOyzuXzzA",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-l5o6420W1EU",
+        "title": "Casting the biggest Eldrazi in Standard.",
+        "thumbnail": "https://i1.ytimg.com/vi/l5o6420W1EU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=l5o6420W1EU",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-cLDz7nICoJM",
+        "title": "This card was a mistake ...",
+        "thumbnail": "https://i4.ytimg.com/vi/cLDz7nICoJM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=cLDz7nICoJM",
+        "publishedAt": "2026-11-18"
+      },
+      {
+        "id": "vid-0jBBKNt-h_8",
+        "title": "0% Skill, 100% Luck",
+        "thumbnail": "https://i1.ytimg.com/vi/0jBBKNt-h_8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0jBBKNt-h_8",
+        "publishedAt": "2026-11-17"
+      },
+      {
+        "id": "vid-i1yOqy44a1g",
+        "title": "This won the World Championship.",
+        "thumbnail": "https://i2.ytimg.com/vi/i1yOqy44a1g/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=i1yOqy44a1g",
+        "publishedAt": "2026-11-16"
+      },
+      {
         "id": "vid-VW6WL65DwcU",
         "title": "Stacking my deck with bombs.",
         "thumbnail": "https://i3.ytimg.com/vi/VW6WL65DwcU/hqdefault.jpg",
@@ -59,41 +94,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/dvRZlUb1wfA/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=dvRZlUb1wfA",
         "publishedAt": "2026-11-09"
-      },
-      {
-        "id": "vid-DyvwHwFE7Fo",
-        "title": "New robots have arrived!",
-        "thumbnail": "https://i1.ytimg.com/vi/DyvwHwFE7Fo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=DyvwHwFE7Fo",
-        "publishedAt": "2026-11-06"
-      },
-      {
-        "id": "vid-oxD1FteG-FM",
-        "title": "You left me no choice ...",
-        "thumbnail": "https://i4.ytimg.com/vi/oxD1FteG-FM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=oxD1FteG-FM",
-        "publishedAt": "2026-11-05"
-      },
-      {
-        "id": "vid-Y4muAzmV9FA",
-        "title": "When your salad fights back.",
-        "thumbnail": "https://i2.ytimg.com/vi/Y4muAzmV9FA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Y4muAzmV9FA",
-        "publishedAt": "2026-11-04"
-      },
-      {
-        "id": "vid-YXzOShFwCRI",
-        "title": "This deck is actually competitive.",
-        "thumbnail": "https://i2.ytimg.com/vi/YXzOShFwCRI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=YXzOShFwCRI",
-        "publishedAt": "2026-11-03"
-      },
-      {
-        "id": "vid-3ssyff_nHB4",
-        "title": "Their employees are coming for me.",
-        "thumbnail": "https://i4.ytimg.com/vi/3ssyff_nHB4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=3ssyff_nHB4",
-        "publishedAt": "2026-11-02"
       }
     ]
   },
@@ -123,6 +123,13 @@
       "twitch": "tkmagicblog"
     },
     "latestVideos": [
+      {
+        "id": "vid-_WY9S_WwYMQ",
+        "title": "¿Qué está pasando con el canal?",
+        "thumbnail": "https://i4.ytimg.com/vi/_WY9S_WwYMQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=_WY9S_WwYMQ",
+        "publishedAt": "2026-11-23"
+      },
       {
         "id": "vid-K2ev-wcZU4Q",
         "title": "PROBLEMAS",
@@ -185,13 +192,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/dc8p3l6dlbw/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=dc8p3l6dlbw",
         "publishedAt": "2026-11-03"
-      },
-      {
-        "id": "vid-2MXnXNLrxSM",
-        "title": "¡¡NO TE LO PIERDAS, TREKKIE!!",
-        "thumbnail": "https://i3.ytimg.com/vi/2MXnXNLrxSM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=2MXnXNLrxSM",
-        "publishedAt": "2026-10-29"
       }
     ]
   },
@@ -222,6 +222,48 @@
     },
     "latestVideos": [
       {
+        "id": "vid-J3GdDkVGPOA",
+        "title": "Is One Of Magic: The Gathering's Best Products A Mistake?",
+        "thumbnail": "https://i3.ytimg.com/vi/J3GdDkVGPOA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=J3GdDkVGPOA",
+        "publishedAt": "2026-11-23"
+      },
+      {
+        "id": "vid-zCDPnu8DLJY",
+        "title": "High Stakes DanDan W/ Jim Davis | Magic: The Gathering",
+        "thumbnail": "https://i3.ytimg.com/vi/zCDPnu8DLJY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=zCDPnu8DLJY",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-oz-28P_i2vE",
+        "title": "What Do You WIsh For In Magic: The Gathering?",
+        "thumbnail": "https://i4.ytimg.com/vi/oz-28P_i2vE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=oz-28P_i2vE",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-Rn5GO280Q7E",
+        "title": "It Went Wrong: A Collector Booster Box Game for Star Trek | Magic: The Gathering",
+        "thumbnail": "https://i3.ytimg.com/vi/Rn5GO280Q7E/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Rn5GO280Q7E",
+        "publishedAt": "2026-11-18"
+      },
+      {
+        "id": "vid-DFDITnwGoP8",
+        "title": "Is The Most Powerful New Magic: The Gathering Card An Uncommon?",
+        "thumbnail": "https://i1.ytimg.com/vi/DFDITnwGoP8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=DFDITnwGoP8",
+        "publishedAt": "2026-11-17"
+      },
+      {
+        "id": "vid-oU1O0_kCcGY",
+        "title": "ZachTheBold Plays Commander Party For Star Trek | Shuffle Up & Play 114 Magic The Gathering Gameplay",
+        "thumbnail": "https://i4.ytimg.com/vi/oU1O0_kCcGY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=oU1O0_kCcGY",
+        "publishedAt": "2026-11-16"
+      },
+      {
         "id": "vid-4aWIgWV7EsY",
         "title": "Are These Star Trek Cards...Any Good? | Magic: The Gathering",
         "thumbnail": "https://i1.ytimg.com/vi/4aWIgWV7EsY/hqdefault.jpg",
@@ -248,48 +290,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/0W-Zu5Sgo58/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=0W-Zu5Sgo58",
         "publishedAt": "2026-11-10"
-      },
-      {
-        "id": "vid-2KauG7xS8CM",
-        "title": "Is It Worth It To Buy A Star Trek Commander Deck? A Magic: The Gathering Product Review",
-        "thumbnail": "https://i3.ytimg.com/vi/2KauG7xS8CM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=2KauG7xS8CM",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "id": "vid-v4-JNwzceno",
-        "title": "Is It Worth It To Buy These Lost Star Trek Commander Decks? | Magic: The Gathering",
-        "thumbnail": "https://i3.ytimg.com/vi/v4-JNwzceno/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=v4-JNwzceno",
-        "publishedAt": "2026-11-06"
-      },
-      {
-        "id": "vid-tqTvlxPiv9Y",
-        "title": "Stealing, Countering, and Disrespecting Your Commander! | Magic: The Gathering",
-        "thumbnail": "https://i1.ytimg.com/vi/tqTvlxPiv9Y/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=tqTvlxPiv9Y",
-        "publishedAt": "2026-11-05"
-      },
-      {
-        "id": "vid-pvOOphY0Hgo",
-        "title": "Complete Guide To Star Trek Prerelease! | Magic: The Gathering Deck Building | How To Win",
-        "thumbnail": "https://i1.ytimg.com/vi/pvOOphY0Hgo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=pvOOphY0Hgo",
-        "publishedAt": "2026-11-04"
-      },
-      {
-        "id": "vid-1JVR_DGWMMw",
-        "title": "Losing a game of Magic: The Gathering…to a Merfolk?!?",
-        "thumbnail": "https://i2.ytimg.com/vi/1JVR_DGWMMw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=1JVR_DGWMMw",
-        "publishedAt": "2026-11-03"
-      },
-      {
-        "id": "vid-9UvzGElPTE0",
-        "title": "Mystery Booster Commander Decks w/ Gavin Verhey | Shuffle Up Play 113 | Magic The Gathering Gameplay",
-        "thumbnail": "https://i2.ytimg.com/vi/9UvzGElPTE0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=9UvzGElPTE0",
-        "publishedAt": "2026-11-02"
       }
     ]
   },
@@ -320,6 +320,62 @@
     },
     "latestVideos": [
       {
+        "id": "vid-LVa0S546eSY",
+        "title": "Going All-In on the POISONED GIFT Archetype",
+        "thumbnail": "https://i1.ytimg.com/vi/LVa0S546eSY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=LVa0S546eSY",
+        "publishedAt": "2026-11-23"
+      },
+      {
+        "id": "vid-9D1BgLMA85Q",
+        "title": "NUD LANDFALL is a Murder Machine",
+        "thumbnail": "https://i2.ytimg.com/vi/9D1BgLMA85Q/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=9D1BgLMA85Q",
+        "publishedAt": "2026-11-22"
+      },
+      {
+        "id": "vid-tc9jjxL84eI",
+        "title": "DISGUSTING Scaredy-Cat Stratagem",
+        "thumbnail": "https://i1.ytimg.com/vi/tc9jjxL84eI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=tc9jjxL84eI",
+        "publishedAt": "2026-11-21"
+      },
+      {
+        "id": "vid-iHS8nJzFiwQ",
+        "title": "James T. Kirk is an S-Tier Top Deck!",
+        "thumbnail": "https://i2.ytimg.com/vi/iHS8nJzFiwQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=iHS8nJzFiwQ",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-T3OIW6DVmIw",
+        "title": "Do-nothing Actualize Pile is UTTERLY INVINCIBLE",
+        "thumbnail": "https://i1.ytimg.com/vi/T3OIW6DVmIw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=T3OIW6DVmIw",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-re-C63KJ1BQ",
+        "title": "Winning with this Combo Should be an Achievement!",
+        "thumbnail": "https://i3.ytimg.com/vi/re-C63KJ1BQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=re-C63KJ1BQ",
+        "publishedAt": "2026-11-18"
+      },
+      {
+        "id": "vid-0VShNBoXS-k",
+        "title": "Spicy Start Trek Saga Aggro!",
+        "thumbnail": "https://i1.ytimg.com/vi/0VShNBoXS-k/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0VShNBoXS-k",
+        "publishedAt": "2026-11-17"
+      },
+      {
+        "id": "vid-x9WXNZ-zeOQ",
+        "title": "STAR CAPTAINS ARE GAS",
+        "thumbnail": "https://i1.ytimg.com/vi/x9WXNZ-zeOQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=x9WXNZ-zeOQ",
+        "publishedAt": "2026-11-16"
+      },
+      {
         "id": "vid-j_SaH5YnCg8",
         "title": "This Deck is an ABSOLUTE ABOMINATION",
         "thumbnail": "https://i3.ytimg.com/vi/j_SaH5YnCg8/hqdefault.jpg",
@@ -332,62 +388,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/hOLJXZAdwuA/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=hOLJXZAdwuA",
         "publishedAt": "2026-11-14"
-      },
-      {
-        "id": "vid-4SQXhUxi33U",
-        "title": "Hit It CONFIRMED Best Card in the Set?!",
-        "thumbnail": "https://i1.ytimg.com/vi/4SQXhUxi33U/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=4SQXhUxi33U",
-        "publishedAt": "2026-11-13"
-      },
-      {
-        "id": "vid-aa1_F4lz7PY",
-        "title": "Greedy Kobayashi Combo is CRACKED",
-        "thumbnail": "https://i2.ytimg.com/vi/aa1_F4lz7PY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=aa1_F4lz7PY",
-        "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid-dLDOoNKR9AI",
-        "title": "UNLEASHING ONSLAUGHT Feels Freakin' Good!",
-        "thumbnail": "https://i1.ytimg.com/vi/dLDOoNKR9AI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=dLDOoNKR9AI",
-        "publishedAt": "2026-10-13"
-      },
-      {
-        "id": "vid-5izrl-aoNgU",
-        "title": "Izzet Superfriends is INSANELY OP?",
-        "thumbnail": "https://i2.ytimg.com/vi/5izrl-aoNgU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=5izrl-aoNgU",
-        "publishedAt": "2026-10-12"
-      },
-      {
-        "id": "vid-7zL2x4SPz_s",
-        "title": "Making Gruul Cool Again?!",
-        "thumbnail": "https://i4.ytimg.com/vi/7zL2x4SPz_s/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=7zL2x4SPz_s",
-        "publishedAt": "2026-10-11"
-      },
-      {
-        "id": "vid-K_RpK9Tjql8",
-        "title": "AJANI AGGRO GOES BANANAS",
-        "thumbnail": "https://i4.ytimg.com/vi/K_RpK9Tjql8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=K_RpK9Tjql8",
-        "publishedAt": "2026-10-10"
-      },
-      {
-        "id": "vid-HmUdesc_Etw",
-        "title": "Discounted Emmy Will Be Your Doom",
-        "thumbnail": "https://i1.ytimg.com/vi/HmUdesc_Etw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=HmUdesc_Etw",
-        "publishedAt": "2026-10-09"
-      },
-      {
-        "id": "vid-Fqn70vIE4Gk",
-        "title": "Ajani + Lili = BUSTED SYNERGY?",
-        "thumbnail": "https://i3.ytimg.com/vi/Fqn70vIE4Gk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Fqn70vIE4Gk",
-        "publishedAt": "2026-10-08"
       }
     ]
   },
@@ -420,6 +420,62 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-gijsQETC1Hk",
+        "title": "Why are more people not playing this deck?",
+        "thumbnail": "https://i4.ytimg.com/vi/gijsQETC1Hk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=gijsQETC1Hk",
+        "publishedAt": "2026-11-23"
+      },
+      {
+        "id": "vid-iaYjn07RP9Q",
+        "title": "Just when everything was going well...",
+        "thumbnail": "https://i2.ytimg.com/vi/iaYjn07RP9Q/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=iaYjn07RP9Q",
+        "publishedAt": "2026-11-22"
+      },
+      {
+        "id": "vid-YySV27Wdygw",
+        "title": "Is Boros Pixie a BUST in BO1?",
+        "thumbnail": "https://i2.ytimg.com/vi/YySV27Wdygw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=YySV27Wdygw",
+        "publishedAt": "2026-11-21"
+      },
+      {
+        "id": "vid-tVj1inC58Mk",
+        "title": "Standard will never be the same...",
+        "thumbnail": "https://i1.ytimg.com/vi/tVj1inC58Mk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=tVj1inC58Mk",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-CO12fcmsLMA",
+        "title": "Still playing bad aggro decks? Try this!",
+        "thumbnail": "https://i4.ytimg.com/vi/CO12fcmsLMA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=CO12fcmsLMA",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-pU8eCy933Qw",
+        "title": "This deck just WON the Magic World Championship",
+        "thumbnail": "https://i1.ytimg.com/vi/pU8eCy933Qw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=pU8eCy933Qw",
+        "publishedAt": "2026-11-18"
+      },
+      {
+        "id": "vid-a-ympZgHnmY",
+        "title": "Winning with this deck is TOO EASY😎",
+        "thumbnail": "https://i2.ytimg.com/vi/a-ympZgHnmY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=a-ympZgHnmY",
+        "publishedAt": "2026-11-17"
+      },
+      {
+        "id": "vid-6rtlk0lq-gk",
+        "title": "Reanimator is unstoppable",
+        "thumbnail": "https://i3.ytimg.com/vi/6rtlk0lq-gk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=6rtlk0lq-gk",
+        "publishedAt": "2026-11-16"
+      },
+      {
         "id": "vid-o1gGVKlLKgE",
         "title": "I can't stop winning with this deck",
         "thumbnail": "https://i4.ytimg.com/vi/o1gGVKlLKgE/hqdefault.jpg",
@@ -432,62 +488,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/iZKAQ-DxT4M/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=iZKAQ-DxT4M",
         "publishedAt": "2026-11-14"
-      },
-      {
-        "id": "vid-v298Diucnvc",
-        "title": "Seeing if this dumb deck can get wins on the Standard ladder",
-        "thumbnail": "https://i3.ytimg.com/vi/v298Diucnvc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=v298Diucnvc",
-        "publishedAt": "2026-11-13"
-      },
-      {
-        "id": "vid-QR-APfgKlFw",
-        "title": "Discovery is a busted mechanic",
-        "thumbnail": "https://i2.ytimg.com/vi/QR-APfgKlFw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=QR-APfgKlFw",
-        "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid-NXnMs2kkhOQ",
-        "title": "Star Trek is a Mono Red set | #MTGAmbassador",
-        "thumbnail": "https://i3.ytimg.com/vi/NXnMs2kkhOQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=NXnMs2kkhOQ",
-        "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-jiMcgvqIs9Q",
-        "title": "Azorius Control is MAJESTIC",
-        "thumbnail": "https://i3.ytimg.com/vi/jiMcgvqIs9Q/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=jiMcgvqIs9Q",
-        "publishedAt": "2026-11-10"
-      },
-      {
-        "id": "vid-Bx4BjEWCnjE",
-        "title": "My dumbest creation yet (but it works)",
-        "thumbnail": "https://i3.ytimg.com/vi/Bx4BjEWCnjE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Bx4BjEWCnjE",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "id": "vid-5gXdW9kug34",
-        "title": "Izzet Affinity Got EXPLOSIVE!",
-        "thumbnail": "https://i2.ytimg.com/vi/5gXdW9kug34/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=5gXdW9kug34",
-        "publishedAt": "2026-11-08"
-      },
-      {
-        "id": "vid-gwujzecZqi4",
-        "title": "Play this if you like winning",
-        "thumbnail": "https://i4.ytimg.com/vi/gwujzecZqi4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=gwujzecZqi4",
-        "publishedAt": "2026-11-07"
-      },
-      {
-        "id": "vid--kXmM3nm8_Y",
-        "title": "It's Blue Demonic Pact!",
-        "thumbnail": "https://i2.ytimg.com/vi/-kXmM3nm8_Y/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=-kXmM3nm8_Y",
-        "publishedAt": "2026-11-06"
       }
     ]
   }

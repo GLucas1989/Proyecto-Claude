@@ -24,6 +24,41 @@
     },
     "latestVideos": [
       {
+        "id": "vid-gChOsJ69rsw",
+        "title": "NEW UPDATED TIER LIST for PATCH 26.23! - League of Legends",
+        "thumbnail": "https://i4.ytimg.com/vi/gChOsJ69rsw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=gChOsJ69rsw",
+        "publishedAt": "2026-11-23"
+      },
+      {
+        "id": "vid-9zgEs6t0svs",
+        "title": "The IMPOSSIBLE Jungle Mechanic",
+        "thumbnail": "https://i2.ytimg.com/vi/9zgEs6t0svs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=9zgEs6t0svs",
+        "publishedAt": "2026-11-22"
+      },
+      {
+        "id": "vid-xrdqQvXUXis",
+        "title": "The DUMBEST Coaching TIP That FINALLY Got Me to MASTER",
+        "thumbnail": "https://i1.ytimg.com/vi/xrdqQvXUXis/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=xrdqQvXUXis",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-TII5TlyRgT4",
+        "title": "The ONLY SYNDRA Guide You'll EVER NEED - League of Legends",
+        "thumbnail": "https://i1.ytimg.com/vi/TII5TlyRgT4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=TII5TlyRgT4",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-0TmYIrLTgpA",
+        "title": "The NEW BEST SOLO CARRY CHAMPIONS on PATCH 26.23 - League of Legends",
+        "thumbnail": "https://i1.ytimg.com/vi/0TmYIrLTgpA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0TmYIrLTgpA",
+        "publishedAt": "2026-11-18"
+      },
+      {
         "id": "vid-NFR7hreQRAU",
         "title": "The Most BROKEN Change Nobody Noticed #leagueoflegends",
         "thumbnail": "https://i3.ytimg.com/vi/NFR7hreQRAU/hqdefault.jpg",
@@ -57,41 +92,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/Q_XjbYd_X3s/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=Q_XjbYd_X3s",
         "publishedAt": "2026-11-09"
-      },
-      {
-        "id": "vid-AnWIhMJrxBU",
-        "title": "The Player NO ONE Expected To Carry T1",
-        "thumbnail": "https://i2.ytimg.com/vi/AnWIhMJrxBU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=AnWIhMJrxBU",
-        "publishedAt": "2026-11-08"
-      },
-      {
-        "id": "vid-xqm_f0x5ly4",
-        "title": "The ONLY Top Guide You'll EVER Need - League of Legends!",
-        "thumbnail": "https://i1.ytimg.com/vi/xqm_f0x5ly4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=xqm_f0x5ly4",
-        "publishedAt": "2026-11-06"
-      },
-      {
-        "id": "vid-p52W2E088I4",
-        "title": "The BEST CHAMPIONS To ESCAPE EVERY ELO - End of Season 16",
-        "thumbnail": "https://i1.ytimg.com/vi/p52W2E088I4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=p52W2E088I4",
-        "publishedAt": "2026-11-05"
-      },
-      {
-        "id": "vid-A-h2puCBoM8",
-        "title": "The NEW BEST SOLO CARRY CHAMPIONS on PATCH 26.22 - League of Legends",
-        "thumbnail": "https://i2.ytimg.com/vi/A-h2puCBoM8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=A-h2puCBoM8",
-        "publishedAt": "2026-11-04"
-      },
-      {
-        "id": "vid-VGRltHvTgjg",
-        "title": "NEW TIER LIST for PATCH 26.22 - League of Legends",
-        "thumbnail": "https://i3.ytimg.com/vi/VGRltHvTgjg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=VGRltHvTgjg",
-        "publishedAt": "2026-11-02"
       }
     ]
   },
@@ -124,8 +124,64 @@
     },
     "latestVideos": [
       {
+        "id": "vid-DB9n-0-sK_Q",
+        "title": "They didn't expect this GENIUS One Shot Shaco Mid strategy (BACKSTAB CHEESE)",
+        "thumbnail": "https://i1.ytimg.com/vi/DB9n-0-sK_Q/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=DB9n-0-sK_Q",
+        "publishedAt": "2026-11-22"
+      },
+      {
+        "id": "vid-OavBSAT23uA",
+        "title": "Nobody respects my full AP Lulu mid... until I one shot them (INSANE BURST)",
+        "thumbnail": "https://i4.ytimg.com/vi/OavBSAT23uA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=OavBSAT23uA",
+        "publishedAt": "2026-11-21"
+      },
+      {
+        "id": "vid-opLCjvWWn1k",
+        "title": "THIS MEGA BURN AHRI BUILD MELTS 100% OF YOUR HP WITH ONE ABILITY! (PENTABURN BUILD)",
+        "thumbnail": "https://i4.ytimg.com/vi/opLCjvWWn1k/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=opLCjvWWn1k",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-s3TKfbZThLg",
+        "title": "ONE SYLAS W HEALS ME TO FULL HEALTH?! 100% OMNIVAMP VAMPIRE SYLAS IS BROKEN!",
+        "thumbnail": "https://i4.ytimg.com/vi/s3TKfbZThLg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=s3TKfbZThLg",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-oF7Jw18cksA",
+        "title": "So League of Legends just added Voice Chat... (HIGH CHALLENGER ELO GAME)",
+        "thumbnail": "https://i4.ytimg.com/vi/oF7Jw18cksA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=oF7Jw18cksA",
+        "publishedAt": "2026-11-18"
+      },
+      {
+        "id": "vid-LisEeEt8BBw",
+        "title": "I CREATED THE DEADLIEST SETT PUNCH OF ALL-TIME! (650+ AD, PENTAKILL)",
+        "thumbnail": "https://i1.ytimg.com/vi/LisEeEt8BBw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=LisEeEt8BBw",
+        "publishedAt": "2026-11-17"
+      },
+      {
+        "id": "vid-OSanF9CARYA",
+        "title": "I Played the #1 Most ANNOYING Poke Ashe Build... The Enemies Did Not Have Fun",
+        "thumbnail": "https://i4.ytimg.com/vi/OSanF9CARYA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=OSanF9CARYA",
+        "publishedAt": "2026-11-16"
+      },
+      {
+        "id": "vid-rQdefQHf1DA",
+        "title": "🔴LIVE - ZWAG STREAM",
+        "thumbnail": "https://i3.ytimg.com/vi/rQdefQHf1DA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=rQdefQHf1DA",
+        "publishedAt": "2026-11-16"
+      },
+      {
         "id": "vid-UEDaIZlsA2I",
-        "title": "THE MOST UNKILLABLE SINGED YOU WILL EVER WITNESS... (TANK THEIR ENTIRE TEAM)",
+        "title": "Singed but I'm a literal RAID BOSS who can tank your team 1v5 (THIS IS HILARIOUS)",
         "thumbnail": "https://i2.ytimg.com/vi/UEDaIZlsA2I/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=UEDaIZlsA2I",
         "publishedAt": "2026-11-15"
@@ -136,62 +192,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/_lx6cKNsfrU/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=_lx6cKNsfrU",
         "publishedAt": "2026-11-14"
-      },
-      {
-        "id": "vid-LR7tVBAK5Q8",
-        "title": "Pantheon but I apply 30 ON HIT EFFECTS with a single ability (YOU GET ONE SHOT)",
-        "thumbnail": "https://i1.ytimg.com/vi/LR7tVBAK5Q8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=LR7tVBAK5Q8",
-        "publishedAt": "2026-11-13"
-      },
-      {
-        "id": "vid-sr3AH6CvVbw",
-        "title": "FULL AP NUNU IS THE FINAL BOSS OF ONE SHOT BUILDS! (PRESS R AND NUKE THEIR TEAM)",
-        "thumbnail": "https://i4.ytimg.com/vi/sr3AH6CvVbw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=sr3AH6CvVbw",
-        "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid-3BmeK29skyM",
-        "title": "Draven but I'm full build in 19 minutes and spawn kill the enemies (MOST FED GAME EVER)",
-        "thumbnail": "https://i4.ytimg.com/vi/3BmeK29skyM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=3BmeK29skyM",
-        "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-feq2RCxZTTs",
-        "title": "I made this Vel'Koz have a mental breakdown with AP Nautilus mid (HE WAS SO MAD)",
-        "thumbnail": "https://i3.ytimg.com/vi/feq2RCxZTTs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=feq2RCxZTTs",
-        "publishedAt": "2026-11-10"
-      },
-      {
-        "id": "vid-zRiBGbTmGTc",
-        "title": "Nobody respects my full AP Nami mid build... until they get one shot",
-        "thumbnail": "https://i3.ytimg.com/vi/zRiBGbTmGTc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=zRiBGbTmGTc",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "id": "vid-gA3j7PWwYjE",
-        "title": "AURELION SOL BUT I SCALE PERFECTLY FOR 40 MINUTES STRAIGHT (ENEMY TEAM IS SCREWED)",
-        "thumbnail": "https://i4.ytimg.com/vi/gA3j7PWwYjE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=gA3j7PWwYjE",
-        "publishedAt": "2026-11-08"
-      },
-      {
-        "id": "vid-n1Fgb8XotHQ",
-        "title": "FULL AP TRISTANA DELETES YOU WITH ONE BUTTON! (MY ULT IS A NUKE)",
-        "thumbnail": "https://i3.ytimg.com/vi/n1Fgb8XotHQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=n1Fgb8XotHQ",
-        "publishedAt": "2026-11-07"
-      },
-      {
-        "id": "vid-Pp9LInod_H8",
-        "title": "Twisted Fate but I throw gigantic NUCLEAR Blue Cards that one shot everything",
-        "thumbnail": "https://i1.ytimg.com/vi/Pp9LInod_H8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Pp9LInod_H8",
-        "publishedAt": "2026-11-06"
       }
     ]
   },
@@ -281,6 +281,20 @@
     },
     "latestVideos": [
       {
+        "id": "vid--m-Nhl4gv1I",
+        "title": "TRISTANA STILL S+ TIER AFTER NERFS.. LET'S COOK",
+        "thumbnail": "https://i2.ytimg.com/vi/-m-Nhl4gv1I/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=-m-Nhl4gv1I",
+        "publishedAt": "2026-11-18"
+      },
+      {
+        "id": "vid-eNSF-ll0gzE",
+        "title": "I PLAYED TRISTANA TOP.. IT'S NOT BALANCED",
+        "thumbnail": "https://i2.ytimg.com/vi/eNSF-ll0gzE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=eNSF-ll0gzE",
+        "publishedAt": "2026-11-17"
+      },
+      {
         "id": "vid-WvIUIutIR0Y",
         "title": "While They're Out Partying Btw...",
         "thumbnail": "https://i4.ytimg.com/vi/WvIUIutIR0Y/hqdefault.jpg",
@@ -335,20 +349,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/L9eoKY3p6HU/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=L9eoKY3p6HU",
         "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-rMHK34w_O_U",
-        "title": "XAYAH IS THE HIDDEN GEM OF ADC PICKS",
-        "thumbnail": "https://i3.ytimg.com/vi/rMHK34w_O_U/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=rMHK34w_O_U",
-        "publishedAt": "2026-11-10"
-      },
-      {
-        "id": "vid-fOfRHW-QyVo",
-        "title": "Doublelift Reveals his Salary as a Pro Player",
-        "thumbnail": "https://i3.ytimg.com/vi/fOfRHW-QyVo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=fOfRHW-QyVo",
-        "publishedAt": "2026-11-10"
       }
     ]
   },
@@ -474,6 +474,20 @@
     },
     "latestVideos": [
       {
+        "id": "vid-0ObZA4DFlhg",
+        "title": "I Play Wild Rift Because…",
+        "thumbnail": "https://i1.ytimg.com/vi/0ObZA4DFlhg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0ObZA4DFlhg",
+        "publishedAt": "2026-11-23"
+      },
+      {
+        "id": "vid-4SqJzEmtWvU",
+        "title": "Amazing K/DA Stickers at Wild Rounds: SMASH Artist Alley",
+        "thumbnail": "https://i1.ytimg.com/vi/4SqJzEmtWvU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=4SqJzEmtWvU",
+        "publishedAt": "2026-11-22"
+      },
+      {
         "id": "vid-zFQAd3aXb2E",
         "title": "POV You're the League of Legends Worlds Photographer 🏆",
         "thumbnail": "https://i3.ytimg.com/vi/zFQAd3aXb2E/hqdefault.jpg",
@@ -528,20 +542,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/WJ6vfCvP53E/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=WJ6vfCvP53E",
         "publishedAt": "2026-09-24"
-      },
-      {
-        "id": "vid-B15a4fRS8kk",
-        "title": "This Mel Art is INCREDIBLE",
-        "thumbnail": "https://i3.ytimg.com/vi/B15a4fRS8kk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=B15a4fRS8kk",
-        "publishedAt": "2026-09-23"
-      },
-      {
-        "id": "vid-wHaOqwtemgI",
-        "title": "Boosting, Smurfing, Hitchhiking = Cheating",
-        "thumbnail": "https://i4.ytimg.com/vi/wHaOqwtemgI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=wHaOqwtemgI",
-        "publishedAt": "2026-09-17"
       }
     ]
   },
@@ -568,6 +568,34 @@
       "twitter": "LeagueOfLegends"
     },
     "latestVideos": [
+      {
+        "id": "vid-ERp0mkAaAxo",
+        "title": "bears do famously love honey",
+        "thumbnail": "https://i2.ytimg.com/vi/ERp0mkAaAxo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ERp0mkAaAxo",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-AXADeZvBu1g",
+        "title": "new headliners take center stage in patch 26.23",
+        "thumbnail": "https://i2.ytimg.com/vi/AXADeZvBu1g/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=AXADeZvBu1g",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-fIb_1N2fq10",
+        "title": "Dev Update: Season 1 2027",
+        "thumbnail": "https://i3.ytimg.com/vi/fIb_1N2fq10/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=fIb_1N2fq10",
+        "publishedAt": "2026-11-16"
+      },
+      {
+        "id": "vid-rw98WDnsgkw",
+        "title": "Season 1 2027 | Dev Update - League of Legends",
+        "thumbnail": "https://i3.ytimg.com/vi/rw98WDnsgkw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=rw98WDnsgkw",
+        "publishedAt": "2026-11-16"
+      },
       {
         "id": "vid-BtSRkAoFvpE",
         "title": "Dantes and AloisNL blind rank league of legends",
@@ -609,34 +637,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/NHyb2IheqP0/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=NHyb2IheqP0",
         "publishedAt": "2026-11-14"
-      },
-      {
-        "id": "vid-LQtV-iOwijY",
-        "title": "Worlds 2026 Final Opening Ceremony ft. K/DA and True Damage | Presented by Mastercard",
-        "thumbnail": "https://i1.ytimg.com/vi/LQtV-iOwijY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=LQtV-iOwijY",
-        "publishedAt": "2026-11-14"
-      },
-      {
-        "id": "vid-gHgXsTdtF9c",
-        "title": "someone call the firefighters",
-        "thumbnail": "https://i4.ytimg.com/vi/gHgXsTdtF9c/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=gHgXsTdtF9c",
-        "publishedAt": "2026-11-14"
-      },
-      {
-        "id": "vid-F-r-ebBS1Fo",
-        "title": "beat drop beat-beat drop",
-        "thumbnail": "https://i3.ytimg.com/vi/F-r-ebBS1Fo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=F-r-ebBS1Fo",
-        "publishedAt": "2026-11-14"
-      },
-      {
-        "id": "vid-Tx0uI6mGqC0",
-        "title": "K/DA brings the heat",
-        "thumbnail": "https://i1.ytimg.com/vi/Tx0uI6mGqC0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Tx0uI6mGqC0",
-        "publishedAt": "2026-11-14"
       }
     ]
   },
@@ -663,74 +663,74 @@
     },
     "latestVideos": [
       {
-        "id": "vid-GkgCA7ziXkY",
-        "title": "Bin's FULL GAME 4 Pro View",
-        "thumbnail": "https://i4.ytimg.com/vi/GkgCA7ziXkY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=GkgCA7ziXkY",
-        "publishedAt": "2026-11-16"
+        "id": "vid-gREhTAPa-0E",
+        "title": "The DROP BEAR from CHOVY",
+        "thumbnail": "https://i4.ytimg.com/vi/gREhTAPa-0E/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=gREhTAPa-0E",
+        "publishedAt": "2026-11-21"
       },
       {
-        "id": "vid-ybUKopB1U0M",
-        "title": "It's moments like these...",
-        "thumbnail": "https://i2.ytimg.com/vi/ybUKopB1U0M/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ybUKopB1U0M",
-        "publishedAt": "2026-11-16"
+        "id": "vid-a0I3TkhThjI",
+        "title": "Ruler's GAME 2 Ezreal Pro View | Worlds 2026 Final",
+        "thumbnail": "https://i2.ytimg.com/vi/a0I3TkhThjI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=a0I3TkhThjI",
+        "publishedAt": "2026-11-21"
       },
       {
-        "id": "vid-3vl4c2NoCxE",
-        "title": "The cheers from around the WORLD",
-        "thumbnail": "https://i4.ytimg.com/vi/3vl4c2NoCxE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=3vl4c2NoCxE",
-        "publishedAt": "2026-11-15"
+        "id": "vid-MiUAC8ukAFQ",
+        "title": "Moments & Memories | Worlds 2026",
+        "thumbnail": "https://i2.ytimg.com/vi/MiUAC8ukAFQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=MiUAC8ukAFQ",
+        "publishedAt": "2026-11-20"
       },
       {
-        "id": "vid-BKx4D6I5wq4",
-        "title": "Porter Robinson had a plan, and it wasn't in Dillon Francis's favor...",
-        "thumbnail": "https://i3.ytimg.com/vi/BKx4D6I5wq4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=BKx4D6I5wq4",
-        "publishedAt": "2026-11-15"
+        "id": "vid-7A_NeU0FwKk",
+        "title": "The SHOCKWAVE send BLG into their FINAL HOUR",
+        "thumbnail": "https://i4.ytimg.com/vi/7A_NeU0FwKk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=7A_NeU0FwKk",
+        "publishedAt": "2026-11-20"
       },
       {
-        "id": "vid-ti1EwTZyfN8",
-        "title": "The Most ICONIC Plays from the Worlds Finals | Worlds 2026",
-        "thumbnail": "https://i1.ytimg.com/vi/ti1EwTZyfN8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ti1EwTZyfN8",
-        "publishedAt": "2026-11-15"
+        "id": "vid-L_oDPCWbp2c",
+        "title": "ON's Full GAME 3 Pro View - Worlds 2026 Final",
+        "thumbnail": "https://i1.ytimg.com/vi/L_oDPCWbp2c/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=L_oDPCWbp2c",
+        "publishedAt": "2026-11-20"
       },
       {
-        "id": "vid-5mx1_Rm5sJY",
-        "title": "It’s a Curtain Call for KNIGHT",
-        "thumbnail": "https://i2.ytimg.com/vi/5mx1_Rm5sJY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=5mx1_Rm5sJY",
-        "publishedAt": "2026-11-15"
+        "id": "vid-bA2b9NdpOkQ",
+        "title": "The Elder Dragon belongs to CANYON",
+        "thumbnail": "https://i3.ytimg.com/vi/bA2b9NdpOkQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=bA2b9NdpOkQ",
+        "publishedAt": "2026-11-19"
       },
       {
-        "id": "vid-yAt6ymyo8Hc",
-        "title": "Knight’s FULL GAME 4 Pro View",
-        "thumbnail": "https://i2.ytimg.com/vi/yAt6ymyo8Hc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=yAt6ymyo8Hc",
-        "publishedAt": "2026-11-15"
+        "id": "vid-o6hX5AxyRuU",
+        "title": "Viper's FULL GAME 4 Pro View",
+        "thumbnail": "https://i4.ytimg.com/vi/o6hX5AxyRuU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=o6hX5AxyRuU",
+        "publishedAt": "2026-11-19"
       },
       {
-        "id": "vid-qIXrIRpwQc8",
-        "title": "so in vogue",
-        "thumbnail": "https://i2.ytimg.com/vi/qIXrIRpwQc8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=qIXrIRpwQc8",
-        "publishedAt": "2026-11-15"
+        "id": "vid-umbK4n1hNj4",
+        "title": "Xun’s doing calculations at lightning speed",
+        "thumbnail": "https://i2.ytimg.com/vi/umbK4n1hNj4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=umbK4n1hNj4",
+        "publishedAt": "2026-11-18"
       },
       {
-        "id": "vid-NxXseeBQ_0M",
-        "title": "Viper will write his own story",
-        "thumbnail": "https://i3.ytimg.com/vi/NxXseeBQ_0M/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=NxXseeBQ_0M",
-        "publishedAt": "2026-11-15"
+        "id": "vid-CxGZrvcfiuE",
+        "title": "ON's FULL GAME 4 Pro View",
+        "thumbnail": "https://i4.ytimg.com/vi/CxGZrvcfiuE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=CxGZrvcfiuE",
+        "publishedAt": "2026-11-18"
       },
       {
-        "id": "vid-CvOG7Avmozs",
-        "title": "Bin: \"We made the impossible possible.\" #leagueoflegends #lolesports #Worlds2026 #esports",
-        "thumbnail": "https://i4.ytimg.com/vi/CvOG7Avmozs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=CvOG7Avmozs",
-        "publishedAt": "2026-11-15"
+        "id": "vid-qbHiU2_DtIY",
+        "title": "You'll never guess Canyon's GOAT",
+        "thumbnail": "https://i2.ytimg.com/vi/qbHiU2_DtIY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=qbHiU2_DtIY",
+        "publishedAt": "2026-11-17"
       }
     ]
   },
@@ -756,6 +756,13 @@
       "twitter": "LCSOfficial"
     },
     "latestVideos": [
+      {
+        "id": "vid-5GDwCm0CwDQ",
+        "title": "Isles, Jatt, and Raz play wavelength 🧠",
+        "thumbnail": "https://i2.ytimg.com/vi/5GDwCm0CwDQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=5GDwCm0CwDQ",
+        "publishedAt": "2026-11-20"
+      },
       {
         "id": "vid-oPG_tM-ojxQ",
         "title": "Worlds 2026 Finals Predictions!",
@@ -817,13 +824,6 @@
         "title": "The greatest game of Worlds so far.",
         "thumbnail": "https://i2.ytimg.com/vi/aNFU-eqSlJE/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=aNFU-eqSlJE",
-        "publishedAt": "2026-10-31"
-      },
-      {
-        "id": "vid-2TEUVwiPO_Y",
-        "title": "Gold lead not needed for Berserker and LYON 🙂‍↔️",
-        "thumbnail": "https://i3.ytimg.com/vi/2TEUVwiPO_Y/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=2TEUVwiPO_Y",
         "publishedAt": "2026-10-31"
       }
     ]
@@ -1159,6 +1159,20 @@
     },
     "latestVideos": [
       {
+        "id": "vid-AeXICD73EWQ",
+        "title": "Thank You, kkOma & Tom & Mata",
+        "thumbnail": "https://i2.ytimg.com/vi/AeXICD73EWQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=AeXICD73EWQ",
+        "publishedAt": "2026-11-21"
+      },
+      {
+        "id": "vid-geP1C28wCeE",
+        "title": "Thank you, Choi 'Doran' Hyeon-Jun",
+        "thumbnail": "https://i4.ytimg.com/vi/geP1C28wCeE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=geP1C28wCeE",
+        "publishedAt": "2026-11-19"
+      },
+      {
         "id": "vid-mDlfw7Y_VBc",
         "title": "페케형님들 믿습니다.. [T1scord 2026 vs KC]",
         "thumbnail": "https://i2.ytimg.com/vi/mDlfw7Y_VBc/hqdefault.jpg",
@@ -1213,20 +1227,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/o1E-pxEdRw8/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=o1E-pxEdRw8",
         "publishedAt": "2026-11-01"
-      },
-      {
-        "id": "vid-Qbt_YZr4IR8",
-        "title": "이 아이가 킬을 먹는다는 느낌을 알까요?",
-        "thumbnail": "https://i2.ytimg.com/vi/Qbt_YZr4IR8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Qbt_YZr4IR8",
-        "publishedAt": "2026-10-31"
-      },
-      {
-        "id": "vid-VF8MbmGoBb0",
-        "title": "T1’s Pro Tip Series : Using F Keys",
-        "thumbnail": "https://i3.ytimg.com/vi/VF8MbmGoBb0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=VF8MbmGoBb0",
-        "publishedAt": "2026-10-30"
       }
     ]
   },
@@ -1253,6 +1253,13 @@
       "twitter": "faker"
     },
     "latestVideos": [
+      {
+        "id": "vid-AdBgUm18rNs",
+        "title": "아레나에 T1 3인방 등장",
+        "thumbnail": "https://i2.ytimg.com/vi/AdBgUm18rNs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=AdBgUm18rNs",
+        "publishedAt": "2026-11-22"
+      },
       {
         "id": "vid--UI-h5I4HOI",
         "title": "신드라 오랜만에 하니까 신나드라",
@@ -1315,13 +1322,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/vO8Zy5y5I0s/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=vO8Zy5y5I0s",
         "publishedAt": "2026-06-03"
-      },
-      {
-        "id": "vid-D7FukLIjda8",
-        "title": "계란 한 판",
-        "thumbnail": "https://i1.ytimg.com/vi/D7FukLIjda8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=D7FukLIjda8",
-        "publishedAt": "2026-05-27"
       }
     ]
   }

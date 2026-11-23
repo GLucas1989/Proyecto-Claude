@@ -21,6 +21,62 @@
     },
     "latestVideos": [
       {
+        "id": "vid-1B_hF1zov5c",
+        "title": "I finally did it...",
+        "thumbnail": "https://i2.ytimg.com/vi/1B_hF1zov5c/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=1B_hF1zov5c",
+        "publishedAt": "2026-11-23"
+      },
+      {
+        "id": "vid-rAhk38Ztl2A",
+        "title": "how pro players play hush",
+        "thumbnail": "https://i3.ytimg.com/vi/rAhk38Ztl2A/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=rAhk38Ztl2A",
+        "publishedAt": "2026-11-22"
+      },
+      {
+        "id": "vid-JEwdaFFGMes",
+        "title": "i got his ass",
+        "thumbnail": "https://i3.ytimg.com/vi/JEwdaFFGMes/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=JEwdaFFGMes",
+        "publishedAt": "2026-11-21"
+      },
+      {
+        "id": "vid-steU7GErmao",
+        "title": "anyone else had a rough week at work?",
+        "thumbnail": "https://i4.ytimg.com/vi/steU7GErmao/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=steU7GErmao",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-3_A2Uj9XRX0",
+        "title": "can i post this?",
+        "thumbnail": "https://i4.ytimg.com/vi/3_A2Uj9XRX0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=3_A2Uj9XRX0",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-h83WJnM_yRw",
+        "title": "ragebaiting katie won",
+        "thumbnail": "https://i1.ytimg.com/vi/h83WJnM_yRw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=h83WJnM_yRw",
+        "publishedAt": "2026-11-18"
+      },
+      {
+        "id": "vid-5c8eGwJpkJU",
+        "title": "shanks thinks he's him",
+        "thumbnail": "https://i2.ytimg.com/vi/5c8eGwJpkJU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=5c8eGwJpkJU",
+        "publishedAt": "2026-11-17"
+      },
+      {
+        "id": "vid-0enMDhiwJ4U",
+        "title": "revealing forbidden tech",
+        "thumbnail": "https://i1.ytimg.com/vi/0enMDhiwJ4U/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0enMDhiwJ4U",
+        "publishedAt": "2026-11-16"
+      },
+      {
         "id": "vid-PhiG1WCRXGs",
         "title": "stop calling me washed",
         "thumbnail": "https://i1.ytimg.com/vi/PhiG1WCRXGs/hqdefault.jpg",
@@ -33,62 +89,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/p8-WyCp12fI/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=p8-WyCp12fI",
         "publishedAt": "2026-11-13"
-      },
-      {
-        "id": "vid-tjbUYXVtue4",
-        "title": "when you're flaming and then realize it's your duo",
-        "thumbnail": "https://i1.ytimg.com/vi/tjbUYXVtue4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=tjbUYXVtue4",
-        "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid-vsAhjXVvg3E",
-        "title": "how is s0m allowed to do this?",
-        "thumbnail": "https://i3.ytimg.com/vi/vsAhjXVvg3E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=vsAhjXVvg3E",
-        "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-t5h3NNW31Xk",
-        "title": "I might be addicted again...",
-        "thumbnail": "https://i1.ytimg.com/vi/t5h3NNW31Xk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=t5h3NNW31Xk",
-        "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-n7yXjPACXho",
-        "title": "when did valorant get so hard",
-        "thumbnail": "https://i3.ytimg.com/vi/n7yXjPACXho/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=n7yXjPACXho",
-        "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-lQQ6uwEmV5c",
-        "title": "s0m aura farmed me",
-        "thumbnail": "https://i1.ytimg.com/vi/lQQ6uwEmV5c/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=lQQ6uwEmV5c",
-        "publishedAt": "2026-11-10"
-      },
-      {
-        "id": "vid-512OYVshKwI",
-        "title": "the unc allegations are getting TOO real",
-        "thumbnail": "https://i2.ytimg.com/vi/512OYVshKwI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=512OYVshKwI",
-        "publishedAt": "2026-11-08"
-      },
-      {
-        "id": "vid-81mEjqL5BNE",
-        "title": "i got back with him…",
-        "thumbnail": "https://i1.ytimg.com/vi/81mEjqL5BNE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=81mEjqL5BNE",
-        "publishedAt": "2026-11-08"
-      },
-      {
-        "id": "vid-QGYK-4dW4sA",
-        "title": "when your duo is goated",
-        "thumbnail": "https://i2.ytimg.com/vi/QGYK-4dW4sA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=QGYK-4dW4sA",
-        "publishedAt": "2026-11-07"
       }
     ]
   },
@@ -112,6 +112,48 @@
       "twitter": "TenZOfficial"
     },
     "latestVideos": [
+      {
+        "id": "vid-ZgFyEd62qkE",
+        "title": "I AM BACK TO MY *PRO* LEVEL ?! | TenZ",
+        "thumbnail": "https://i3.ytimg.com/vi/ZgFyEd62qkE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ZgFyEd62qkE",
+        "publishedAt": "2026-11-21"
+      },
+      {
+        "id": "vid-RMdnrGHf0Qk",
+        "title": "Might never take the @sonyelectronics Purple E9s off tbh #INZONEPartner",
+        "thumbnail": "https://i3.ytimg.com/vi/RMdnrGHf0Qk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=RMdnrGHf0Qk",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-cfXDaojD6eg",
+        "title": "GETTING MY DUELIST READY FOR PRO VCT ?! | T1 TenZ",
+        "thumbnail": "https://i4.ytimg.com/vi/cfXDaojD6eg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=cfXDaojD6eg",
+        "publishedAt": "2026-11-18"
+      },
+      {
+        "id": "vid-C3bYM9WDPNA",
+        "title": "T1 TENZ",
+        "thumbnail": "https://i4.ytimg.com/vi/C3bYM9WDPNA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=C3bYM9WDPNA",
+        "publishedAt": "2026-11-17"
+      },
+      {
+        "id": "vid-JB7TC_IoMjE",
+        "title": "T1 TENZ",
+        "thumbnail": "https://i3.ytimg.com/vi/JB7TC_IoMjE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=JB7TC_IoMjE",
+        "publishedAt": "2026-11-17"
+      },
+      {
+        "id": "vid-_Ae-EqrK2DQ",
+        "title": "getting back into it #Valorant #tenz",
+        "thumbnail": "https://i4.ytimg.com/vi/_Ae-EqrK2DQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=_Ae-EqrK2DQ",
+        "publishedAt": "2026-11-16"
+      },
       {
         "id": "vid-dIQbll0KvbY",
         "title": "I'M BACK TO THE PRO GRIND !!! | T1 TenZ",
@@ -139,48 +181,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/3deW4RFOqqI/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=3deW4RFOqqI",
         "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid-V9C4LnJe-3E",
-        "title": "T1 TENZ BACK TO PRO PLAY :D",
-        "thumbnail": "https://i3.ytimg.com/vi/V9C4LnJe-3E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=V9C4LnJe-3E",
-        "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid-Szqa5OGVh0E",
-        "title": "what just happened #valorant #tenz",
-        "thumbnail": "https://i4.ytimg.com/vi/Szqa5OGVh0E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Szqa5OGVh0E",
-        "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-McnfxXVK-zY",
-        "title": "WORKING ON PRO MOVEMENTS FOR MY COMEBACK... | TenZ",
-        "thumbnail": "https://i2.ytimg.com/vi/McnfxXVK-zY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=McnfxXVK-zY",
-        "publishedAt": "2026-11-10"
-      },
-      {
-        "id": "vid-2QugxXMJxbU",
-        "title": "I'M GOING BACK TO MY *PRO* OMEN ?! | TenZ",
-        "thumbnail": "https://i3.ytimg.com/vi/2QugxXMJxbU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=2QugxXMJxbU",
-        "publishedAt": "2026-11-07"
-      },
-      {
-        "id": "vid-pYABQvG0XDI",
-        "title": "absolute chaos at the @Coinbase One Shot Tournament #valorant #tenz",
-        "thumbnail": "https://i1.ytimg.com/vi/pYABQvG0XDI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=pYABQvG0XDI",
-        "publishedAt": "2026-11-04"
-      },
-      {
-        "id": "vid-B0dij26pNtU",
-        "title": "PRIME TenZ IS ACTUALLY BACK !!! | Best of TenZ #14",
-        "thumbnail": "https://i3.ytimg.com/vi/B0dij26pNtU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=B0dij26pNtU",
-        "publishedAt": "2026-11-03"
       }
     ]
   },
@@ -297,6 +297,27 @@
     },
     "latestVideos": [
       {
+        "id": "vid-2UjcAx_28gI",
+        "title": "Hush 101: some tips on how to use ‘Flow’",
+        "thumbnail": "https://i3.ytimg.com/vi/2UjcAx_28gI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=2UjcAx_28gI",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-9nnSKFt-AZQ",
+        "title": "Hush 101: Let’s break down Displacement",
+        "thumbnail": "https://i2.ytimg.com/vi/9nnSKFt-AZQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=9nnSKFt-AZQ",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-cNVFPvnXFvA",
+        "title": "Let's celebrate Mon Ami. Here's to five years of Chamber",
+        "thumbnail": "https://i4.ytimg.com/vi/cNVFPvnXFvA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=cNVFPvnXFvA",
+        "publishedAt": "2026-11-16"
+      },
+      {
         "id": "vid-2-QyFb4krTs",
         "title": "Editors rejoice, we’ve made clip grabbing easier in Patch 13.10 with Bookmarking",
         "thumbnail": "https://i3.ytimg.com/vi/2-QyFb4krTs/hqdefault.jpg",
@@ -344,27 +365,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/PPOyjVwe3mU/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=PPOyjVwe3mU",
         "publishedAt": "2026-10-24"
-      },
-      {
-        "id": "vid-OwaI2JeKSQk",
-        "title": "BSTRDD plays Hush for the first time #newagent #valorant #valoranthighlights",
-        "thumbnail": "https://i4.ytimg.com/vi/OwaI2JeKSQk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=OwaI2JeKSQk",
-        "publishedAt": "2026-10-23"
-      },
-      {
-        "id": "vid-6k1PbvPCCKM",
-        "title": "Even an Agent like me has her necessities",
-        "thumbnail": "https://i3.ytimg.com/vi/6k1PbvPCCKM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=6k1PbvPCCKM",
-        "publishedAt": "2026-10-21"
-      },
-      {
-        "id": "vid-69sKYwsxUM8",
-        "title": "VOCÊ É BRABA // VALORANT 2026 Game Changers Championship Hype Film",
-        "thumbnail": "https://i3.ytimg.com/vi/69sKYwsxUM8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=69sKYwsxUM8",
-        "publishedAt": "2026-10-20"
       }
     ]
   },
@@ -390,8 +390,36 @@
     },
     "latestVideos": [
       {
+        "id": "vid-pN8lM44wQE4",
+        "title": "michis 🐈",
+        "thumbnail": "https://i1.ytimg.com/vi/pN8lM44wQE4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=pN8lM44wQE4",
+        "publishedAt": "2026-11-22"
+      },
+      {
+        "id": "vid-epcbiHLopyg",
+        "title": "ARGENTINOS EN GTA 6",
+        "thumbnail": "https://i2.ytimg.com/vi/epcbiHLopyg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=epcbiHLopyg",
+        "publishedAt": "2026-11-22"
+      },
+      {
+        "id": "vid-Fd09iDqR4eE",
+        "title": "Jugando por PRIMERA VEZ al GTA VI",
+        "thumbnail": "https://i3.ytimg.com/vi/Fd09iDqR4eE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Fd09iDqR4eE",
+        "publishedAt": "2026-11-19"
+      },
+      {
+        "id": "vid-6qN3miqHmPU",
+        "title": "El peor TRABAJO de mi VIDA",
+        "thumbnail": "https://i3.ytimg.com/vi/6qN3miqHmPU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=6qN3miqHmPU",
+        "publishedAt": "2026-11-18"
+      },
+      {
         "id": "vid-pQjRXu5UAOY",
-        "title": "Las últimas CARRERAS en GTA V",
+        "title": "xfin gano carreras en GTA",
         "thumbnail": "https://i1.ytimg.com/vi/pQjRXu5UAOY/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=pQjRXu5UAOY",
         "publishedAt": "2026-11-15"
@@ -430,34 +458,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/XNC8zt3AVAs/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=XNC8zt3AVAs",
         "publishedAt": "2026-10-19"
-      },
-      {
-        "id": "vid-goioO8BJsr4",
-        "title": "Compre un LANZA PEDOS 🔫",
-        "thumbnail": "https://i4.ytimg.com/vi/goioO8BJsr4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=goioO8BJsr4",
-        "publishedAt": "2026-10-18"
-      },
-      {
-        "id": "vid-UhLCJy0trnw",
-        "title": "Intento ADIVINAR el TAMAÑO",
-        "thumbnail": "https://i2.ytimg.com/vi/UhLCJy0trnw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=UhLCJy0trnw",
-        "publishedAt": "2026-10-10"
-      },
-      {
-        "id": "vid-ptWVM18PpkY",
-        "title": "si me río le dono a tiktokers",
-        "thumbnail": "https://i1.ytimg.com/vi/ptWVM18PpkY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ptWVM18PpkY",
-        "publishedAt": "2026-10-03"
-      },
-      {
-        "id": "vid-4Bkl8yZzfuI",
-        "title": "Gasté 100.000 ROBUX en 24 HORAS",
-        "thumbnail": "https://i1.ytimg.com/vi/4Bkl8yZzfuI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=4Bkl8yZzfuI",
-        "publishedAt": "2026-09-19"
       }
     ]
   },
@@ -482,6 +482,34 @@
       "twitter": "AverageJonas"
     },
     "latestVideos": [
+      {
+        "id": "vid-8AjWK596Tg8",
+        "title": "Jonas had to brace himself for this",
+        "thumbnail": "https://i1.ytimg.com/vi/8AjWK596Tg8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=8AjWK596Tg8",
+        "publishedAt": "2026-11-22"
+      },
+      {
+        "id": "vid-U01eIzaOBXc",
+        "title": "Do you agree with this Gekko placement?",
+        "thumbnail": "https://i2.ytimg.com/vi/U01eIzaOBXc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=U01eIzaOBXc",
+        "publishedAt": "2026-11-22"
+      },
+      {
+        "id": "vid--TIIdGqFv0Q",
+        "title": "Valorant Agent Tier List (solo ranked)",
+        "thumbnail": "https://i2.ytimg.com/vi/-TIIdGqFv0Q/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=-TIIdGqFv0Q",
+        "publishedAt": "2026-11-20"
+      },
+      {
+        "id": "vid-aP4OaGWjsII",
+        "title": "Easy Flex (Content) Dart lineup for Summit",
+        "thumbnail": "https://i2.ytimg.com/vi/aP4OaGWjsII/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=aP4OaGWjsII",
+        "publishedAt": "2026-11-16"
+      },
       {
         "id": "vid-4siipEQycS4",
         "title": "Easy Defense A Orb Shock Dart lineup for Summit",
@@ -523,34 +551,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/qbUgVkalkBA/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=qbUgVkalkBA",
         "publishedAt": "2026-11-10"
-      },
-      {
-        "id": "vid-SkxuLukNnbw",
-        "title": "Easy Defense Mid lineup for Summit",
-        "thumbnail": "https://i4.ytimg.com/vi/SkxuLukNnbw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=SkxuLukNnbw",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "id": "vid-70VBkbYQhaY",
-        "title": "Easy Retake A lineup for Summit",
-        "thumbnail": "https://i4.ytimg.com/vi/70VBkbYQhaY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=70VBkbYQhaY",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "id": "vid-3WamY08x164",
-        "title": "Easy Defense A lineup for Summit",
-        "thumbnail": "https://i4.ytimg.com/vi/3WamY08x164/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=3WamY08x164",
-        "publishedAt": "2026-11-07"
-      },
-      {
-        "id": "vid-OipniYhhYu0",
-        "title": "Clutched it like a Boss",
-        "thumbnail": "https://i4.ytimg.com/vi/OipniYhhYu0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=OipniYhhYu0",
-        "publishedAt": "2026-11-07"
       }
     ]
   },
