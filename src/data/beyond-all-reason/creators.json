@@ -25,11 +25,18 @@
     },
     "latestVideos": [
       {
+        "id": "vid-5C_GWB42SoY",
+        "title": "King of the Hill by @AllReasonNoLogic",
+        "thumbnail": "https://i2.ytimg.com/vi/5C_GWB42SoY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=5C_GWB42SoY",
+        "publishedAt": "2026-11-30"
+      },
+      {
         "id": "vid-QG65xhIAQF8",
-        "title": "KOTH By ARNL",
+        "title": "Beyond All Reason - BCCL Season 2 Round 4 - TM vs PRO",
         "thumbnail": "https://i2.ytimg.com/vi/QG65xhIAQF8/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=QG65xhIAQF8",
-        "publishedAt": "2026-11-15"
+        "publishedAt": "2026-11-23"
       },
       {
         "id": "vid-cOiuZZzARpM",
@@ -86,13 +93,6 @@
         "thumbnail": "https://i1.ytimg.com/vi/TJnMy23J_w0/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=TJnMy23J_w0",
         "publishedAt": "2026-10-05"
-      },
-      {
-        "id": "vid-c5Zgj0oPheI",
-        "title": "BCCL Season 2 Round 2!",
-        "thumbnail": "https://i4.ytimg.com/vi/c5Zgj0oPheI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=c5Zgj0oPheI",
-        "publishedAt": "2026-10-04"
       }
     ]
   },
@@ -120,6 +120,41 @@
       "youtube": "https://www.youtube.com/@AllReasonNoLogic"
     },
     "latestVideos": [
+      {
+        "id": "vid-DKlCa855cSo",
+        "title": "Greed = losing lanes | Beyond All Reason | Nuclear Winter",
+        "thumbnail": "https://i1.ytimg.com/vi/DKlCa855cSo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=DKlCa855cSo",
+        "publishedAt": "2026-11-30"
+      },
+      {
+        "id": "vid-o0Orj3Y2Sws",
+        "title": "KING of the HILL - Beyond All Reason",
+        "thumbnail": "https://i4.ytimg.com/vi/o0Orj3Y2Sws/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=o0Orj3Y2Sws",
+        "publishedAt": "2026-11-30"
+      },
+      {
+        "id": "vid-C9E8T4iRvXk",
+        "title": "Build Your Eco Away From The Cliff! | King Of The Hill | Beyond all Reason",
+        "thumbnail": "https://i4.ytimg.com/vi/C9E8T4iRvXk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=C9E8T4iRvXk",
+        "publishedAt": "2026-11-29"
+      },
+      {
+        "id": "vid-_bGnFKvqBLo",
+        "title": "Wednesday Community Night | Beyond All Reason | AllReasonNoLogic",
+        "thumbnail": "https://i4.ytimg.com/vi/_bGnFKvqBLo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=_bGnFKvqBLo",
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "vid-UH8INrRH7kQ",
+        "title": "WATCH THIS HUGE comeback | Beyond All Reason | Gecko Island Remake",
+        "thumbnail": "https://i2.ytimg.com/vi/UH8INrRH7kQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=UH8INrRH7kQ",
+        "publishedAt": "2026-11-25"
+      },
       {
         "id": "vid-VFPtWzD86WY",
         "title": "THE KING is HERE | Beyond All Reason | Section 318C",
@@ -154,41 +189,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/ZUhIflz80eY/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=ZUhIflz80eY",
         "publishedAt": "2026-11-18"
-      },
-      {
-        "id": "vid-MUQeibarWe4",
-        "title": "It's a Thug Life (OP) in 4v4 | Beyond All Reason | Titan",
-        "thumbnail": "https://i2.ytimg.com/vi/MUQeibarWe4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=MUQeibarWe4",
-        "publishedAt": "2026-11-16"
-      },
-      {
-        "id": "vid-hTxrg3n7LJo",
-        "title": "KING of the HILL - Beyond All Reason",
-        "thumbnail": "https://i1.ytimg.com/vi/hTxrg3n7LJo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=hTxrg3n7LJo",
-        "publishedAt": "2026-11-15"
-      },
-      {
-        "id": "vid-E0suuXVmriw",
-        "title": "Could This Have Turned Out Differently? | King Of The Hill | Beyond All Reason",
-        "thumbnail": "https://i2.ytimg.com/vi/E0suuXVmriw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=E0suuXVmriw",
-        "publishedAt": "2026-11-15"
-      },
-      {
-        "id": "vid-_v_p3l6N5bc",
-        "title": "Wednesday Community Night | Beyond All Reason | AllReasonNoLogic",
-        "thumbnail": "https://i4.ytimg.com/vi/_v_p3l6N5bc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=_v_p3l6N5bc",
-        "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid-bR5TNnHqjlY",
-        "title": "GREED is GOOD | Beyond All Reason | Forge v2.3",
-        "thumbnail": "https://i3.ytimg.com/vi/bR5TNnHqjlY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=bR5TNnHqjlY",
-        "publishedAt": "2026-11-11"
       }
     ]
   },

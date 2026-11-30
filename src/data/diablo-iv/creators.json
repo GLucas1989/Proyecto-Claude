@@ -24,8 +24,29 @@
     },
     "latestVideos": [
       {
+        "id": "vid-kZFvRyZCaLc",
+        "title": "Diablo 4 Season 16 Best Class Tier List (Guide)",
+        "thumbnail": "https://i4.ytimg.com/vi/kZFvRyZCaLc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=kZFvRyZCaLc",
+        "publishedAt": "2026-11-30"
+      },
+      {
+        "id": "vid-hJ5b39roB-o",
+        "title": "This RPG Lets You Transform Into Giant Titans | Invokers: Titan Legacy Overview",
+        "thumbnail": "https://i1.ytimg.com/vi/hJ5b39roB-o/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=hJ5b39roB-o",
+        "publishedAt": "2026-11-29"
+      },
+      {
+        "id": "vid-oFKkbdK9DuQ",
+        "title": "Diablo 4 Season 16 Is Making Some Long-Overdue Changes",
+        "thumbnail": "https://i4.ytimg.com/vi/oFKkbdK9DuQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=oFKkbdK9DuQ",
+        "publishedAt": "2026-11-28"
+      },
+      {
         "id": "vid-6JeUEyo_avY",
-        "title": "GTA 6 Just Had the Biggest Launch in History",
+        "title": "GTA 6 Makes History - Plus Diablo 4, PoE & WoW News",
         "thumbnail": "https://i3.ytimg.com/vi/6JeUEyo_avY/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=6JeUEyo_avY",
         "publishedAt": "2026-11-21"
@@ -71,27 +92,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/MrSC8bod-_I/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=MrSC8bod-_I",
         "publishedAt": "2026-10-28"
-      },
-      {
-        "id": "vid-leacxkPsDyM",
-        "title": "Diablo 4 Season 15 Still Has Secrets to Uncover",
-        "thumbnail": "https://i1.ytimg.com/vi/leacxkPsDyM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=leacxkPsDyM",
-        "publishedAt": "2026-10-24"
-      },
-      {
-        "id": "vid-P9bvEkCOGQw",
-        "title": "Diablo 4 Season 16 Revealed... And It's...",
-        "thumbnail": "https://i1.ytimg.com/vi/P9bvEkCOGQw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=P9bvEkCOGQw",
-        "publishedAt": "2026-10-22"
-      },
-      {
-        "id": "vid-5sMWW5waVJU",
-        "title": "No Rest for the Wicked Class System Looks INSANE",
-        "thumbnail": "https://i2.ytimg.com/vi/5sMWW5waVJU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=5sMWW5waVJU",
-        "publishedAt": "2026-10-17"
       }
     ]
   },
@@ -121,6 +121,62 @@
     },
     "latestVideos": [
       {
+        "id": "vid-QvFnTeME0BY",
+        "title": "Path of Exile 2 1.0 Launch Prep",
+        "thumbnail": "https://i2.ytimg.com/vi/QvFnTeME0BY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=QvFnTeME0BY",
+        "publishedAt": "2026-11-30"
+      },
+      {
+        "id": "vid-bk-IRBk1NmQ",
+        "title": "Path of Exile 2 1.0 Launch Prep",
+        "thumbnail": "https://i3.ytimg.com/vi/bk-IRBk1NmQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=bk-IRBk1NmQ",
+        "publishedAt": "2026-11-29"
+      },
+      {
+        "id": "vid-9omzJWjJ2PI",
+        "title": "Return to Path of Exile 2",
+        "thumbnail": "https://i2.ytimg.com/vi/9omzJWjJ2PI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=9omzJWjJ2PI",
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "vid-q-rRxpa3xDw",
+        "title": "WoW Forever Endgame Warlock BIS Farming",
+        "thumbnail": "https://i2.ytimg.com/vi/q-rRxpa3xDw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=q-rRxpa3xDw",
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "vid-fJ6JJsLjsTM",
+        "title": "WoW Forever Endgame Warlock BIS Farming",
+        "thumbnail": "https://i3.ytimg.com/vi/fJ6JJsLjsTM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=fJ6JJsLjsTM",
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "vid-NIek6aa8ECA",
+        "title": "WoW: Forever Leveling Tips and Tricks",
+        "thumbnail": "https://i3.ytimg.com/vi/NIek6aa8ECA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=NIek6aa8ECA",
+        "publishedAt": "2026-11-25"
+      },
+      {
+        "id": "vid-BlffMcKUMqk",
+        "title": "WoW Forever Endgame Warlock BIS Farming",
+        "thumbnail": "https://i3.ytimg.com/vi/BlffMcKUMqk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=BlffMcKUMqk",
+        "publishedAt": "2026-11-25"
+      },
+      {
+        "id": "vid-XV4HCw9A7Hw",
+        "title": "WoW Forever Endgame Warlock BIS Farming",
+        "thumbnail": "https://i1.ytimg.com/vi/XV4HCw9A7Hw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=XV4HCw9A7Hw",
+        "publishedAt": "2026-11-23"
+      },
+      {
         "id": "vid-qD1fUtgA0Q8",
         "title": "WoW Forever Endgame Warlock BIS Farming",
         "thumbnail": "https://i2.ytimg.com/vi/qD1fUtgA0Q8/hqdefault.jpg",
@@ -133,62 +189,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/iqCNGDlyMCM/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=iqCNGDlyMCM",
         "publishedAt": "2026-11-22"
-      },
-      {
-        "id": "vid-fgefdYl4TJU",
-        "title": "Grand Theft Auto 6 Launch, First Time GTA Player",
-        "thumbnail": "https://i3.ytimg.com/vi/fgefdYl4TJU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=fgefdYl4TJU",
-        "publishedAt": "2026-11-20"
-      },
-      {
-        "id": "vid-1NasdrK7VhM",
-        "title": "Grand Theft Auto 6 Launch, First Time GTA Player",
-        "thumbnail": "https://i2.ytimg.com/vi/1NasdrK7VhM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=1NasdrK7VhM",
-        "publishedAt": "2026-11-19"
-      },
-      {
-        "id": "vid-9Lfv3dw6MGk",
-        "title": "Grand Theft Auto 6 Launch, First Time GTA Player",
-        "thumbnail": "https://i2.ytimg.com/vi/9Lfv3dw6MGk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=9Lfv3dw6MGk",
-        "publishedAt": "2026-11-19"
-      },
-      {
-        "id": "vid-5yEYX_e_dGs",
-        "title": "World of Warcraft Forever Warlock and Shaman Leveling",
-        "thumbnail": "https://i2.ytimg.com/vi/5yEYX_e_dGs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=5yEYX_e_dGs",
-        "publishedAt": "2026-11-19"
-      },
-      {
-        "id": "vid-WOunpk2btzY",
-        "title": "World of Warcraft Forever Warlock and Shaman Leveling",
-        "thumbnail": "https://i4.ytimg.com/vi/WOunpk2btzY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=WOunpk2btzY",
-        "publishedAt": "2026-11-18"
-      },
-      {
-        "id": "vid-KMJIiefB7Iw",
-        "title": "Path of Exile 1 League Start",
-        "thumbnail": "https://i4.ytimg.com/vi/KMJIiefB7Iw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=KMJIiefB7Iw",
-        "publishedAt": "2026-11-16"
-      },
-      {
-        "id": "vid-41ZuSJeseFk",
-        "title": "Path of Exile 1 League Start",
-        "thumbnail": "https://i1.ytimg.com/vi/41ZuSJeseFk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=41ZuSJeseFk",
-        "publishedAt": "2026-11-16"
-      },
-      {
-        "id": "vid-rTW4d5IrcvA",
-        "title": "Path of Exile 1 League Start",
-        "thumbnail": "https://i3.ytimg.com/vi/rTW4d5IrcvA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=rTW4d5IrcvA",
-        "publishedAt": "2026-11-15"
       }
     ]
   },
@@ -216,6 +216,20 @@
       "twitter": "lexyu"
     },
     "latestVideos": [
+      {
+        "id": "vid-4tHA7l5GE8M",
+        "title": "Nuke the Screen with Flameblast Inquisitor Starter Build - Covens of Umbra (3.30) Path of Exile",
+        "thumbnail": "https://i1.ytimg.com/vi/4tHA7l5GE8M/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=4tHA7l5GE8M",
+        "publishedAt": "2026-11-28"
+      },
+      {
+        "id": "vid-TSh8r8bpK4w",
+        "title": "Speedrun Practice for the 1.0 Release! Ice Nova Stormweaver Campaign  Gameplay - Path of Exile 2",
+        "thumbnail": "https://i1.ytimg.com/vi/TSh8r8bpK4w/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=TSh8r8bpK4w",
+        "publishedAt": "2026-11-23"
+      },
       {
         "id": "vid-PvSh4ccoRxY",
         "title": "The Best Starter Build I've Made - Oil Barrage Ice Nova Druid Shaman Leveling Guide - PoE2 0.5.5",
@@ -271,20 +285,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/cuEWAV9fsPA/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=cuEWAV9fsPA",
         "publishedAt": "2026-06-16"
-      },
-      {
-        "id": "vid-iA6AqC6W7d0",
-        "title": "ALERT! Get These Legacy Items Before You're Too Late - Path of Exile 2 Return of the Ancients 0.5",
-        "thumbnail": "https://i2.ytimg.com/vi/iA6AqC6W7d0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=iA6AqC6W7d0",
-        "publishedAt": "2026-06-12"
-      },
-      {
-        "id": "vid-4Y1Fmme5ESY",
-        "title": "DUMP FIERY COMETS - Ice Nova Chronomancer Sorceress Endgame Build Guide - Path of Exile 2 Patch 0.5",
-        "thumbnail": "https://i1.ytimg.com/vi/4Y1Fmme5ESY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=4Y1Fmme5ESY",
-        "publishedAt": "2026-06-03"
       }
     ]
   },
@@ -314,6 +314,27 @@
       "twitter": "moxsy"
     },
     "latestVideos": [
+      {
+        "id": "vid-Km8P2jmP2Y4",
+        "title": "UPDATED Best Freyna Build (Post-Rework) // The First Descendant Freyna Guide",
+        "thumbnail": "https://i4.ytimg.com/vi/Km8P2jmP2Y4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Km8P2jmP2Y4",
+        "publishedAt": "2026-11-27"
+      },
+      {
+        "id": "vid-VG-wnZP--I0",
+        "title": "ULTIMATE MAGE GUIDE (Rotation, Best Spells & More! // World of Warcraft: Forever (Early Game)",
+        "thumbnail": "https://i3.ytimg.com/vi/VG-wnZP--I0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=VG-wnZP--I0",
+        "publishedAt": "2026-11-26"
+      },
+      {
+        "id": "vid-LYxOCU2bU04",
+        "title": "Should You Try World of Warcraft: Forever?",
+        "thumbnail": "https://i1.ytimg.com/vi/LYxOCU2bU04/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=LYxOCU2bU04",
+        "publishedAt": "2026-11-24"
+      },
       {
         "id": "vid-XfKLbnKC1K8",
         "title": "HOW TO ENABLE FIRST PERSON MODE IN GTA 6! #gta6",
@@ -362,27 +383,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/-gtC5vkPc1w/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=-gtC5vkPc1w",
         "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-vqKPiqrUxHU",
-        "title": "NEW FPS ROGUELITE!? Guns & Dragons First Impressions",
-        "thumbnail": "https://i3.ytimg.com/vi/vqKPiqrUxHU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=vqKPiqrUxHU",
-        "publishedAt": "2026-11-10"
-      },
-      {
-        "id": "vid-zudrCCE02KQ",
-        "title": "Trying out WoW Forever! (New Player) // Livestream",
-        "thumbnail": "https://i3.ytimg.com/vi/zudrCCE02KQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=zudrCCE02KQ",
-        "publishedAt": "2026-11-09"
-      },
-      {
-        "id": "vid-7Ey4FPPABxI",
-        "title": "LUDRA RAID TODAY! // Aion 2 Livestream",
-        "thumbnail": "https://i4.ytimg.com/vi/7Ey4FPPABxI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=7Ey4FPPABxI",
-        "publishedAt": "2026-11-08"
       }
     ]
   },
@@ -413,74 +413,74 @@
     ],
     "latestVideos": [
       {
-        "id": "vid-ETE17MqzzUo",
-        "title": "PoE2 1.0 warm-up, testing, practice runs etc!",
-        "thumbnail": "https://i2.ytimg.com/vi/ETE17MqzzUo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ETE17MqzzUo",
-        "publishedAt": "2026-11-22"
+        "id": "vid-nuzfWb-4YQg",
+        "title": "Diablo 4 Season 16 FINAL PREP -- Maxroll Podcast with Mac/Beat/DiE -- Invokers: Titan Legacy (#ad)",
+        "thumbnail": "https://i3.ytimg.com/vi/nuzfWb-4YQg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=nuzfWb-4YQg",
+        "publishedAt": "2026-11-30"
       },
       {
-        "id": "vid-QVkZEPYDHls",
-        "title": "Diablo 4 Season 16 PTR Meta Builds & Class Ranking",
-        "thumbnail": "https://i2.ytimg.com/vi/QVkZEPYDHls/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=QVkZEPYDHls",
-        "publishedAt": "2026-11-22"
+        "id": "vid-0TWmRjqVB2I",
+        "title": "HORADRIC ITEMS ARE CRAZY (Diablo 4 Season 16)",
+        "thumbnail": "https://i1.ytimg.com/vi/0TWmRjqVB2I/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0TWmRjqVB2I",
+        "publishedAt": "2026-11-30"
       },
       {
-        "id": "vid-YhlljbYjqtM",
-        "title": "PoE2 1.0 warm-up!",
-        "thumbnail": "https://i2.ytimg.com/vi/YhlljbYjqtM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=YhlljbYjqtM",
-        "publishedAt": "2026-11-21"
+        "id": "vid-SdTB24CqMfQ",
+        "title": "The CRAZY Power behind Horadric Items Diablo 4 S16",
+        "thumbnail": "https://i4.ytimg.com/vi/SdTB24CqMfQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=SdTB24CqMfQ",
+        "publishedAt": "2026-11-30"
       },
       {
-        "id": "vid-tDaRhGODkRA",
-        "title": "TARAE - New WARFIEND Class & Gameplay Revealed!",
-        "thumbnail": "https://i1.ytimg.com/vi/tDaRhGODkRA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=tDaRhGODkRA",
-        "publishedAt": "2026-11-21"
+        "id": "vid-9lb6SGtqAS4",
+        "title": "SHRED EVERYTHING with Advance Paladin (Diablo 4 S16)",
+        "thumbnail": "https://i2.ytimg.com/vi/9lb6SGtqAS4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=9lb6SGtqAS4",
+        "publishedAt": "2026-11-30"
       },
       {
-        "id": "vid-lH70kar9DDo",
-        "title": "PoE 2 news, warm-up, etc. - Also checking out new TARAE class & footage!",
-        "thumbnail": "https://i1.ytimg.com/vi/lH70kar9DDo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=lH70kar9DDo",
-        "publishedAt": "2026-11-20"
+        "id": "vid-gcbiNasRZfs",
+        "title": "Diablo 4 Season 16 Patch Notes, Builds, Meta",
+        "thumbnail": "https://i4.ytimg.com/vi/gcbiNasRZfs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=gcbiNasRZfs",
+        "publishedAt": "2026-11-29"
       },
       {
-        "id": "vid-BYEDoasqew8",
-        "title": "Path of Exile 2, 1.0 warm-up! Deadeye run",
-        "thumbnail": "https://i3.ytimg.com/vi/BYEDoasqew8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=BYEDoasqew8",
-        "publishedAt": "2026-11-19"
+        "id": "vid-EaTrCQ15_Ps",
+        "title": "Diablo 4 Season 16 Best Builds Maxroll Tier List",
+        "thumbnail": "https://i2.ytimg.com/vi/EaTrCQ15_Ps/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=EaTrCQ15_Ps",
+        "publishedAt": "2026-11-29"
       },
       {
-        "id": "vid-JtrMT0nvC54",
-        "title": "Path of Exile 2, 1.0 warm-up Hype! Deadeye run",
-        "thumbnail": "https://i3.ytimg.com/vi/JtrMT0nvC54/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=JtrMT0nvC54",
-        "publishedAt": "2026-11-19"
+        "id": "vid-WSwFEqOh4Qg",
+        "title": "BLAZING SCREAM Warlock still MELTS in Diablo 4 S16",
+        "thumbnail": "https://i4.ytimg.com/vi/WSwFEqOh4Qg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=WSwFEqOh4Qg",
+        "publishedAt": "2026-11-29"
       },
       {
-        "id": "vid-nsUbyhnoInk",
-        "title": "The Torchlight: Infinite Hardcore Relay Challenge!",
-        "thumbnail": "https://i3.ytimg.com/vi/nsUbyhnoInk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=nsUbyhnoInk",
-        "publishedAt": "2026-11-18"
+        "id": "vid-hZk4PbOA6mA",
+        "title": "Frenzy Throwing Barb WRECKS in Diablo 4 Season 16",
+        "thumbnail": "https://i1.ytimg.com/vi/hZk4PbOA6mA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=hZk4PbOA6mA",
+        "publishedAt": "2026-11-29"
       },
       {
-        "id": "vid-MryQVV_eYc4",
-        "title": "Path of Exile 2, 1.0 warm-up Hype! Deadeye run",
-        "thumbnail": "https://i2.ytimg.com/vi/MryQVV_eYc4/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=MryQVV_eYc4",
-        "publishedAt": "2026-11-16"
+        "id": "vid-3ciDY7bBLE4",
+        "title": "Diablo 4 Season 16 Patch Notes, Builds, Meta",
+        "thumbnail": "https://i4.ytimg.com/vi/3ciDY7bBLE4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=3ciDY7bBLE4",
+        "publishedAt": "2026-11-29"
       },
       {
-        "id": "vid-uRW3ZkitkpQ",
-        "title": "Back from Exilecon! Path of Exile 2, 1.0 warm-up Hype!",
-        "thumbnail": "https://i2.ytimg.com/vi/uRW3ZkitkpQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=uRW3ZkitkpQ",
-        "publishedAt": "2026-11-15"
+        "id": "vid-u6-ZEVPbUyI",
+        "title": "WW Barb #1 Build, Full Guide for Diablo 4 Season 16",
+        "thumbnail": "https://i2.ytimg.com/vi/u6-ZEVPbUyI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=u6-ZEVPbUyI",
+        "publishedAt": "2026-11-29"
       }
     ]
   }
