@@ -23,6 +23,20 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-8GXWqKFV-QM",
+        "title": "Diablo Immortal – Bout Of Realms Season 9 | Top 8 Spot",
+        "thumbnail": "https://i1.ytimg.com/vi/8GXWqKFV-QM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=8GXWqKFV-QM",
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "vid-QnNFCsgpzKU",
+        "title": "Diablo Immortal – Bout Of Realms Season 9 | Top 16 Spot",
+        "thumbnail": "https://i2.ytimg.com/vi/QnNFCsgpzKU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=QnNFCsgpzKU",
+        "publishedAt": "2026-12-06"
+      },
+      {
         "id": "vid-WAeYORG1170",
         "title": "Diablo Immortal - Battleground Stream | Battle Pass Giveaway",
         "thumbnail": "https://i4.ytimg.com/vi/WAeYORG1170/hqdefault.jpg",
@@ -77,20 +91,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/rWq9bQPnjxE/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=rWq9bQPnjxE",
         "publishedAt": "2026-10-23"
-      },
-      {
-        "id": "vid-Xn0R2nIfKvI",
-        "title": "Diablo Immortal – Warlock Inferno XV Essences | Hidden BUG at the End!",
-        "thumbnail": "https://i1.ytimg.com/vi/Xn0R2nIfKvI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Xn0R2nIfKvI",
-        "publishedAt": "2026-10-21"
-      },
-      {
-        "id": "vid-cYr4bMo2OzY",
-        "title": "Diablo Immortal – This Gem Planner Gave Me FREE Resonance!",
-        "thumbnail": "https://i4.ytimg.com/vi/cYr4bMo2OzY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=cYr4bMo2OzY",
-        "publishedAt": "2026-10-13"
       }
     ]
   },
@@ -213,6 +213,13 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-Yeq9Pdj9uRk",
+        "title": "We Missed the Top 3 Shadows, So I Spent the Match Watching ShūanShūan's Wizard | Diablo Immortal",
+        "thumbnail": "https://i2.ytimg.com/vi/Yeq9Pdj9uRk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Yeq9Pdj9uRk",
+        "publishedAt": "2026-12-06"
+      },
+      {
         "id": "vid-jeU5_3Mo9tM",
         "title": "When I Joined the Least Important Match vs Nightfall, A Great Warlock Kills 24 | Diablo Immortal",
         "thumbnail": "https://i3.ytimg.com/vi/jeU5_3Mo9tM/hqdefault.jpg",
@@ -274,13 +281,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/fqCUTUmJD-g/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=fqCUTUmJD-g",
         "publishedAt": "2026-10-04"
-      },
-      {
-        "id": "vid-3dFtxK6H6vg",
-        "title": "Two ENIGMA LATERA from Mirrored Jewels Plus Gem Animation Demo | Diablo Immortal",
-        "thumbnail": "https://i4.ytimg.com/vi/3dFtxK6H6vg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=3dFtxK6H6vg",
-        "publishedAt": "2026-10-03"
       }
     ]
   },
@@ -309,6 +309,55 @@
     ],
     "latestVideos": [
       {
+        "id": "vid-qkcAAUeNRcg",
+        "title": "🔴 Members' Choice FINALE! What Class Will I Play Next?",
+        "thumbnail": "https://i2.ytimg.com/vi/qkcAAUeNRcg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=qkcAAUeNRcg",
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "vid-pKFjcywb3wM",
+        "title": "The BEST Necro Summoner Dungeon Build! | Diablo Immortal",
+        "thumbnail": "https://i1.ytimg.com/vi/pKFjcywb3wM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=pKFjcywb3wM",
+        "publishedAt": "2026-12-06"
+      },
+      {
+        "id": "vid-VUjl3Xjr2IU",
+        "title": "🔴 Day 5 Members Choice, Necro PvP + PvE!",
+        "thumbnail": "https://i3.ytimg.com/vi/VUjl3Xjr2IU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=VUjl3Xjr2IU",
+        "publishedAt": "2026-12-05"
+      },
+      {
+        "id": "vid-7TJ0RiBXZqE",
+        "title": "To much RNG this needs to change!",
+        "thumbnail": "https://i4.ytimg.com/vi/7TJ0RiBXZqE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=7TJ0RiBXZqE",
+        "publishedAt": "2026-12-04"
+      },
+      {
+        "id": "vid-ohzE_JJG0Qo",
+        "title": "They Nerfed Ancient Legendary Drops?! | Diablo Immortal",
+        "thumbnail": "https://i4.ytimg.com/vi/ohzE_JJG0Qo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ohzE_JJG0Qo",
+        "publishedAt": "2026-12-03"
+      },
+      {
+        "id": "vid-kwJT0iXevAU",
+        "title": "🔴 Day 3 Members Choice, Necro PvP + PvE!",
+        "thumbnail": "https://i4.ytimg.com/vi/kwJT0iXevAU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=kwJT0iXevAU",
+        "publishedAt": "2026-12-03"
+      },
+      {
+        "id": "vid-OcGyJjhcIKg",
+        "title": "🔴 Day 1 Members Choice + Patch Notes!",
+        "thumbnail": "https://i4.ytimg.com/vi/OcGyJjhcIKg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=OcGyJjhcIKg",
+        "publishedAt": "2026-12-01"
+      },
+      {
         "id": "vid-eW7pFafx-1s",
         "title": "🔴 NEW Necro PvP Build in Action! + Dungeons & BP Giveaways!",
         "thumbnail": "https://i2.ytimg.com/vi/eW7pFafx-1s/hqdefault.jpg",
@@ -328,55 +377,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/BJ7ChiSiYFk/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=BJ7ChiSiYFk",
         "publishedAt": "2026-11-29"
-      },
-      {
-        "id": "vid-k2blIrnZLlY",
-        "title": "🔴 This is Necro's PvP META!! + Dungeons.",
-        "thumbnail": "https://i4.ytimg.com/vi/k2blIrnZLlY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=k2blIrnZLlY",
-        "publishedAt": "2026-11-28"
-      },
-      {
-        "id": "vid-6NUlmFJkQE0",
-        "title": "🔴 Trying NEW Necro PvP Builds! + Mirrored Jewels!!",
-        "thumbnail": "https://i3.ytimg.com/vi/6NUlmFJkQE0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=6NUlmFJkQE0",
-        "publishedAt": "2026-11-26"
-      },
-      {
-        "id": "vid-M3K_5k1_MXk",
-        "title": "The Ultimate Necro Raid Summoner Build You Need Right Now!",
-        "thumbnail": "https://i2.ytimg.com/vi/M3K_5k1_MXk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=M3K_5k1_MXk",
-        "publishedAt": "2026-11-25"
-      },
-      {
-        "id": "vid-_byG6tc0Xiw",
-        "title": "🔴 Trying NEW Necro PvP Ideas! Will Any of Them Work?! Day 2",
-        "thumbnail": "https://i4.ytimg.com/vi/_byG6tc0Xiw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=_byG6tc0Xiw",
-        "publishedAt": "2026-11-24"
-      },
-      {
-        "id": "vid-Mj7gi3wLlNA",
-        "title": "🔴 Trying NEW Necro PvP Ideas! Will Any of Them Work?!",
-        "thumbnail": "https://i2.ytimg.com/vi/Mj7gi3wLlNA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Mj7gi3wLlNA",
-        "publishedAt": "2026-11-23"
-      },
-      {
-        "id": "vid-tvUMQah0C8k",
-        "title": "Necromancer Buffed, Then Nerfed… My Take + Community Reactions",
-        "thumbnail": "https://i1.ytimg.com/vi/tvUMQah0C8k/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=tvUMQah0C8k",
-        "publishedAt": "2026-11-21"
-      },
-      {
-        "id": "vid-hpQSdXPcYQk",
-        "title": "🔴 Fun Police STRIKE AGAIN! How Bad Is It? + PvP & Dungeons!",
-        "thumbnail": "https://i1.ytimg.com/vi/hpQSdXPcYQk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=hpQSdXPcYQk",
-        "publishedAt": "2026-11-21"
       }
     ]
   }

@@ -25,6 +25,27 @@
     },
     "latestVideos": [
       {
+        "id": "vid-cRGRkivU8K8",
+        "title": "Fight Night - Champions League - Finals",
+        "thumbnail": "https://i4.ytimg.com/vi/cRGRkivU8K8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=cRGRkivU8K8",
+        "publishedAt": "2026-12-06"
+      },
+      {
+        "id": "vid-jrguFLeZW0s",
+        "title": "Fight Night - Champions League - Finals",
+        "thumbnail": "https://i3.ytimg.com/vi/jrguFLeZW0s/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=jrguFLeZW0s",
+        "publishedAt": "2026-12-06"
+      },
+      {
+        "id": "vid-9n0krGJrZ_E",
+        "title": "Fight Night - Champions League - Knockout Stage",
+        "thumbnail": "https://i2.ytimg.com/vi/9n0krGJrZ_E/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=9n0krGJrZ_E",
+        "publishedAt": "2026-12-05"
+      },
+      {
         "id": "vid-5C_GWB42SoY",
         "title": "King of the Hill by @AllReasonNoLogic",
         "thumbnail": "https://i2.ytimg.com/vi/5C_GWB42SoY/hqdefault.jpg",
@@ -72,27 +93,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/s3YBZWCHvH4/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=s3YBZWCHvH4",
         "publishedAt": "2026-11-04"
-      },
-      {
-        "id": "vid-FuAd_hDu_kw",
-        "title": "King of the Hill - 2 YEAR ANNIVERSARY - by AllReasonNoLogic",
-        "thumbnail": "https://i3.ytimg.com/vi/FuAd_hDu_kw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=FuAd_hDu_kw",
-        "publishedAt": "2026-11-01"
-      },
-      {
-        "id": "vid-UpenIb5NVBM",
-        "title": "BCCL Season 2 Round 3! BM VS APM!",
-        "thumbnail": "https://i2.ytimg.com/vi/UpenIb5NVBM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=UpenIb5NVBM",
-        "publishedAt": "2026-10-26"
-      },
-      {
-        "id": "vid-TJnMy23J_w0",
-        "title": "XFactorLive bombing run on Autopilot --- #beyondallreasonofficial on #Twitch",
-        "thumbnail": "https://i1.ytimg.com/vi/TJnMy23J_w0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=TJnMy23J_w0",
-        "publishedAt": "2026-10-05"
       }
     ]
   },
@@ -121,6 +121,48 @@
     },
     "latestVideos": [
       {
+        "id": "vid-ohiQBG_kIak",
+        "title": "Dawn Of War IV - Insane- AllReasonNoLogic",
+        "thumbnail": "https://i4.ytimg.com/vi/ohiQBG_kIak/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ohiQBG_kIak",
+        "publishedAt": "2026-11-04"
+      },
+      {
+        "id": "vid-9vAryH_rdnY",
+        "title": "WHY you BUILD UNITS B4 Constructors | Beyond All Reason Gameplay | Delta Siege Dry",
+        "thumbnail": "https://i2.ytimg.com/vi/9vAryH_rdnY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=9vAryH_rdnY",
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "vid-MBJwa7wsY2k",
+        "title": "KING of the HILL - Beyond All Reason",
+        "thumbnail": "https://i2.ytimg.com/vi/MBJwa7wsY2k/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=MBJwa7wsY2k",
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "vid-1ChIN6YsUqM",
+        "title": "New Map? And We Balanced it? Maybe... | King Of The Hill | Beyond All Reason",
+        "thumbnail": "https://i2.ytimg.com/vi/1ChIN6YsUqM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=1ChIN6YsUqM",
+        "publishedAt": "2026-12-06"
+      },
+      {
+        "id": "vid-AjQ7nO8tzIc",
+        "title": "Wednesday Community Night | Beyond All Reason | AllReasonNoLogic",
+        "thumbnail": "https://i2.ytimg.com/vi/AjQ7nO8tzIc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=AjQ7nO8tzIc",
+        "publishedAt": "2026-12-03"
+      },
+      {
+        "id": "vid-Bvc9uWlJZmI",
+        "title": "Can I WIN against the TOP player in a NEW MAP? | Beyond All Reason Gameplay",
+        "thumbnail": "https://i3.ytimg.com/vi/Bvc9uWlJZmI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Bvc9uWlJZmI",
+        "publishedAt": "2026-12-02"
+      },
+      {
         "id": "vid-DKlCa855cSo",
         "title": "Greed = losing lanes | Beyond All Reason | Nuclear Winter",
         "thumbnail": "https://i1.ytimg.com/vi/DKlCa855cSo/hqdefault.jpg",
@@ -147,48 +189,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/_bGnFKvqBLo/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=_bGnFKvqBLo",
         "publishedAt": "2026-11-26"
-      },
-      {
-        "id": "vid-UH8INrRH7kQ",
-        "title": "WATCH THIS HUGE comeback | Beyond All Reason | Gecko Island Remake",
-        "thumbnail": "https://i2.ytimg.com/vi/UH8INrRH7kQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=UH8INrRH7kQ",
-        "publishedAt": "2026-11-25"
-      },
-      {
-        "id": "vid-VFPtWzD86WY",
-        "title": "THE KING is HERE | Beyond All Reason | Section 318C",
-        "thumbnail": "https://i3.ytimg.com/vi/VFPtWzD86WY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=VFPtWzD86WY",
-        "publishedAt": "2026-11-23"
-      },
-      {
-        "id": "vid-HDDYP5ZVJiQ",
-        "title": "KING of the HILL - Beyond All Reason",
-        "thumbnail": "https://i1.ytimg.com/vi/HDDYP5ZVJiQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=HDDYP5ZVJiQ",
-        "publishedAt": "2026-11-23"
-      },
-      {
-        "id": "vid-3uaQjS2dKNU",
-        "title": "More Co-op Corners Needed | King Of The Hill | Beyond All Reason",
-        "thumbnail": "https://i4.ytimg.com/vi/3uaQjS2dKNU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=3uaQjS2dKNU",
-        "publishedAt": "2026-11-22"
-      },
-      {
-        "id": "vid-oKauKqfcVbQ",
-        "title": "Wednesday Community Night | Beyond All Reason | AllReasonNoLogic",
-        "thumbnail": "https://i4.ytimg.com/vi/oKauKqfcVbQ/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=oKauKqfcVbQ",
-        "publishedAt": "2026-11-19"
-      },
-      {
-        "id": "vid-ZUhIflz80eY",
-        "title": "TOOO much eco | Beyond All Reason | Special Reef",
-        "thumbnail": "https://i3.ytimg.com/vi/ZUhIflz80eY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ZUhIflz80eY",
-        "publishedAt": "2026-11-18"
       }
     ]
   },
