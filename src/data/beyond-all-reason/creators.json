@@ -25,17 +25,17 @@
     },
     "latestVideos": [
       {
+        "id": "vid-Eu_tyMXV-0I",
+        "title": "BCCL Round 5 PRO vs MADO",
+        "thumbnail": "https://i2.ytimg.com/vi/Eu_tyMXV-0I/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Eu_tyMXV-0I",
+        "publishedAt": "2026-12-14"
+      },
+      {
         "id": "vid-cRGRkivU8K8",
         "title": "Fight Night - Champions League - Finals",
         "thumbnail": "https://i4.ytimg.com/vi/cRGRkivU8K8/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=cRGRkivU8K8",
-        "publishedAt": "2026-12-06"
-      },
-      {
-        "id": "vid-jrguFLeZW0s",
-        "title": "Fight Night - Champions League - Finals",
-        "thumbnail": "https://i3.ytimg.com/vi/jrguFLeZW0s/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=jrguFLeZW0s",
         "publishedAt": "2026-12-06"
       },
       {
@@ -121,11 +121,53 @@
     },
     "latestVideos": [
       {
+        "id": "vid-oI5-_1jcW68",
+        "title": "Spy TANK vs Anti Nuke | Beyond All Reason Gameplay | Scylia and Charybds",
+        "thumbnail": "https://i4.ytimg.com/vi/oI5-_1jcW68/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=oI5-_1jcW68",
+        "publishedAt": "2026-12-14"
+      },
+      {
+        "id": "vid-Zqm3aD6g7nk",
+        "title": "Beyond All Reason -  King of the Hill - AllReasonNoLogic",
+        "thumbnail": "https://i3.ytimg.com/vi/Zqm3aD6g7nk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Zqm3aD6g7nk",
+        "publishedAt": "2026-12-13"
+      },
+      {
+        "id": "vid-yvwtUilHDBM",
+        "title": "Beyond All Reason -  King of the Hill - AllReasonNoLogic",
+        "thumbnail": "https://i2.ytimg.com/vi/yvwtUilHDBM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=yvwtUilHDBM",
+        "publishedAt": "2026-12-13"
+      },
+      {
+        "id": "vid-dsztqMmyu5A",
+        "title": "This One Was Close! | Hing Of The Hill | Beyond All Reason",
+        "thumbnail": "https://i1.ytimg.com/vi/dsztqMmyu5A/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=dsztqMmyu5A",
+        "publishedAt": "2026-12-13"
+      },
+      {
+        "id": "vid-aPW5opgi0do",
+        "title": "Beyond All Reason -  Wacky Wednesday - AllReasonNoLogic",
+        "thumbnail": "https://i2.ytimg.com/vi/aPW5opgi0do/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=aPW5opgi0do",
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "vid-HwJd9QDg4IU",
+        "title": "My GREATEST EVER Start | Beyond All Reason Gameplay | KOOM Valley",
+        "thumbnail": "https://i1.ytimg.com/vi/HwJd9QDg4IU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=HwJd9QDg4IU",
+        "publishedAt": "2026-12-09"
+      },
+      {
         "id": "vid-ohiQBG_kIak",
         "title": "Dawn Of War IV - Insane- AllReasonNoLogic",
         "thumbnail": "https://i4.ytimg.com/vi/ohiQBG_kIak/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=ohiQBG_kIak",
-        "publishedAt": "2026-11-04"
+        "publishedAt": "2026-12-08"
       },
       {
         "id": "vid-9vAryH_rdnY",
@@ -147,48 +189,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/1ChIN6YsUqM/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=1ChIN6YsUqM",
         "publishedAt": "2026-12-06"
-      },
-      {
-        "id": "vid-AjQ7nO8tzIc",
-        "title": "Wednesday Community Night | Beyond All Reason | AllReasonNoLogic",
-        "thumbnail": "https://i2.ytimg.com/vi/AjQ7nO8tzIc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=AjQ7nO8tzIc",
-        "publishedAt": "2026-12-03"
-      },
-      {
-        "id": "vid-Bvc9uWlJZmI",
-        "title": "Can I WIN against the TOP player in a NEW MAP? | Beyond All Reason Gameplay",
-        "thumbnail": "https://i3.ytimg.com/vi/Bvc9uWlJZmI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Bvc9uWlJZmI",
-        "publishedAt": "2026-12-02"
-      },
-      {
-        "id": "vid-DKlCa855cSo",
-        "title": "Greed = losing lanes | Beyond All Reason | Nuclear Winter",
-        "thumbnail": "https://i1.ytimg.com/vi/DKlCa855cSo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=DKlCa855cSo",
-        "publishedAt": "2026-11-30"
-      },
-      {
-        "id": "vid-o0Orj3Y2Sws",
-        "title": "KING of the HILL - Beyond All Reason",
-        "thumbnail": "https://i4.ytimg.com/vi/o0Orj3Y2Sws/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=o0Orj3Y2Sws",
-        "publishedAt": "2026-11-30"
-      },
-      {
-        "id": "vid-C9E8T4iRvXk",
-        "title": "Build Your Eco Away From The Cliff! | King Of The Hill | Beyond all Reason",
-        "thumbnail": "https://i4.ytimg.com/vi/C9E8T4iRvXk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=C9E8T4iRvXk",
-        "publishedAt": "2026-11-29"
-      },
-      {
-        "id": "vid-_bGnFKvqBLo",
-        "title": "Wednesday Community Night | Beyond All Reason | AllReasonNoLogic",
-        "thumbnail": "https://i4.ytimg.com/vi/_bGnFKvqBLo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=_bGnFKvqBLo",
-        "publishedAt": "2026-11-26"
       }
     ]
   },

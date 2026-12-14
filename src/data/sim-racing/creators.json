@@ -21,6 +21,20 @@
     },
     "latestVideos": [
       {
+        "id": "vid-jVqgDFOCnZQ",
+        "title": "Trying To Survive The Bathurst 1000 In A 600bhp Skyline",
+        "thumbnail": "https://i3.ytimg.com/vi/jVqgDFOCnZQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=jVqgDFOCnZQ",
+        "publishedAt": "2026-12-13"
+      },
+      {
+        "id": "vid-gnU6NZoa3Wk",
+        "title": "Starting My iRacing Career",
+        "thumbnail": "https://i4.ytimg.com/vi/gnU6NZoa3Wk/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=gnU6NZoa3Wk",
+        "publishedAt": "2026-12-12"
+      },
+      {
         "id": "vid-KLuK8ed_zQE",
         "title": "Trying To Remember What Sim Racing Is",
         "thumbnail": "https://i4.ytimg.com/vi/KLuK8ed_zQE/hqdefault.jpg",
@@ -75,20 +89,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/B8aaXu7NAhQ/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=B8aaXu7NAhQ",
         "publishedAt": "2026-11-12"
-      },
-      {
-        "id": "vid-OniFQZIM98Q",
-        "title": "I'm Loving The BeamNG RLS Career Mode",
-        "thumbnail": "https://i4.ytimg.com/vi/OniFQZIM98Q/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=OniFQZIM98Q",
-        "publishedAt": "2026-11-11"
-      },
-      {
-        "id": "vid-pSrxPsKBajA",
-        "title": "NASCAR 26 Is More Fun Than I Thought...",
-        "thumbnail": "https://i1.ytimg.com/vi/pSrxPsKBajA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=pSrxPsKBajA",
-        "publishedAt": "2026-11-10"
       }
     ]
   },
@@ -114,10 +114,66 @@
     },
     "latestVideos": [
       {
+        "id": "vid-jsIWkwBWOU0",
+        "title": "Assetto Corsa EVO Just Blew My Mind With 500 Players on ONE Server!",
+        "thumbnail": "https://i3.ytimg.com/vi/jsIWkwBWOU0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=jsIWkwBWOU0",
+        "publishedAt": "2026-12-11"
+      },
+      {
+        "id": "vid-q5I8AUBZqw4",
+        "title": "When you unlock Supra to 100% BOOST🫪🤣",
+        "thumbnail": "https://i2.ytimg.com/vi/q5I8AUBZqw4/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=q5I8AUBZqw4",
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "vid-BS3Pbb3c_XQ",
+        "title": "Trying to lure out Misha Charoudin in Assetto Corsa EVO 😂😅",
+        "thumbnail": "https://i3.ytimg.com/vi/BS3Pbb3c_XQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=BS3Pbb3c_XQ",
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "vid---YqNyCl7ok",
+        "title": "So We Finally Played Assetto Corsa EVO Free Roam!",
+        "thumbnail": "https://i2.ytimg.com/vi/--YqNyCl7ok/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=--YqNyCl7ok",
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "vid-ce6AVc5V0io",
+        "title": "Assetto Corsa EVO FREE ROAM Is Finally Here To Try!",
+        "thumbnail": "https://i4.ytimg.com/vi/ce6AVc5V0io/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ce6AVc5V0io",
+        "publishedAt": "2026-12-09"
+      },
+      {
+        "id": "vid-5vCB7zBbipA",
+        "title": "Le Mans Ultimate 1.5 Update Release Day - Did Someone Ordered NASCAR?",
+        "thumbnail": "https://i2.ytimg.com/vi/5vCB7zBbipA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=5vCB7zBbipA",
+        "publishedAt": "2026-12-08"
+      },
+      {
+        "id": "vid-1Cagu8FfI3M",
+        "title": "First ever Start at Watkins Glen in LMU went WELL🤣",
+        "thumbnail": "https://i2.ytimg.com/vi/1Cagu8FfI3M/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=1Cagu8FfI3M",
+        "publishedAt": "2026-12-08"
+      },
+      {
         "id": "vid-6Ezyk_BM4lQ",
         "title": "Le Mans Ultimate 1.5 Update PREVIEW and SURPRISE",
         "thumbnail": "https://i3.ytimg.com/vi/6Ezyk_BM4lQ/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=6Ezyk_BM4lQ",
+        "publishedAt": "2026-12-07"
+      },
+      {
+        "id": "vid-yGDSVvBj9uY",
+        "title": "Le Mans Ultimate INSANE Christmas Surprise!",
+        "thumbnail": "https://i2.ytimg.com/vi/yGDSVvBj9uY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=yGDSVvBj9uY",
         "publishedAt": "2026-12-07"
       },
       {
@@ -126,62 +182,6 @@
         "thumbnail": "https://i2.ytimg.com/vi/igq8tdydjIw/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=igq8tdydjIw",
         "publishedAt": "2026-12-07"
-      },
-      {
-        "id": "vid-7P-njYL4C94",
-        "title": "Crazy Big WEC Endurance - 6 Hours of Silverstone In Hypercar",
-        "thumbnail": "https://i4.ytimg.com/vi/7P-njYL4C94/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=7P-njYL4C94",
-        "publishedAt": "2026-12-05"
-      },
-      {
-        "id": "vid-tmwSlN45U6s",
-        "title": "They Keep Crashing Me SO I Joined Them - HYPERDONKEY Thursday",
-        "thumbnail": "https://i1.ytimg.com/vi/tmwSlN45U6s/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=tmwSlN45U6s",
-        "publishedAt": "2026-12-03"
-      },
-      {
-        "id": "vid-cEH7Mh47Bww",
-        "title": "What the heck are these race starts at Silverstone🫣🤣",
-        "thumbnail": "https://i4.ytimg.com/vi/cEH7Mh47Bww/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=cEH7Mh47Bww",
-        "publishedAt": "2026-12-03"
-      },
-      {
-        "id": "vid-tr9T5-FOB_A",
-        "title": "Good and Bad Racing At WEC Silverstone Daily Races",
-        "thumbnail": "https://i1.ytimg.com/vi/tr9T5-FOB_A/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=tr9T5-FOB_A",
-        "publishedAt": "2026-12-02"
-      },
-      {
-        "id": "vid-dZh6U0DWQPk",
-        "title": "Getting Up the Speed at WEC Silverstone NEW Daily Races",
-        "thumbnail": "https://i1.ytimg.com/vi/dZh6U0DWQPk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=dZh6U0DWQPk",
-        "publishedAt": "2026-12-01"
-      },
-      {
-        "id": "vid-itumlaIitEw",
-        "title": "I Joined Our Community Event To SABOTAGE My Admin Race",
-        "thumbnail": "https://i2.ytimg.com/vi/itumlaIitEw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=itumlaIitEw",
-        "publishedAt": "2026-11-30"
-      },
-      {
-        "id": "vid-70joOiG1Xdw",
-        "title": "Me and Ukog vs 6 Hours of Daytona Multiclass Endurance!",
-        "thumbnail": "https://i4.ytimg.com/vi/70joOiG1Xdw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=70joOiG1Xdw",
-        "publishedAt": "2026-11-28"
-      },
-      {
-        "id": "vid-BiAoYZ_qYok",
-        "title": "4 Hours of Paul Ricard As HyperDonkey with Ukog",
-        "thumbnail": "https://i3.ytimg.com/vi/BiAoYZ_qYok/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=BiAoYZ_qYok",
-        "publishedAt": "2026-11-27"
       }
     ]
   },
@@ -298,6 +298,20 @@
     },
     "latestVideos": [
       {
+        "id": "vid-1WHoPLK1XVQ",
+        "title": "Creator Series - HOMECOMING | Australian Grand Prix | !Discord",
+        "thumbnail": "https://i2.ytimg.com/vi/1WHoPLK1XVQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=1WHoPLK1XVQ",
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "vid-13W53-dWLEg",
+        "title": "This is the HARDEST Track to survive in Le Mans Ultimate",
+        "thumbnail": "https://i2.ytimg.com/vi/13W53-dWLEg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=13W53-dWLEg",
+        "publishedAt": "2026-12-07"
+      },
+      {
         "id": "vid-8N7qDVxUT5g",
         "title": "CREATOR SERIES S14 Round 2 - 100% Abu Dhabi Grand Prix   !Discord",
         "thumbnail": "https://i1.ytimg.com/vi/8N7qDVxUT5g/hqdefault.jpg",
@@ -352,20 +366,6 @@
         "thumbnail": "https://i3.ytimg.com/vi/z3oiVt8mlso/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=z3oiVt8mlso",
         "publishedAt": "2026-11-01"
-      },
-      {
-        "id": "vid-Fqjv8fSVBsU",
-        "title": "This mod brings back HOCKENHEIM to F1 26!",
-        "thumbnail": "https://i3.ytimg.com/vi/Fqjv8fSVBsU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Fqjv8fSVBsU",
-        "publishedAt": "2026-10-24"
-      },
-      {
-        "id": "vid-uSyYcawNvjg",
-        "title": "Indian GP Circuit has been added to F1 26",
-        "thumbnail": "https://i2.ytimg.com/vi/uSyYcawNvjg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=uSyYcawNvjg",
-        "publishedAt": "2026-10-22"
       }
     ]
   },
@@ -420,6 +420,34 @@
     },
     "latestVideos": [
       {
+        "id": "vid-yB81EnYZV5c",
+        "title": "SIMAGIC KTM X-BOW GT2 Steering Wheel Review | An Unusual Design That Makes Sense!",
+        "thumbnail": "https://i2.ytimg.com/vi/yB81EnYZV5c/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=yB81EnYZV5c",
+        "publishedAt": "2026-12-14"
+      },
+      {
+        "id": "vid-83NFLJ-ytPQ",
+        "title": "Are the PXN Vector X Pedals the Best Looking Sim Racing Gear?  #simracingreviews",
+        "thumbnail": "https://i1.ytimg.com/vi/83NFLJ-ytPQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=83NFLJ-ytPQ",
+        "publishedAt": "2026-12-12"
+      },
+      {
+        "id": "vid-KuHe2ceT6HA",
+        "title": "GOAT RACE Lap Timer | SimHub Setup, Features & Review",
+        "thumbnail": "https://i4.ytimg.com/vi/KuHe2ceT6HA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=KuHe2ceT6HA",
+        "publishedAt": "2026-12-10"
+      },
+      {
+        "id": "vid-OI0zP1hD-Gs",
+        "title": "MVH Studio Bash HSX | 360° close-up view [SIM RACING HARDWARE]",
+        "thumbnail": "https://i4.ytimg.com/vi/OI0zP1hD-Gs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=OI0zP1hD-Gs",
+        "publishedAt": "2026-12-08"
+      },
+      {
         "id": "vid-BqvNDSCOuXs",
         "title": "Are the CSL Pedals Worth Your Money?  #simracingreviews #simracing",
         "thumbnail": "https://i3.ytimg.com/vi/BqvNDSCOuXs/hqdefault.jpg",
@@ -460,34 +488,6 @@
         "thumbnail": "https://i4.ytimg.com/vi/gwKBrcrlnb4/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=gwKBrcrlnb4",
         "publishedAt": "2026-11-27"
-      },
-      {
-        "id": "vid-QIq8nHIHbv0",
-        "title": "SIMNET SHQ-7X | Dual-Mode Shifter [REVIEW] A serious Fanatec SQ 1.5 alternative!",
-        "thumbnail": "https://i2.ytimg.com/vi/QIq8nHIHbv0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=QIq8nHIHbv0",
-        "publishedAt": "2026-11-24"
-      },
-      {
-        "id": "vid-nn26WXWFGFU",
-        "title": "3DRAP FEELING PRO | Revisit after a year!",
-        "thumbnail": "https://i3.ytimg.com/vi/nn26WXWFGFU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=nn26WXWFGFU",
-        "publishedAt": "2026-11-23"
-      },
-      {
-        "id": "vid-DbAKYWkjilU",
-        "title": "Is a Modular Racing Wheel Actually Good  #simracingreviews #simracing",
-        "thumbnail": "https://i1.ytimg.com/vi/DbAKYWkjilU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=DbAKYWkjilU",
-        "publishedAt": "2026-11-21"
-      },
-      {
-        "id": "vid-c7tBtYJh3tw",
-        "title": "SIMNET SP EVO Pedals Console Compatibility Explained and Tested!",
-        "thumbnail": "https://i4.ytimg.com/vi/c7tBtYJh3tw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=c7tBtYJh3tw",
-        "publishedAt": "2026-11-20"
       }
     ]
   }
